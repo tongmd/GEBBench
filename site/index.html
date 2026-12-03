@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GEB Benchmark — See a scene, grasp a structure</title>
+<title>GEB-Bench — How do we understand the world?</title>
+<meta name="description" content="GEB-Bench asks whether AI can recognize, transfer and transform abstract structures across scenes, stories, graphs and mathematics. Inspired by Gödel, Escher, Bach.">
+<meta property="og:title" content="GEB-Bench — How do we understand the world?">
+<meta property="og:description" content="From experience to abstraction, and from abstraction to new worlds. A benchmark of structural understanding across four voices.">
 <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png?v=brain-e320cbfd">
 <link rel="shortcut icon" href="images/favicon.ico?v=brain-e320cbfd">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -18,7 +21,77 @@
   body { margin:0; background:var(--paper); color:var(--ink);
          font:16px/1.65 Georgia,"Times New Roman",serif; }
   .wrap { max-width:940px; margin:0 auto; padding:0 24px 96px; }
-  header { padding:72px 0 20px; border-bottom:1px solid var(--line); }
+  header { padding:60px 0 30px; border-bottom:1px solid var(--line); }
+  .eyebrow { font:12px/1.5 Menlo,monospace; text-transform:uppercase;
+             letter-spacing:2px; color:var(--accent); margin:0 0 13px; }
+  .hero-title { font-size:clamp(38px,6.5vw,62px); line-height:1.08;
+                max-width:850px; letter-spacing:-1.7px; margin:0 0 15px; }
+  .project-title { font-size:21px; margin:0 0 14px; font-weight:normal; }
+  .project-title b { color:var(--accent); }
+  .hero-lead { font-size:20px; line-height:1.55; max-width:760px; margin:22px 0 14px; }
+  .nav { display:flex; flex-wrap:wrap; gap:8px 20px; padding:17px 0;
+         border-bottom:1px solid var(--line); font:12px/1.5 Menlo,monospace; }
+  .nav a { color:var(--ink); text-decoration:none; }
+  .nav a:hover,.nav a:focus-visible { color:var(--accent); text-decoration:underline; }
+  .hero-visual { margin:30px 0 16px; }
+  .triptych { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.63fr) minmax(0,1fr);
+              align-items:center; gap:13px; }
+  .triptych figure { margin:0; min-width:0; }
+  .triptych img { width:100%; aspect-ratio:1; object-fit:cover; }
+  .triptych .latent img { object-fit:contain; background:var(--card); border-style:dashed; }
+  .triptych .latent figcaption { color:var(--accent); }
+  .triptych figcaption { font:12px/1.5 Menlo,monospace; }
+  .hero-visual > figcaption { font-size:14px; padding:14px 0 0; }
+  .essay { max-width:790px; }
+  .essay p { margin:13px 0; }
+  .insight { font-size:23px; line-height:1.4; padding:14px 0 14px 20px;
+             border-left:3px solid var(--accent); margin:23px 0; }
+  .concept-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+                   gap:12px; margin:25px 0; }
+  .concept-card { background:var(--card); border:1px solid var(--line);
+                  padding:16px; border-radius:8px; min-width:0; }
+  .concept-card .step { color:var(--accent); font:11px/1.4 Menlo,monospace;
+                       text-transform:uppercase; letter-spacing:1px; }
+  .concept-card h3 { margin:8px 0 6px; font-size:18px; line-height:1.3; }
+  .concept-card p { font-size:14px; margin:5px 0; line-height:1.55; }
+  .concept-card .symbol { display:block; font:23px/1.35 Georgia,serif; margin:12px 0; color:var(--accent); }
+  .discovery-loop { background:var(--card); border:1px solid var(--line);
+                    border-radius:8px; padding:20px; margin:24px 0; }
+  .loop-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+  .loop-stage { position:relative; min-width:0; padding:14px 10px;
+                border:1px solid var(--line); border-radius:6px; text-align:center; }
+  .loop-stage:not(:last-child)::after { content:"→"; position:absolute; right:-13px;
+                     top:50%; transform:translateY(-50%); color:var(--accent); font-size:16px; }
+  .loop-stage b { display:block; font-size:16px; }
+  .loop-stage span { display:block; color:var(--dim); font-size:12px; line-height:1.5; margin-top:4px; }
+  .loop-return { margin-top:15px; padding:11px 12px 0; border-top:1px dashed var(--accent);
+                 text-align:center; color:var(--accent); font-size:13px; }
+  .test-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0; }
+  .test { padding:16px; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  .test h3 { margin:0 0 8px; font-size:19px; }
+  .test p { margin:6px 0; font-size:14px; }
+  .test .question { font-style:italic; color:var(--accent); }
+  .read-more { margin:20px 0 28px; border:1px solid var(--line); border-radius:8px; padding:12px 15px; }
+  .read-more summary { cursor:pointer; font-size:15px; font-weight:bold; }
+  .read-more[open] summary { margin-bottom:14px; }
+  .implication { margin:24px 0; padding:18px 22px; border:1px solid var(--line); background:var(--card); border-radius:8px; }
+  .implication p { margin:8px 0; }
+  .vision { margin-top:60px; border-top:1px solid var(--line); padding-top:8px; }
+  .vision .insight { margin-bottom:0; }
+  @media (max-width:680px) {
+    .wrap { padding:0 18px 55px; }
+    header { padding-top:40px; }
+    .hero-title { letter-spacing:-.8px; }
+    .triptych { grid-template-columns:1fr 1fr; gap:10px; }
+    .triptych .latent { grid-column:1 / -1; grid-row:2; max-width:170px; justify-self:center; }
+    .concept-strip,.test-grid { grid-template-columns:1fr; }
+    .loop-grid { grid-template-columns:1fr; gap:14px; }
+    .loop-stage:not(:last-child)::after { content:"↓"; left:50%; right:auto; top:auto;
+                        bottom:-18px; transform:translateX(-50%); }
+    .nav { gap:8px 13px; }
+    .hero-lead { font-size:18px; }
+    .insight { font-size:20px; }
+  }
   h1 { font-size:44px; margin:0 0 8px; letter-spacing:-0.5px; }
   h1 .geb { color:var(--accent); }
   .tagline { font-size:20px; font-style:italic; color:var(--dim); margin:0 0 16px; }
@@ -115,8 +188,10 @@
 <body>
 <div class="wrap">
 <header>
-  <h1><span class="geb">GEB</span> Benchmark</h1>
-  <p class="tagline">See a scene, grasp a structure.</p>
+  <p class="eyebrow">A study of abstraction and intelligence</p>
+  <h1 class="hero-title">How do we understand<br class="hero-break"> the world?</h1>
+  <p class="project-title"><b>GEB-Bench</b> &mdash; Abstract Structures Told in Many Voices</p>
+  <p class="tagline">From experience to abstraction, and from abstraction to new worlds.</p>
   <p class="authors"><a href="https://stonezhang.com">Tong Zhang</a><sup>1</sup>,
     Zhiyuan Shi, Yun Peng<sup>1</sup>, Tao Xie<sup>2,&#8727;</sup></p>
   <p class="affil"><sup>1</sup>Fudan University &nbsp;&nbsp;
@@ -124,31 +199,28 @@
     <sup>&#8727;</sup>Corresponding author</p>
   <div class="badges">
     <a href="https://arxiv.org/abs/2608.04111"><span class="bk">arXiv</span> 2608.04111</a>
-    <a href="https://github.com/tongmd/GEB-benchmark"><span class="bk">Code</span> GitHub</a>
+    <a href="https://github.com/tongmd/GEBBench"><span class="bk">Code</span> GitHub</a>
     <a href="#citation"><span class="bk">Cite</span> BibTeX</a>
   </div>
-  <p class="intro">A benchmark of <b>abstract structural motifs</b> in the spirit
-  of <em>G&ouml;del, Escher, Bach</em>. The unit of a sample is a structure &mdash;
-  self-reference, strange loop, recursion, M&ouml;bius, interference &mdash; not
-  any particular graph: node counts, depths and angles are nuisance variables,
-  recorded but never scored. Each motif is presented in four <b>voices</b>, and
-  the question is always the same: <em>which structure is this?</em></p>
-  <div class="chain">motif&nbsp;z &rarr; <b>skeleton</b> (vis-graph)
-    &rarr; <b>scene</b> (image; the composition <i>is</i> the structure)
-    &rarr; <b>story</b> (the telling enacts it)
-    &rarr; <b>theorem</b> (a real, name-masked theorem)</div>
-  <div class="showcase"><figure class="sk"><img loading="lazy" src="assets/showcase/recursion__skeleton_tree.png" alt="recursion skeleton"><figcaption>recursion<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/recursion__scene_river_delta.png" alt="river delta · aerial"><figcaption>river delta · aerial</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/recursion__scene_lightning.png" alt="lightning · long exposure"><figcaption>lightning · long exposure</figcaption></figure>
-<figure class="sk"><img loading="lazy" src="assets/showcase/self_reference__skeleton_frames.png" alt="self_reference skeleton"><figcaption>self_reference<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/self_reference__scene_droste_study.png" alt="study within study"><figcaption>study within study</figcaption></figure>
-<figure class="sk"><img loading="lazy" src="assets/showcase/cycle__skeleton_ring.png" alt="cycle skeleton"><figcaption>cycle<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/cycle__scene_ouroboros.png" alt="ouroboros · ink & gold"><figcaption>ouroboros · ink &amp; gold</figcaption></figure>
-<figure class="sk"><img loading="lazy" src="assets/showcase/mobius__skeleton_band.png" alt="mobius skeleton"><figcaption>mobius<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/mobius__scene_silk_band.png" alt="silk band · one half-twist"><figcaption>silk band · one half-twist</figcaption></figure></div>
-  <p class="intro dim" style="font-size:14px">One recursive-branching skeleton
-  becomes a river delta and a lightning bolt &mdash; no pixel in common, one
-  structure. Same for the others above.</p>
+  <p class="hero-lead">A river delta and a bolt of lightning look nothing alike.
+  Yet we can recognize the same branching structure in both, express it as a
+  graph, tell it as a story, and reason about it in mathematics.</p>
+  <p class="intro">How does an intelligent agent learn to see beyond the particular
+  things it has experienced? Can a machine acquire a concept that survives a
+  change of appearance, language, or domain? Inspired by Douglas Hofstadter's
+  <em>G&ouml;del, Escher, Bach</em>, GEB-Bench makes these questions experimentally
+  accessible.</p>
+  <div class="hero-visual">
+    <div class="triptych">
+      <figure><img src="assets/showcase/recursion__scene_river_delta.png"
+        alt="An aerial river delta with recursively branching channels"><figcaption>Experience A &middot; river delta</figcaption></figure>
+      <figure class="latent"><img src="assets/showcase/recursion__skeleton_tree.png"
+        alt="A tree graph representing the shared branching structure"><figcaption>Shared abstraction &middot; recursion</figcaption></figure>
+      <figure><img src="assets/showcase/recursion__scene_lightning.png"
+        alt="Lightning with repeatedly branching paths"><figcaption>Experience B &middot; lightning</figcaption></figure>
+    </div>
+    <figcaption>Different physical appearances, one designed structural motif. The question is whether the model can carry the structure from one realization to another.</figcaption>
+  </div>
   <div class="stat-row">
     <div class="stat"><div class="n">25&times;4</div>
       <div class="l">motifs &times; voices</div></div>
@@ -160,8 +232,118 @@
       <div class="l">languages (EN primary, ZH mirror)</div></div>
   </div>
 </header>
+<nav class="nav" aria-label="On this page">
+  <a href="#motivation">Motivation</a><a href="#benchmark">Benchmark</a>
+  <a href="#framework">Framework</a><a href="#results">Results</a>
+  <a href="#morphisms">Structural changes</a><a href="#vision">Research vision</a>
+  <a href="#resources">Resources</a>
+</nav>
 
-<h2><span class="k">framework</span>The cross-modal category</h2>
+<section id="motivation">
+<h2><span class="k">01 &middot; The question</span>Beyond the limits of experience</h2>
+<div class="essay">
+  <p>In <em>Journey to the West</em>, the pilgrims travel through faraway kingdoms, yet
+  many of the meals and customs they encounter retain familiar Chinese forms. An
+  author can imagine a place never visited, but imagination begins with the
+  materials available in experience. The Chinese dragon offers a different
+  example: the body of a serpent, the antlers of a deer, the scales of a fish.
+  By abstracting and recombining what we know, we can conceive of something we
+  have never seen.</p>
+  <p>Intelligence goes further. We can abstract not only features of things,
+  but relations, transformations and invariants. Recursion is not a particular
+  tree, and symmetry is not a particular picture. These concepts allow us to
+  connect seemingly unrelated phenomena and reason about possibilities that
+  we have never encountered.</p>
+  <p class="insight">To understand a world is to acquire a language in which
+  its structure can be expressed, manipulated and transferred.</p>
+</div>
+<div class="concept-strip" aria-label="From observation to new concepts">
+  <div class="concept-card"><span class="step">01 &middot; Perception</span>
+    <h3>Encounter particulars</h3><span class="symbol" aria-hidden="true">A, B, C</span>
+    <p>Finite experience supplies the examples from which we learn.</p></div>
+  <div class="concept-card"><span class="step">02 &middot; Abstraction</span>
+    <h3>Find an invariant</h3><span class="symbol" aria-hidden="true">A, B, C &rarr; z</span>
+    <p>Ignore accidental differences; retain the underlying relation or operation.</p></div>
+  <div class="concept-card"><span class="step">03 &middot; Imagination</span>
+    <h3>Construct new worlds</h3><span class="symbol" aria-hidden="true">z &rarr; X, Y, Z</span>
+    <p>Recombine and transform abstractions to describe previously unseen possibilities.</p></div>
+</div>
+<div class="essay">
+<h3>Concepts as cognitive tools</h3>
+<p>Force and limit are not additional objects in our visual field. They are
+conceptual tools that let us express regularities and reason about change.
+Newton describes gravitation in terms of force; Einstein describes it through
+the geometry of spacetime. Newtonian gravity is recovered in an appropriate
+limit, but the newer language changes what can be expressed and which questions
+can be asked.</p>
+<p>A good abstraction can make a whole class of subsequent problems easier.
+The work of constructing a powerful encoder &mdash; a representation that
+retains what matters &mdash; may pay for itself through a much simpler
+downstream computation. Different descriptions can be useful at different
+scales; the point is to learn when to use, compose or replace them.</p>
+<h3>Scientific discovery as conceptual reconstruction</h3>
+<p>We formulate an abstraction, imagine its consequences, test them through
+experiments and encounter cases where it fails. A new regime may require new
+concepts, not just more accurate estimates of existing ones. The question is
+whether we can build an agent that learns to carry out this process for itself.</p>
+</div>
+<div class="discovery-loop" role="group" aria-label="Conceptual discovery loop: observe, abstract, reason and test, then reconstruct and repeat">
+  <div class="loop-grid">
+    <div class="loop-stage"><b>Observe</b><span>Experience the world</span></div>
+    <div class="loop-stage"><b>Abstract</b><span>Construct concepts and relations</span></div>
+    <div class="loop-stage"><b>Reason &amp; test</b><span>Compose, intervene, change scale</span></div>
+    <div class="loop-stage"><b>Reconstruct</b><span>Revise the language when it fails</span></div>
+  </div>
+  <div class="loop-return">&#8634; A better representation opens new questions, experiments and abstractions.</div>
+</div>
+<div class="essay">
+<p>Over generations, language, mathematics and science have accumulated these
+tools. Human biological cognition has not had to be redesigned for every new
+theory. We inherit descriptions with which earlier generations learned to
+think. How such a cumulative capacity emerged, and whether artificial agents
+can develop it autonomously, motivates our broader research.</p>
+</div>
+</section>
+
+<section id="benchmark">
+<h2><span class="k">02 &middot; Operationalizing abstraction</span>One structure, many voices</h2>
+<p class="lead">GEB-Bench isolates a prerequisite for that vision: the ability to
+recognize a structural invariant and preserve it across different ways of
+expressing it. A concept that can be named in one context but cannot be carried
+to another is a limited tool for reasoning.</p>
+<p>We construct 25 motifs, from recursion and self-reference to symmetry,
+M&ouml;bius structure and interference. Each is realized in four voices &mdash;
+a programmatic graph, a visual scene, a story whose form enacts the motif, and
+a real mathematical theorem with identifying terms masked. The unit is the
+motif rather than a particular graph, pixel arrangement or choice of words.</p>
+<div class="chain">motif&nbsp;z &rarr; <b>skeleton</b> &middot; <b>scene</b> &middot; <b>story</b> &middot; <b>theorem</b></div>
+<details class="read-more"><summary>Explore more realizations of the same structural motifs</summary>
+<div class="showcase"><figure class="sk"><img loading="lazy" src="assets/showcase/recursion__skeleton_tree.png" alt="recursion skeleton"><figcaption>recursion<br>skeleton</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/recursion__scene_river_delta.png" alt="river delta · aerial"><figcaption>river delta · aerial</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/recursion__scene_lightning.png" alt="lightning · long exposure"><figcaption>lightning · long exposure</figcaption></figure>
+<figure class="sk"><img loading="lazy" src="assets/showcase/self_reference__skeleton_frames.png" alt="self_reference skeleton"><figcaption>self_reference<br>skeleton</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/self_reference__scene_droste_study.png" alt="study within study"><figcaption>study within study</figcaption></figure>
+<figure class="sk"><img loading="lazy" src="assets/showcase/cycle__skeleton_ring.png" alt="cycle skeleton"><figcaption>cycle<br>skeleton</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/cycle__scene_ouroboros.png" alt="ouroboros · ink & gold"><figcaption>ouroboros · ink &amp; gold</figcaption></figure>
+<figure class="sk"><img loading="lazy" src="assets/showcase/mobius__skeleton_band.png" alt="mobius skeleton"><figcaption>mobius<br>skeleton</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/mobius__scene_silk_band.png" alt="silk band · one half-twist"><figcaption>silk band · one half-twist</figcaption></figure></div>
+</details>
+<div class="test-grid">
+  <div class="test"><h3>Recognition</h3><p class="question">Can you see the abstraction?</p>
+  <p>Identify a motif from an artifact in one voice, including distractors that
+  share nearby formal properties.</p></div>
+  <div class="test"><h3>Transfer</h3><p class="question">Can you carry it into another world?</p>
+  <p>Match the same invariant across voices, rather than simply naming its label.</p></div>
+  <div class="test"><h3>Transformation</h3><p class="question">Can you reason with it?</p>
+  <p>In the categorical pilot, carry a structural edit from one voice into another.</p>
+  <p><a href="#morphisms">Explore the morphism layer</a></p></div>
+</div>
+<p class="dim">The benchmark supplies a fixed motif library; it does not require
+a model to invent its own concepts. Autonomous concept discovery and reconstruction
+are the broader research questions that these tasks help motivate.</p>
+</section>
+
+<h2 id="framework"><span class="k">03 &middot; Formal framework</span>The cross-modal category</h2>
 <p class="lead">The benchmark is organized by a cross-modal category whose objects
 are abstract structural motifs and whose morphisms are structure-preserving edits.
 The tasks are the natural questions about that category.</p>
@@ -186,17 +368,15 @@ The tasks are the natural questions about that category.</p>
 <div class="def">
   <p class="dhead">Definition 2 (tasks).</p>
   <p><em>Identification</em> for voice $v$ presents $F_v(m)$ and asks for $m$:
-  an approximate right inverse</p>
+  an approximate inverse</p>
   <p>$$R_v \circ F_v \;\approx\; \mathrm{id}_{\mathcal{M}}. \tag{2}$$</p>
   <p><em>Cross-voice matching</em> presents $F_u(m)$ and asks for $F_v(m)$ among
   four candidates: the composite $F_v \circ R_u$. The <em>mapping tax</em> is the
   empirical gap between the two. At the morphism layer, the model is given
-  $F_u(f)$ and $F_v(m)$ and must produce $F_v(m')$; the functors are
-  <em>natural</em> iff, for every $f : m \to m'$,</p>
+  $F_u(f)$ and $F_v(m)$ and must produce $F_v(m')$; a structure-preserving correspondence is <em>natural</em> when, for every $f : m \to m'$,</p>
   <p>$$\eta_{m'} \circ F_u(f) \;=\; F_v(f) \circ \eta_m, \tag{3}$$</p>
   <p>and the task tests whether a model witnesses this square. $F_K$ being most
-  faithful makes $R_K$ the easiest right inverse, so skeleton identification is
-  the recognition ceiling.</p>
+  faithful makes $R_K$ the easiest right inverse, so skeleton identification provides an explicit-structure comparison.</p>
 </div>
 
 <p>Every item is a multiple-choice question with a single ground-truth answer, so
@@ -205,7 +385,7 @@ $1/25 = 4\%$ on the 25-way identification tasks and $1/4 = 25\%$ on the four-way
 matching and adversarial tasks. Node counts, depths and angles are nuisance
 variables &mdash; recorded, never scored.</p>
 
-<h2><span class="k">library</span>25 motifs in seven groups</h2>
+<h2 id="library"><span class="k">The conceptual vocabulary</span>25 motifs in seven groups</h2>
 <p>The motifs were chosen not to tile a taxonomy but to be exquisite &mdash; each a
 recognizable shape of thought in the spirit of <em>G&ouml;del, Escher, Bach</em>,
 from the self-referential fixed point to the tangled hierarchy of a strange loop.
@@ -229,7 +409,7 @@ aid; the scored unit is always the single motif and its invariant.</p>
     <div class="gm">pigeonhole · diagonalization</div></div>
 </div>
 
-<h2><span class="k">examples</span>The story voice: form devices you can check</h2>
+<h2 id="examples"><span class="k">The four voices in practice</span>When the telling itself is the structure</h2>
 <p class="lead">The story voice is the library's most GEB-like component: the
 motif lives not in what the tale says but in <em>how it is told</em>, through a
 form device that a program can verify without judgment calls. Three items from
@@ -301,8 +481,11 @@ self-reference entry, verbatim:</p>
   to itself in one step, with no climb through levels and no second system.</p>
 </div>
 
-<h2><span class="k">results</span>Reading structure, and failing to carry it</h2>
-<p class="lead">Frontier models can <em>recognize</em> an abstract structure in any single voice, yet fail &mdash; systematically &mdash; to <em>carry</em> it from one voice to another. The failure is lawful, not random.</p>
+<h2 id="results"><span class="k">04 &middot; What we found</span>Recognizing a concept is not yet understanding it across worlds</h2>
+<p class="lead">A model can identify a motif in a single voice, yet struggle to match
+the same invariant in another. Across our evaluation of 12 models, recognition
+and cross-voice transfer exhibit a systematic gap. If abstractions are supposed
+to make knowledge reusable, this gap is a central limitation.</p>
 <h3>1 &nbsp;Recognition is not mapping</h3>
 <div class="finding">
   <p class="headline">On the very same scenes, at the very same 4-way odds,
@@ -320,7 +503,7 @@ self-reference entry, verbatim:</p>
 <figure><img src="assets/figs/mapping_gap_v2.png" alt="recognition vs mapping gap">
   <figcaption>Chance-corrected &kappa;: within-family identification (recognition)
   vs cross-voice matching (mapping), on the same scenes.</figcaption></figure>
-<h3>2 &nbsp;Scale feeds recognition, not mapping</h3>
+<h3>2 &nbsp;In one model family, scale improves recognition but not mapping</h3>
 <div class="finding">
   <p class="headline">Growing a model 7B&nbsp;&rarr;&nbsp;14B lifts recognition
   by <span class="num">+27 points</span> and moves mapping
@@ -330,8 +513,7 @@ self-reference entry, verbatim:</p>
   (p&nbsp;=&nbsp;2&times;10<sup>-9</sup>), while story&nbsp;&rarr;&nbsp;theorem
   matching stays pinned at
   <span class="num">34.7% &rarr; 34.7%</span>
-  (14 items flip each way; p&nbsp;=&nbsp;1.0). A bigger model reads structure
-  better and transports it no better at all.</p>
+  (14 items flip each way; p&nbsp;=&nbsp;1.0). In this controlled comparison, the larger model reads structure better without improving transfer.</p>
 </div>
 <h3>3 &nbsp;Errors live in conceptual geometry</h3>
 <div class="finding">
@@ -368,9 +550,7 @@ self-reference entry, verbatim:</p>
   <p class="headline">When two frontier models miss the same item, they pick the
   <em>same</em> wrong motif up to <span class="num">80%</span> of the time.</p>
   <p>GPT-5.5 and Gemini 3.1 Pro &mdash; different vendors, different training data &mdash; converge
-  on the same conceptual confusions on the same stimuli. The hard boundaries are
-  properties of the structures, not quirks of one model &mdash; which is what a
-  benchmark should measure.</p>
+  on the same conceptual confusions on the same stimuli. The agreement suggests that some difficult boundaries are shared across models rather than being idiosyncratic to a single system.</p>
 </div>
 <h3>6 &nbsp;Structure survives translation</h3>
 <div class="finding">
@@ -387,12 +567,15 @@ self-reference entry, verbatim:</p>
 itself could least often render faithfully (rank correlation
 &rho;&nbsp;=&nbsp;&minus;0.45): the strange loops and figure&ndash;grounds that
 are hard to <em>draw</em> are hard to <em>read</em>.</p>
-<h2><span class="k">resources</span>Dataset &amp; code</h2>
-<p>All 1,156 items, the 25-motif library (real theorems + form devices), the
-generation and evaluation harness, and the analysis scripts are open. Code is
-MIT; the dataset is CC-BY-4.0.</p>
-<p><a href="https://github.com/tongmd/GEB-benchmark">github.com/tongmd/GEB-benchmark</a></p>
-<h2><span class="k">morphism layer</span>Functorial abstraction</h2>
+<div class="implication">
+<p><b>What these results mean for the larger question.</b> A learned label or
+successful within-voice classification is not sufficient evidence of a portable
+concept. The cross-voice tasks test whether a model can recover and reuse a
+structure despite a change in the representational language. The results do not
+establish the model's internal mechanism, but they give us a behavioral target
+for more general concept learning.</p>
+</div>
+<h2 id="morphisms"><span class="k">05 &middot; From objects to operations</span>Can a model transfer a structural change?</h2>
 <p>A categorical pilot, now a section of the paper: can a model apply a
 <em>structural change</em> (BEFORE&rarr;AFTER) to the same structure told in
 another voice? Models that reliably detect the change transport it far better in the
@@ -400,6 +583,38 @@ theorem voice than in the story voice, where four of six models fall to
 chance &mdash; the mapping tax, lifted from objects to morphisms. All arms run
 through a single unified inference API at a pinned model version.
 <a href="catlab-demo.html">See the five task types &amp; live examples &rarr;</a></p>
+
+<section class="vision" id="vision">
+<h2><span class="k">06 &middot; Research vision</span>Learning how to invent new ways of thinking</h2>
+<div class="essay">
+<p>Our long-term goal is not a model that memorizes more motifs. It is an
+intelligent agent that starts with limited experience, explores its environment
+out of curiosity, discovers representations, composes them, and tests their
+consequences in new situations.</p>
+<p>When an abstraction fails at another scale or under a counterfactual
+intervention, the agent should learn to reconstruct its representation. An
+important open problem is how to make that learning work in practice:
+a collection of hard examples need not be more informative than broad ordinary
+experience, and reducing prediction error alone does not guarantee useful
+conceptual change.</p>
+<p>We would like to measure not only how accurately an agent reasons with the
+concepts it has acquired, but whether its new concepts reduce the computational
+cost of subsequent reasoning and improve its capacity for further discovery.
+Language is part of this story: a medium for accumulating, transmitting and
+revising cognitive tools.</p>
+<p>GEB-Bench provides a concrete starting point. Recognition, transfer and
+structural transformation are experimentally accessible steps toward the
+larger ambition of autonomous abstraction. They are not themselves tests of
+open-ended conceptual discovery.</p>
+<p class="insight">Can we build a machine that learns not only what is known,
+but how to construct increasingly powerful languages for understanding reality?</p>
+</div>
+</section>
+<h2 id="resources"><span class="k">Resources</span>Dataset &amp; code</h2>
+<p>All 1,156 items, the 25-motif library (real theorems + form devices), the
+generation and evaluation harness, and the analysis scripts are open. Code is
+MIT; the dataset is CC-BY-4.0.</p>
+<p><a href="https://github.com/tongmd/GEBBench">github.com/tongmd/GEBBench</a></p>
 <h2 id="citation"><span class="k">citation</span>BibTeX</h2>
 <pre class="bibtex">@misc{zhang2026gebbench,
   title         = {GEB-Bench: Abstract Structures Told in Many Voices},
@@ -410,7 +625,7 @@ through a single unified inference API at a pinned model version.
   primaryClass  = {cs.CV},
   url           = {https://arxiv.org/abs/2608.04111}
 }</pre>
-<footer>GEB&nbsp;Benchmark · see a scene, grasp a structure ·
+<footer>GEB-Bench · abstract structures told in many voices ·
   25 motifs &times; 4 voices, 1,156 items · scenes: gpt-image with programmatic
   skeleton references · stories: form-device constrained, dual-screened ·
   code MIT, data CC-BY-4.0</footer>
