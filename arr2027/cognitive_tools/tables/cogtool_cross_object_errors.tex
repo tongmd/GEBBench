@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Model & Condition & Errors & Target (\%) & Source (\%) & Identity (\%) & Wrong edit (\%) & Invalid \\
+\midrule
+GPT-6 Luna & Direct & 90 & 71.1 & 1.1 & 14.4 & 13.3 & 0 \\
+GPT-6 Luna & Generic CoT & 87 & 70.1 & 3.4 & 13.8 & 12.6 & 0 \\
+GPT-6 Luna & Abstract tool & 83 & 92.8 & 0.0 & 6.0 & 1.2 & 0 \\
+\midrule
+Gemini 4 Hydrogen & Direct & 84 & 91.7 & 1.2 & 1.2 & 6.0 & 0 \\
+Gemini 4 Hydrogen & Generic CoT & 76 & 81.6 & 2.6 & 0.0 & 15.8 & 0 \\
+Gemini 4 Hydrogen & Abstract tool & 75 & 81.3 & 0.0 & 0.0 & 13.3 & 4 \\
+\midrule
+Claude Haiku 5.5 & Direct & 85 & 60.0 & 4.7 & 29.4 & 5.9 & 0 \\
+Claude Haiku 5.5 & Generic CoT & 83 & 72.3 & 6.0 & 12.0 & 9.6 & 0 \\
+Claude Haiku 5.5 & Abstract tool & 87 & 78.2 & 0.0 & 14.9 & 6.9 & 0 \\
+\bottomrule
+\end{tabular}

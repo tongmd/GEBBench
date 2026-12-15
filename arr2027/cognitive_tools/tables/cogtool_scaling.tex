@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Condition & $n$ & Acc. (\%) & Input tokens & Output tokens & $\alpha$ \\
+\midrule
+GPT-6 Luna & Default & 100 & 92.0 & 160 & 399.9 & 0.134 \\
+GPT-6 Luna & Concrete trace & 100 & 96.0 & 189 & 1190.8 & 0.241 \\
+GPT-6 Luna & Invariant tool & 100 & 78.0 & 240 & 755.9 & -0.035 \\
+\midrule
+Gemini 4 Hydrogen & Default & 100 & 100.0 & 191 & 1287.3 & 0.103 \\
+Gemini 4 Hydrogen & Concrete trace & 100 & 100.0 & 221 & 2461.6 & 0.145 \\
+Gemini 4 Hydrogen & Invariant tool & 100 & 100.0 & 269 & 1276.3 & -0.027 \\
+\midrule
+Claude Haiku 5.5 & Default & 100 & 99.0 & 237 & 1232.4 & 0.130 \\
+Claude Haiku 5.5 & Concrete trace & 100 & 97.0 & 285 & 2664.7 & 0.207 \\
+Claude Haiku 5.5 & Invariant tool & 100 & 98.0 & 365 & 1994.5 & 0.012 \\
+\bottomrule
+\end{tabular}

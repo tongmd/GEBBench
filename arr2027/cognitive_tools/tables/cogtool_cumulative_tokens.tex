@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Recipient & Encoder & $K=1$ & $K=2$ & $K=3$ & $K=4$ & $K=5$ & $K^*$ \\
+\midrule
+GPT-6 Luna & None & 3241 & 6882 & 9535 & 12350 & 14185 & Reference \\
+GPT-6 Luna & GPT-6 Luna & 3140 & 4398 & 5195 & 6527 & 6988 & $1$ \\
+GPT-6 Luna & Gemini 4 Hydrogen & 4172 & 5363 & 6086 & 7320 & 7790 & $2$ \\
+\midrule
+Gemini 4 Hydrogen & None & 3791 & 7136 & 9955 & 13074 & 15015 & Reference \\
+Gemini 4 Hydrogen & Gemini 4 Hydrogen & 4513 & 6355 & 7837 & 10046 & 11134 & $2$ \\
+Gemini 4 Hydrogen & GPT-6 Luna & 3422 & 4825 & 5713 & 7955 & 8583 & $1$ \\
+\midrule
+Claude Haiku 5.5 & None & 5034 & 9768 & 14824 & 19858 & 22798 & Reference \\
+Claude Haiku 5.5 & Claude Haiku 5.5 & 6041 & 7917 & 9634 & 12277 & 13524 & $2$ \\
+Claude Haiku 5.5 & Gemini 4 Hydrogen & 5840 & 7747 & 9872 & 11509 & 12523 & $2$ \\
+\bottomrule
+\end{tabular}

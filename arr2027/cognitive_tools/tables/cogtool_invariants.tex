@@ -1,0 +1,29 @@
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Condition & $n$ & Acc. (\%) & Input tokens & Output tokens \\
+\midrule
+GPT-6 Luna & Misaligned invariants & 210 & 43.3 & 1669 & 3202.6 \\
+GPT-6 Luna & No menu & 210 & 58.6 & 1315 & 1061.8 \\
+GPT-6 Luna & Names only & 210 & 75.2 & 1339 & 420.6 \\
+GPT-6 Luna & Pure invariants & 210 & 80.0 & 1605 & 527.8 \\
+GPT-6 Luna & Pure invariants + reasoning & 210 & 80.0 & 1686 & 1002.5 \\
+GPT-6 Luna & Operational menu & 210 & 77.1 & 3038 & 578.2 \\
+GPT-6 Luna & Operational menu + reasoning & 210 & 81.0 & 3100 & 856.5 \\
+\midrule
+Gemini 4 Hydrogen & Misaligned invariants & 210 & 68.6 & 1972 & 2846.8 \\
+Gemini 4 Hydrogen & No menu & 210 & 71.9 & 1778 & 4561.5 \\
+Gemini 4 Hydrogen & Names only & 210 & 87.6 & 1706 & 1635.0 \\
+Gemini 4 Hydrogen & Pure invariants & 210 & 88.1 & 2008 & 1405.7 \\
+Gemini 4 Hydrogen & Pure invariants + reasoning & 210 & 88.1 & 2079 & 2271.5 \\
+Gemini 4 Hydrogen & Operational menu & 210 & 87.6 & 4429 & 2176.8 \\
+Gemini 4 Hydrogen & Operational menu + reasoning & 210 & 87.6 & 5340 & 2377.8 \\
+\midrule
+Claude Haiku 5.5 & Misaligned invariants & 210 & 43.8 & 2517 & 3903.8 \\
+Claude Haiku 5.5 & No menu & 210 & 30.0 & 2286 & 167.8 \\
+Claude Haiku 5.5 & Names only & 210 & 73.8 & 1756 & 1476.9 \\
+Claude Haiku 5.5 & Pure invariants & 210 & 78.1 & 2185 & 1315.5 \\
+Claude Haiku 5.5 & Pure invariants + reasoning & 210 & 81.9 & 2297 & 2987.3 \\
+Claude Haiku 5.5 & Operational menu & 210 & 54.8 & 5814 & 134.7 \\
+Claude Haiku 5.5 & Operational menu + reasoning & 210 & 64.8 & 5916 & 453.2 \\
+\bottomrule
+\end{tabular}

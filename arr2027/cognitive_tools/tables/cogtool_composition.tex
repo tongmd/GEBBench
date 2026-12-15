@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Condition & $n$ & Acc. (\%) & Input tokens & Output tokens & Step 1 share (\%) \\
+\midrule
+GPT-6 Luna & Direct & 72 & 58.3 & 1368 & 1543.3 & 56.7 \\
+GPT-6 Luna & Generic CoT & 72 & 54.2 & 1397 & 2115.8 & 60.6 \\
+GPT-6 Luna & Abstract tool & 72 & 91.7 & 1887 & 2210.0 & 50.0 \\
+\midrule
+Gemini 4 Hydrogen & Direct & 72 & 83.3 & 1759 & 1269.4 & 100.0 \\
+Gemini 4 Hydrogen & Generic CoT & 72 & 83.3 & 1457 & 1563.4 & 100.0 \\
+Gemini 4 Hydrogen & Abstract tool & 72 & 97.2 & 2005 & 1768.9 & 100.0 \\
+\midrule
+Claude Haiku 5.5 & Direct & 72 & 48.6 & 1988 & 3647.4 & 43.2 \\
+Claude Haiku 5.5 & Generic CoT & 72 & 48.6 & 1855 & 6746.8 & 45.9 \\
+Claude Haiku 5.5 & Abstract tool & 72 & 91.7 & 2591 & 5105.8 & 83.3 \\
+\bottomrule
+\end{tabular}

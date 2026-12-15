@@ -1,0 +1,32 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Model & Tool & Reference & $\Delta$ (pp) & 95\% CI (pp) & $p$ \\
+\midrule
+GPT-6 Luna & Pure invariants & No menu & $+21.4$ & $[14.8, 28.6]$ & $<0.001$ \\
+GPT-6 Luna & Self-induced tool & Raw & $-12.8$ & $[-19.2, -7.2]$ & $<0.001$ \\
+GPT-6 Luna & Inherited tool & Raw & $-8.8$ & $[-14.4, -4.0]$ & $0.003$ \\
+GPT-6 Luna & Scale invariance & Default & $-14.0$ & $[-22.0, -6.0]$ & $0.003$ \\
+GPT-6 Luna & Composition & Direct & $+33.3$ & $[22.2, 44.4]$ & $<0.001$ \\
+GPT-6 Luna & Composition & Generic CoT & $+37.5$ & $[26.4, 48.6]$ & $<0.001$ \\
+GPT-6 Luna & Isomorphism & Direct & $+8.9$ & $[2.1, 15.1]$ & $0.016$ \\
+GPT-6 Luna & Isomorphism & Generic CoT & $+8.3$ & $[1.6, 15.1]$ & $0.023$ \\
+\midrule
+Gemini 4 Hydrogen & Pure invariants & No menu & $+16.2$ & $[11.0, 21.4]$ & $<0.001$ \\
+Gemini 4 Hydrogen & Self-induced tool & Raw & $-4.8$ & $[-9.6, -0.8]$ & $0.070$ \\
+Gemini 4 Hydrogen & Inherited tool & Raw & $-13.6$ & $[-20.0, -8.0]$ & $<0.001$ \\
+Gemini 4 Hydrogen & Scale invariance & Default & $+0.0$ & $[0.0, 0.0]$ & $1.000$ \\
+Gemini 4 Hydrogen & Composition & Direct & $+13.9$ & $[6.9, 22.2]$ & $0.002$ \\
+Gemini 4 Hydrogen & Composition & Generic CoT & $+13.9$ & $[6.9, 22.2]$ & $0.002$ \\
+Gemini 4 Hydrogen & Isomorphism & Direct & $+9.4$ & $[4.2, 15.1]$ & $0.001$ \\
+Gemini 4 Hydrogen & Isomorphism & Generic CoT & $+3.6$ & $[-1.6, 8.3]$ & $0.210$ \\
+\midrule
+Claude Haiku 5.5 & Pure invariants & No menu & $+48.1$ & $[40.0, 56.2]$ & $<0.001$ \\
+Claude Haiku 5.5 & Self-induced tool & Raw & $-9.6$ & $[-16.0, -4.0]$ & $0.004$ \\
+Claude Haiku 5.5 & Inherited tool & Raw & $-5.6$ & $[-11.2, -0.8]$ & $0.065$ \\
+Claude Haiku 5.5 & Scale invariance & Default & $-1.0$ & $[-5.0, 2.0]$ & $1.000$ \\
+Claude Haiku 5.5 & Composition & Direct & $+43.1$ & $[31.9, 54.2]$ & $<0.001$ \\
+Claude Haiku 5.5 & Composition & Generic CoT & $+43.1$ & $[31.9, 54.2]$ & $<0.001$ \\
+Claude Haiku 5.5 & Isomorphism & Direct & $+15.6$ & $[8.9, 22.4]$ & $<0.001$ \\
+Claude Haiku 5.5 & Isomorphism & Generic CoT & $+12.5$ & $[5.7, 19.3]$ & $<0.001$ \\
+\bottomrule
+\end{tabular}
