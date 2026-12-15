@@ -1,0 +1,1530 @@
+{
+ "model": "gemini-4-hydrogen",
+ "api_failure_history": [
+  {
+   "id": "xv:scene_glass_jewel_window:coprime_orbit",
+   "ts": 1797342818.73759,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_banquet_red_sash:coprime_orbit",
+   "ts": 1797342820.367083,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_vineyard_hills:figure_ground",
+   "ts": 1797342822.0369952,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3245, 'completion_tokens': 8192, 'total_tokens': 11437, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:self_reference_en_s2",
+   "ts": 1797342853.278483,
+   "error": "empty or truncated response: content_filter, usage {'prompt_tokens': 864, 'completion_tokens': 0, 'total_tokens': 864, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 0}, 'prompt_tokens_details': {'audio_tokens",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_rail_terminal:convergence",
+   "ts": 1797342869.4292061,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1739, 'completion_tokens': 8192, 'total_tokens': 9931, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_ponds:projective_duality",
+   "ts": 1797342885.679182,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1747, 'completion_tokens': 8192, 'total_tokens': 9939, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_archive_boxes:tiling",
+   "ts": 1797342926.881216,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1612, 'completion_tokens': 8192, 'total_tokens': 9804, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_two_ripples:interference",
+   "ts": 1797342942.57172,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1730, 'completion_tokens': 8192, 'total_tokens': 9922, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_papercut:figure_ground",
+   "ts": 1797342951.107472,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1503, 'completion_tokens': 8192, 'total_tokens': 9695, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_fountain_basin:interference",
+   "ts": 1797342955.272841,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1779, 'completion_tokens': 8192, 'total_tokens': 9971, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_salt_parking_lot:isomorphism",
+   "ts": 1797342975.294327,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_theater_arches:nesting",
+   "ts": 1797342989.786439,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1581, 'completion_tokens': 8198, 'total_tokens': 9779, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8198}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_oak_year:cycle",
+   "ts": 1797342990.450408,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1789, 'completion_tokens': 8192, 'total_tokens': 9981, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:contraction_fixed_point_en_s3",
+   "ts": 1797343030.95027,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 608, 'completion_tokens': 8192, 'total_tokens': 8800, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_mountain_water:cycle",
+   "ts": 1797343039.9495308,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2451, 'completion_tokens': 8192, 'total_tokens': 10643, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_prayer_banners:braiding",
+   "ts": 1797343048.238452,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1567, 'completion_tokens': 8192, 'total_tokens': 9759, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_chocolate_plaque:self_reference",
+   "ts": 1797343052.440809,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1662, 'completion_tokens': 8192, 'total_tokens': 9854, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:cycle_en_s4",
+   "ts": 1797343076.5824618,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 696, 'completion_tokens': 8195, 'total_tokens': 8891, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8195}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_glasshouse_bench:strange_loop",
+   "ts": 1797343080.405975,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1311, 'completion_tokens': 8192, 'total_tokens': 9503, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_fruit_crates:tiling",
+   "ts": 1797343092.078003,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1649, 'completion_tokens': 8192, 'total_tokens': 9841, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_tree_and_roots:isomorphism",
+   "ts": 1797343111.8712058,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_courtyard_cistern:interference",
+   "ts": 1797343166.622081,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1759, 'completion_tokens': 8197, 'total_tokens': 9956, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8197}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_bowl_marble_trace:contraction_fixed_point",
+   "ts": 1797343221.217862,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1567, 'completion_tokens': 8192, 'total_tokens': 9759, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_candle_wax_oil:recursion",
+   "ts": 1797343234.0078259,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3254, 'completion_tokens': 8192, 'total_tokens': 11446, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:interference_en_s3",
+   "ts": 1797343235.737047,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2523, 'completion_tokens': 8192, 'total_tokens': 10715, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_spiderweb_dewfall:projective_duality",
+   "ts": 1797343239.4750478,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_hair_braid:braiding",
+   "ts": 1797343252.529928,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1663, 'completion_tokens': 8192, 'total_tokens': 9855, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_pan_channels:coprime_orbit",
+   "ts": 1797343318.704128,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1887, 'completion_tokens': 8192, 'total_tokens': 10079, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:self_reference_en_s2",
+   "ts": 1797343318.962025,
+   "error": "empty or truncated response: content_filter, usage {'prompt_tokens': 2575, 'completion_tokens': 0, 'total_tokens': 2575, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 0}, 'prompt_tokens_details': {'audio_toke",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_vineyard_hills:figure_ground",
+   "ts": 1797343322.293966,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1517, 'completion_tokens': 8192, 'total_tokens': 9709, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797343345.87134,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1773, 'completion_tokens': 8192, 'total_tokens': 9965, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_woven_basket_lip:coprime_orbit",
+   "ts": 1797343370.620851,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:nesting_en_s4",
+   "ts": 1797343402.214494,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 748, 'completion_tokens': 8192, 'total_tokens': 8940, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_vineyard_hills:figure_ground",
+   "ts": 1797343417.506562,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1582, 'completion_tokens': 8192, 'total_tokens': 9774, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:self_reference_en_s3",
+   "ts": 1797343423.775455,
+   "error": "empty or truncated response: content_filter, usage {'prompt_tokens': 1034, 'completion_tokens': 0, 'total_tokens': 1034, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 0}, 'prompt_tokens_details': {'audio_toke",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_lantern_ceiling:tiling",
+   "ts": 1797343445.6447659,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1696, 'completion_tokens': 8192, 'total_tokens': 9888, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_bath_floor_mosaic:coprime_orbit",
+   "ts": 1797343472.2458591,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_cave_rail_yard:isomorphism",
+   "ts": 1797343507.682851,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1723, 'completion_tokens': 8195, 'total_tokens': 9918, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8195}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_dark_lit_window:symmetry_breaking",
+   "ts": 1797343513.655246,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1520, 'completion_tokens': 8195, 'total_tokens': 9715, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8195}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_chapel_carpets:contraction_fixed_point",
+   "ts": 1797343570.277735,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3254, 'completion_tokens': 8192, 'total_tokens': 11446, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_homing_birds:convergence",
+   "ts": 1797343618.97359,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1674, 'completion_tokens': 8192, 'total_tokens': 9866, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_joinery_bench:projective_duality",
+   "ts": 1797343646.6471622,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1524, 'completion_tokens': 8193, 'total_tokens': 9717, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8193}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_film_strip:mobius",
+   "ts": 1797343649.998065,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1535, 'completion_tokens': 8194, 'total_tokens': 9729, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8194}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_basins:figure_ground",
+   "ts": 1797343652.897944,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1657, 'completion_tokens': 8192, 'total_tokens': 9849, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_day_night_birds:figure_ground",
+   "ts": 1797343653.917312,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:contraction_fixed_point_en_s2",
+   "ts": 1797343695.220979,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 628, 'completion_tokens': 8192, 'total_tokens': 8820, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_dew_grass_filament:coprime_orbit",
+   "ts": 1797343721.847351,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1517, 'completion_tokens': 8192, 'total_tokens': 9709, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_cave_rail_yard:isomorphism",
+   "ts": 1797343723.498518,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1478, 'completion_tokens': 8192, 'total_tokens': 9670, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_constellations:isomorphism",
+   "ts": 1797343732.5796301,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1732, 'completion_tokens': 8192, 'total_tokens': 9924, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_ant_nest:convergence",
+   "ts": 1797343736.6747599,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1583, 'completion_tokens': 8195, 'total_tokens': 9778, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8195}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_film_strip:mobius",
+   "ts": 1797343753.239452,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1644, 'completion_tokens': 8192, 'total_tokens': 9836, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_candle_wax_oil:recursion",
+   "ts": 1797343776.4018009,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1578, 'completion_tokens': 8192, 'total_tokens': 9770, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_glasshouse_bench:strange_loop",
+   "ts": 1797343778.3591402,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1546, 'completion_tokens': 8192, 'total_tokens': 9738, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_stained_glass_lead:projective_duality",
+   "ts": 1797343826.768397,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1607, 'completion_tokens': 8192, 'total_tokens': 9799, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_tea_steam_bowls:projective_duality",
+   "ts": 1797343837.469907,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1561, 'completion_tokens': 8192, 'total_tokens': 9753, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_laundry_baskets:tiling",
+   "ts": 1797343860.818971,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1605, 'completion_tokens': 8192, 'total_tokens': 9797, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_orchard_crates:alternation",
+   "ts": 1797343877.560011,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1307, 'completion_tokens': 8192, 'total_tokens': 9499, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_bath_floor_mosaic:coprime_orbit",
+   "ts": 1797343891.287255,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1899, 'completion_tokens': 8192, 'total_tokens': 10091, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_market_still_life:symmetry",
+   "ts": 1797343901.5270069,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1653, 'completion_tokens': 8192, 'total_tokens': 9845, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_seaweed_silk_shop:isomorphism",
+   "ts": 1797343902.4808269,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1653, 'completion_tokens': 8192, 'total_tokens': 9845, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_sushi_tray:self_reference",
+   "ts": 1797343907.5477061,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1631, 'completion_tokens': 8192, 'total_tokens': 9823, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_silk_band:mobius",
+   "ts": 1797343907.86789,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1632, 'completion_tokens': 8192, 'total_tokens': 9824, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_seaweed_silk_shop:isomorphism",
+   "ts": 1797343911.653053,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1503, 'completion_tokens': 8192, 'total_tokens': 9695, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_tea_steam_bowls:projective_duality",
+   "ts": 1797343944.611476,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_reading_cubbies:tiling",
+   "ts": 1797344041.4048839,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1692, 'completion_tokens': 8192, 'total_tokens': 9884, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:contraction_fixed_point_en_s0",
+   "ts": 1797344042.344209,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 605, 'completion_tokens': 8192, 'total_tokens': 8797, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_dew_grass_filament:coprime_orbit",
+   "ts": 1797344076.415434,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:strange_loop_en_s2",
+   "ts": 1797344091.982529,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 568, 'completion_tokens': 8192, 'total_tokens': 8760, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s0",
+   "ts": 1797344093.164479,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 618, 'completion_tokens': 8192, 'total_tokens': 8810, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:figure_ground_en_s2",
+   "ts": 1797344106.664628,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 466, 'completion_tokens': 8192, 'total_tokens': 8658, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_reading_cubbies:tiling",
+   "ts": 1797344133.411666,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1305, 'completion_tokens': 8192, 'total_tokens': 9497, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_salt_ponds:projective_duality",
+   "ts": 1797344146.8162282,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_day_night_birds:figure_ground",
+   "ts": 1797344171.8040042,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1654, 'completion_tokens': 8192, 'total_tokens': 9846, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_vineyard_road:spiral",
+   "ts": 1797344212.522676,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1604, 'completion_tokens': 8192, 'total_tokens': 9796, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_mushroom_trays:figure_ground",
+   "ts": 1797344214.8748631,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1665, 'completion_tokens': 8192, 'total_tokens': 9857}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_banquet_red_sash:coprime_orbit",
+   "ts": 1797344219.485913,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1842, 'completion_tokens': 8192, 'total_tokens': 10034, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_tea_steam_bowls:projective_duality",
+   "ts": 1797344252.95219,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3245, 'completion_tokens': 8192, 'total_tokens': 11437, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_banquet_red_sash:coprime_orbit",
+   "ts": 1797344275.356488,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3254, 'completion_tokens': 8192, 'total_tokens': 11446, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_bowl_marble_trace:contraction_fixed_point",
+   "ts": 1797344336.525972,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1687, 'completion_tokens': 8192, 'total_tokens': 9879, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:self_reference_en_s2",
+   "ts": 1797344362.886612,
+   "error": "empty or truncated response: content_filter, usage {'prompt_tokens': 864, 'completion_tokens': 0, 'total_tokens': 864, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 0}, 'prompt_tokens_details': {'audio_tokens",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_salt_parking_lot:isomorphism",
+   "ts": 1797344386.099929,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_ponds:projective_duality",
+   "ts": 1797344393.407434,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1747, 'completion_tokens': 8192, 'total_tokens': 9939, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_banquet_red_sash:coprime_orbit",
+   "ts": 1797344396.856709,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_vineyard_hills:figure_ground",
+   "ts": 1797344403.4273212,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3245, 'completion_tokens': 8192, 'total_tokens': 11437, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "adv4:scene_glasshouse_bench:strange_loop",
+   "ts": 1797344416.255074,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1311, 'completion_tokens': 8192, 'total_tokens': 9503, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_prayer_banners:braiding",
+   "ts": 1797344418.785387,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1567, 'completion_tokens': 8192, 'total_tokens': 9759, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_glass_jewel_window:coprime_orbit",
+   "ts": 1797344422.988677,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:nesting_en_s4",
+   "ts": 1797344424.927244,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 748, 'completion_tokens': 8192, 'total_tokens': 8940, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797344436.5931258,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1773, 'completion_tokens': 8192, 'total_tokens': 9965, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_bath_floor_mosaic:coprime_orbit",
+   "ts": 1797344447.5357928,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_woven_basket_lip:coprime_orbit",
+   "ts": 1797344449.195534,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_lantern_ceiling:tiling",
+   "ts": 1797344457.023223,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1696, 'completion_tokens': 8192, 'total_tokens': 9888, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_cave_rail_yard:isomorphism",
+   "ts": 1797344457.360107,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1723, 'completion_tokens': 8192, 'total_tokens': 9915, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_vineyard_hills:figure_ground",
+   "ts": 1797344459.9428842,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1582, 'completion_tokens': 8192, 'total_tokens': 9774, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_homing_birds:convergence",
+   "ts": 1797344461.3508961,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1674, 'completion_tokens': 8192, 'total_tokens': 9866, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_day_night_birds:figure_ground",
+   "ts": 1797344466.1600242,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_chapel_carpets:contraction_fixed_point",
+   "ts": 1797344476.231981,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3254, 'completion_tokens': 8192, 'total_tokens': 11446, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_constellations:isomorphism",
+   "ts": 1797344499.319196,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1732, 'completion_tokens': 8192, 'total_tokens': 9924, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_stained_glass_lead:projective_duality",
+   "ts": 1797344517.173023,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1607, 'completion_tokens': 8192, 'total_tokens': 9799, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_seaweed_silk_shop:isomorphism",
+   "ts": 1797344525.1239228,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1653, 'completion_tokens': 8192, 'total_tokens': 9845, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_cave_rail_yard:isomorphism",
+   "ts": 1797344535.248915,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1478, 'completion_tokens': 8193, 'total_tokens': 9671, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8193}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_film_strip:mobius",
+   "ts": 1797344541.680752,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1644, 'completion_tokens': 8195, 'total_tokens': 9839, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8195}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_candle_wax_oil:recursion",
+   "ts": 1797344542.006305,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1578, 'completion_tokens': 8192, 'total_tokens': 9770, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:contraction_fixed_point_en_s0",
+   "ts": 1797344545.021972,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 605, 'completion_tokens': 8192, 'total_tokens': 8797, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_glasshouse_bench:strange_loop",
+   "ts": 1797344546.7966468,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1546, 'completion_tokens': 8192, 'total_tokens': 9738, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_seaweed_silk_shop:isomorphism",
+   "ts": 1797344550.6805031,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1503, 'completion_tokens': 8192, 'total_tokens': 9695, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_bath_floor_mosaic:coprime_orbit",
+   "ts": 1797344551.250441,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1899, 'completion_tokens': 8192, 'total_tokens': 10091, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_dew_grass_filament:coprime_orbit",
+   "ts": 1797344560.586358,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s0",
+   "ts": 1797344572.5046241,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 618, 'completion_tokens': 8192, 'total_tokens': 8810, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_salt_ponds:projective_duality",
+   "ts": 1797344592.12522,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_banquet_red_sash:coprime_orbit",
+   "ts": 1797344606.684683,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1842, 'completion_tokens': 8193, 'total_tokens': 10035, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8193}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_tea_steam_bowls:projective_duality",
+   "ts": 1797344611.783626,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3245, 'completion_tokens': 8192, 'total_tokens': 11437, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_lantern_ceiling:tiling",
+   "ts": 1797344669.5540311,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1696, 'completion_tokens': 8192, 'total_tokens': 9888, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_stained_glass_lead:projective_duality",
+   "ts": 1797344682.8598242,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1607, 'completion_tokens': 8192, 'total_tokens': 9799, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_woven_basket_lip:coprime_orbit",
+   "ts": 1797344695.709034,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797344703.5129411,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1773, 'completion_tokens': 8192, 'total_tokens': 9965, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_vineyard_hills:figure_ground",
+   "ts": 1797344706.589313,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1582, 'completion_tokens': 8192, 'total_tokens': 9774, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_day_night_birds:figure_ground",
+   "ts": 1797344709.680726,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_constellations:isomorphism",
+   "ts": 1797344715.053662,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1732, 'completion_tokens': 8197, 'total_tokens': 9929, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8197}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "scene:scene_chapel_carpets:contraction_fixed_point",
+   "ts": 1797344723.133301,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3254, 'completion_tokens': 8192, 'total_tokens': 11446, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_glass_jewel_window:coprime_orbit",
+   "ts": 1797344723.5411499,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1820, 'completion_tokens': 8192, 'total_tokens': 10012, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_ponds:projective_duality",
+   "ts": 1797344732.600659,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1747, 'completion_tokens': 8192, 'total_tokens': 9939, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_cave_rail_yard:isomorphism",
+   "ts": 1797344733.476693,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1478, 'completion_tokens': 8192, 'total_tokens': 9670, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_cave_rail_yard:isomorphism",
+   "ts": 1797344738.153652,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1723, 'completion_tokens': 8192, 'total_tokens': 9915, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_bath_floor_mosaic:coprime_orbit",
+   "ts": 1797344743.114895,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1899, 'completion_tokens': 8196, 'total_tokens': 10095, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8196}, 'prompt_tokens_details': {'aud",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_candle_wax_oil:recursion",
+   "ts": 1797344749.7709079,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1578, 'completion_tokens': 8192, 'total_tokens': 9770, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:contraction_fixed_point_en_s0",
+   "ts": 1797344755.967414,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 605, 'completion_tokens': 8192, 'total_tokens': 8797, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s0",
+   "ts": 1797344757.34032,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 618, 'completion_tokens': 8196, 'total_tokens': 8814, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8196}, 'prompt_tokens_details': {'audio",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_dew_grass_filament:coprime_orbit",
+   "ts": 1797344759.377794,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1673, 'completion_tokens': 8192, 'total_tokens': 9865, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_glasshouse_bench:strange_loop",
+   "ts": 1797344762.543775,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1546, 'completion_tokens': 8192, 'total_tokens': 9738, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_seaweed_silk_shop:isomorphism",
+   "ts": 1797344771.070548,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1503, 'completion_tokens': 8192, 'total_tokens': 9695, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_salt_ponds:projective_duality",
+   "ts": 1797344786.101102,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703, 'completion_tokens_details': {'audio_tokens': 0, 'reasoning_tokens': 8192}, 'prompt_tokens_details': {'audi",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_cave_rail_yard:isomorphism",
+   "ts": 1797344944.3067148,
+   "error": "HTTPSConnectionPool(host='api.chatanywhere.tech', port=443): Read timed out. (read timeout=150)",
+   "reasoning_effort": "low",
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  }
+ ],
+ "recovery_settings": {
+  "xvs:convergence_en_s0": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_vineyard_hills:figure_ground": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_ant_nest:convergence": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_woven_basket_lip:coprime_orbit": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_lantern_ceiling:tiling": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_glass_jewel_window:coprime_orbit": {
+   "reasoning_effort": "low"
+  },
+  "xvs:contraction_fixed_point_en_s0": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_constellations:isomorphism": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_day_night_birds:figure_ground": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_stained_glass_lead:projective_duality": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_dew_grass_filament:coprime_orbit": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_salt_ponds:projective_duality": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_candle_wax_oil:recursion": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_glasshouse_bench:strange_loop": {
+   "reasoning_effort": "low"
+  },
+  "scene:scene_chapel_carpets:contraction_fixed_point": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_bath_floor_mosaic:coprime_orbit": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_seaweed_silk_shop:isomorphism": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_salt_ponds:projective_duality": {
+   "reasoning_effort": "low"
+  },
+  "xvt:scene_cave_rail_yard:isomorphism": {
+   "reasoning_effort": "low"
+  },
+  "xv:scene_cave_rail_yard:isomorphism": {
+   "reasoning_effort": "low"
+  }
+ }
+}

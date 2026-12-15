@@ -1,0 +1,1515 @@
+{
+ "model": "claude-haiku-5-5",
+ "api_failure_history": [
+  {
+   "id": "xvs:mobius_en_s2",
+   "ts": 1797342787.395227,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 927, 'completion_tokens': 8192, 'total_tokens': 9119}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_stained_glass_lead:projective_duality",
+   "ts": 1797342797.7555509,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1268, 'completion_tokens': 8192, 'total_tokens': 9460}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:isomorphism_en_s2",
+   "ts": 1797342803.6674938,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 911, 'completion_tokens': 8192, 'total_tokens': 9103}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_coral_tidepool:symmetry",
+   "ts": 1797342823.432702,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1268, 'completion_tokens': 8192, 'total_tokens': 9460}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_nesting_dolls:infinite_descent",
+   "ts": 1797342825.618505,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1663, 'completion_tokens': 8192, 'total_tokens': 9855}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s1",
+   "ts": 1797342832.729175,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 856, 'completion_tokens': 8192, 'total_tokens': 9048}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_gorge_bridge:bottleneck",
+   "ts": 1797342845.151146,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1398, 'completion_tokens': 8192, 'total_tokens': 9590}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_atoll_lagoon:cycle",
+   "ts": 1797342849.897181,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1702, 'completion_tokens': 8192, 'total_tokens': 9894}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:nesting_en_s0",
+   "ts": 1797342879.999517,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3436, 'completion_tokens': 8192, 'total_tokens': 11628}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_archive_boxes:tiling",
+   "ts": 1797342924.1886342,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_papercut:figure_ground",
+   "ts": 1797342926.9172978,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1260, 'completion_tokens': 8192, 'total_tokens': 9452}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_fountain_basin:interference",
+   "ts": 1797342938.1601431,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1683, 'completion_tokens': 8192, 'total_tokens': 9875}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_parking_lot:isomorphism",
+   "ts": 1797342946.072844,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1453, 'completion_tokens': 8192, 'total_tokens': 9645}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_oak_year:cycle",
+   "ts": 1797342972.944934,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1970, 'completion_tokens': 8192, 'total_tokens': 10162}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_dew_grass_filament:coprime_orbit",
+   "ts": 1797342989.31022,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2111, 'completion_tokens': 8192, 'total_tokens': 10303}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_moire_curtains:interference",
+   "ts": 1797342994.530092,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1680, 'completion_tokens': 8192, 'total_tokens': 9872}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_mail_sort_wall:pigeonhole",
+   "ts": 1797343019.83993,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1589, 'completion_tokens': 8192, 'total_tokens': 9781}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:cycle_en_s4",
+   "ts": 1797343060.3935518,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 971, 'completion_tokens': 8192, 'total_tokens': 9163}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_stained_glass_panes:diagonalization",
+   "ts": 1797343080.530886,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1806, 'completion_tokens': 8192, 'total_tokens': 9998}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_monastery_candles:diagonalization",
+   "ts": 1797343106.152488,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1998, 'completion_tokens': 8192, 'total_tokens': 10190}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_rice_paddy:interference",
+   "ts": 1797343111.069911,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1633, 'completion_tokens': 8192, 'total_tokens': 9825}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_chapel_carpets:contraction_fixed_point",
+   "ts": 1797343112.710836,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1743, 'completion_tokens': 8192, 'total_tokens': 9935}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_parking_bays:diagonalization",
+   "ts": 1797343138.311589,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1948, 'completion_tokens': 8192, 'total_tokens': 10140}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_reef_polyps:projective_duality",
+   "ts": 1797343148.46303,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1268, 'completion_tokens': 8192, 'total_tokens': 9460}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:strange_loop_en_s3",
+   "ts": 1797343156.198674,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 710, 'completion_tokens': 8192, 'total_tokens': 8902}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:symmetry_breaking_en_s2",
+   "ts": 1797343171.60223,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3531, 'completion_tokens': 8192, 'total_tokens': 11723}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_koi_pond_print:symmetry",
+   "ts": 1797343226.871225,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1247, 'completion_tokens': 8192, 'total_tokens': 9439}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_tile_stairwell:contraction_fixed_point",
+   "ts": 1797343231.951146,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1645, 'completion_tokens': 8192, 'total_tokens': 9837}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:interference_en_s3",
+   "ts": 1797343245.0685241,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3830, 'completion_tokens': 8192, 'total_tokens': 12022}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s3",
+   "ts": 1797343251.333802,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 883, 'completion_tokens': 8192, 'total_tokens': 9075}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:projective_duality_en_s1",
+   "ts": 1797343290.294824,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 679, 'completion_tokens': 8192, 'total_tokens': 8871}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_candle_wax_oil:recursion",
+   "ts": 1797343332.716748,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1620, 'completion_tokens': 8192, 'total_tokens': 9812}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_snow_paths_woodblock:recursion",
+   "ts": 1797343340.4226172,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1688, 'completion_tokens': 8192, 'total_tokens': 9880}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_vineyard_hills:figure_ground",
+   "ts": 1797343341.013571,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1274, 'completion_tokens': 8192, 'total_tokens': 9466}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797343349.472067,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2029, 'completion_tokens': 8192, 'total_tokens': 10221}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_pollen_bees:cycle",
+   "ts": 1797343406.367672,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1793, 'completion_tokens': 8192, 'total_tokens': 9985}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_porcelain_teacups:infinite_descent",
+   "ts": 1797343417.60368,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1936, 'completion_tokens': 8192, 'total_tokens': 10128}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_curtain_shadow_steps:contraction_fixed_point",
+   "ts": 1797343459.82987,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1935, 'completion_tokens': 8192, 'total_tokens': 10127}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:nesting_en_s0",
+   "ts": 1797343483.5127501,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 789, 'completion_tokens': 8192, 'total_tokens': 8981}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_mushroom_trays:figure_ground",
+   "ts": 1797343553.4101791,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1212, 'completion_tokens': 8192, 'total_tokens': 9404}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s2",
+   "ts": 1797343636.704683,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 933, 'completion_tokens': 8192, 'total_tokens': 9125}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_joinery_bench:projective_duality",
+   "ts": 1797343644.735987,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1341, 'completion_tokens': 8192, 'total_tokens': 9533}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:nesting_en_s4",
+   "ts": 1797343645.352231,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3681, 'completion_tokens': 8192, 'total_tokens': 11873}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s3",
+   "ts": 1797343747.769221,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 921, 'completion_tokens': 8192, 'total_tokens': 9113}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_jacquard_loom:diagonalization",
+   "ts": 1797343766.476801,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1813, 'completion_tokens': 8192, 'total_tokens': 10005}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_temple_facade:symmetry",
+   "ts": 1797343820.090351,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1212, 'completion_tokens': 8192, 'total_tokens': 9404}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_empty_seed_cell:symmetry_breaking",
+   "ts": 1797343864.820426,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1568, 'completion_tokens': 8192, 'total_tokens': 9760}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_desert_water_jars:infinite_descent",
+   "ts": 1797343866.6397922,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1918, 'completion_tokens': 8192, 'total_tokens': 10110}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_rice_suburb:isomorphism",
+   "ts": 1797343933.73928,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1470, 'completion_tokens': 8192, 'total_tokens': 9662}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_candle_wax_pools:projective_duality",
+   "ts": 1797343934.729279,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1680, 'completion_tokens': 8192, 'total_tokens': 9872}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_raked_sand_pebble:contraction_fixed_point",
+   "ts": 1797343960.361307,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1941, 'completion_tokens': 8192, 'total_tokens': 10133}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:mobius_en_s2",
+   "ts": 1797343966.467488,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3653, 'completion_tokens': 8192, 'total_tokens': 11845}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:mobius_en_s3",
+   "ts": 1797343988.8214111,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 880, 'completion_tokens': 8192, 'total_tokens': 9072}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_filtration_corridor:isomorphism",
+   "ts": 1797343990.22124,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1528, 'completion_tokens': 8192, 'total_tokens': 9720}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_atoll_lagoon:cycle",
+   "ts": 1797343993.980505,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1975, 'completion_tokens': 8192, 'total_tokens': 10167}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s4",
+   "ts": 1797343996.5894,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 883, 'completion_tokens': 8192, 'total_tokens': 9075}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s0",
+   "ts": 1797344043.995801,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 961, 'completion_tokens': 8192, 'total_tokens': 9153}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s2",
+   "ts": 1797344059.973593,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 891, 'completion_tokens': 8192, 'total_tokens': 9083}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_promenade_assembly_aisle:isomorphism",
+   "ts": 1797344059.988193,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1247, 'completion_tokens': 8192, 'total_tokens': 9439}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:figure_ground_en_s2",
+   "ts": 1797344081.212762,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 632, 'completion_tokens': 8192, 'total_tokens': 8824}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_red_beach_umbrella:symmetry_breaking",
+   "ts": 1797344083.1933172,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1417, 'completion_tokens': 8192, 'total_tokens': 9609}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:recursion_en_s0",
+   "ts": 1797344105.497409,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3669, 'completion_tokens': 8192, 'total_tokens': 11861}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_pan:interference",
+   "ts": 1797344188.754036,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1700, 'completion_tokens': 8192, 'total_tokens': 9892}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s2",
+   "ts": 1797344209.6619499,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 901, 'completion_tokens': 8192, 'total_tokens': 9093}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_hotel_staircase:symmetry",
+   "ts": 1797344209.7041001,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1247, 'completion_tokens': 8192, 'total_tokens': 9439}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:recursion_en_s2",
+   "ts": 1797344227.390133,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3724, 'completion_tokens': 8192, 'total_tokens': 11916}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:isomorphism_en_s2",
+   "ts": 1797344303.455145,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 911, 'completion_tokens': 8192, 'total_tokens': 9103}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_oak_year:cycle",
+   "ts": 1797344304.454431,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1970, 'completion_tokens': 8192, 'total_tokens': 10162}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_papercut:figure_ground",
+   "ts": 1797344308.8767118,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1260, 'completion_tokens': 8192, 'total_tokens': 9452}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_salt_parking_lot:isomorphism",
+   "ts": 1797344309.636867,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1453, 'completion_tokens': 8192, 'total_tokens': 9645}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_archive_boxes:tiling",
+   "ts": 1797344310.007057,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_moire_curtains:interference",
+   "ts": 1797344310.81533,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1680, 'completion_tokens': 8192, 'total_tokens': 9872}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s1",
+   "ts": 1797344312.813018,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 856, 'completion_tokens': 8192, 'total_tokens': 9048}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_monastery_candles:diagonalization",
+   "ts": 1797344315.834367,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1998, 'completion_tokens': 8192, 'total_tokens': 10190}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:cycle_en_s4",
+   "ts": 1797344316.346085,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 971, 'completion_tokens': 8192, 'total_tokens': 9163}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_parking_bays:diagonalization",
+   "ts": 1797344323.6765382,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1948, 'completion_tokens': 8192, 'total_tokens': 10140}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_reef_polyps:projective_duality",
+   "ts": 1797344324.1961331,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1268, 'completion_tokens': 8192, 'total_tokens': 9460}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_rice_paddy:interference",
+   "ts": 1797344324.806282,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1633, 'completion_tokens': 8192, 'total_tokens': 9825}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:strange_loop_en_s3",
+   "ts": 1797344331.820317,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 710, 'completion_tokens': 8192, 'total_tokens': 8902}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_koi_pond_print:symmetry",
+   "ts": 1797344337.62024,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1247, 'completion_tokens': 8192, 'total_tokens': 9439}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:interference_en_s3",
+   "ts": 1797344354.137355,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3830, 'completion_tokens': 8192, 'total_tokens': 12022}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_candle_wax_oil:recursion",
+   "ts": 1797344362.7660558,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1620, 'completion_tokens': 8192, 'total_tokens': 9812}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_snow_paths_woodblock:recursion",
+   "ts": 1797344365.117221,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1688, 'completion_tokens': 8192, 'total_tokens': 9880}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797344366.829416,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2029, 'completion_tokens': 8192, 'total_tokens': 10221}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:nesting_en_s0",
+   "ts": 1797344367.786896,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 789, 'completion_tokens': 8192, 'total_tokens': 8981}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_vineyard_hills:figure_ground",
+   "ts": 1797344370.075448,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1274, 'completion_tokens': 8192, 'total_tokens': 9466}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_mushroom_trays:figure_ground",
+   "ts": 1797344371.333261,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1212, 'completion_tokens': 8192, 'total_tokens': 9404}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_porcelain_teacups:infinite_descent",
+   "ts": 1797344372.049015,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1936, 'completion_tokens': 8192, 'total_tokens': 10128}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s2",
+   "ts": 1797344379.456724,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 933, 'completion_tokens': 8192, 'total_tokens': 9125}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_joinery_bench:projective_duality",
+   "ts": 1797344379.9568021,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1341, 'completion_tokens': 8192, 'total_tokens': 9533}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:nesting_en_s4",
+   "ts": 1797344380.4664981,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3681, 'completion_tokens': 8192, 'total_tokens': 11873}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_jacquard_loom:diagonalization",
+   "ts": 1797344384.8948412,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1813, 'completion_tokens': 8192, 'total_tokens': 10005}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_candle_wax_pools:projective_duality",
+   "ts": 1797344407.957372,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1680, 'completion_tokens': 8192, 'total_tokens': 9872}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:mobius_en_s3",
+   "ts": 1797344413.752888,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 880, 'completion_tokens': 8192, 'total_tokens': 9072}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_filtration_corridor:isomorphism",
+   "ts": 1797344417.227679,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1528, 'completion_tokens': 8192, 'total_tokens': 9720}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s4",
+   "ts": 1797344422.33779,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 883, 'completion_tokens': 8192, 'total_tokens': 9075}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:figure_ground_en_s2",
+   "ts": 1797344423.987839,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 632, 'completion_tokens': 8192, 'total_tokens': 8824}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s0",
+   "ts": 1797344426.8067331,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 961, 'completion_tokens': 8192, 'total_tokens': 9153}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_promenade_assembly_aisle:isomorphism",
+   "ts": 1797344427.445346,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1247, 'completion_tokens': 8192, 'total_tokens': 9439}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s2",
+   "ts": 1797344433.529751,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 901, 'completion_tokens': 8192, 'total_tokens': 9093}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s1",
+   "ts": 1797344491.6527228,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 856, 'completion_tokens': 8192, 'total_tokens': 9048}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_papercut:figure_ground",
+   "ts": 1797344494.772247,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1260, 'completion_tokens': 8192, 'total_tokens': 9452}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_parking_bays:diagonalization",
+   "ts": 1797344495.2491488,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1948, 'completion_tokens': 8192, 'total_tokens': 10140}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_snow_paths_woodblock:recursion",
+   "ts": 1797344495.443976,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1688, 'completion_tokens': 8192, 'total_tokens': 9880}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_reef_polyps:projective_duality",
+   "ts": 1797344497.697407,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1268, 'completion_tokens': 8192, 'total_tokens': 9460}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_monastery_candles:diagonalization",
+   "ts": 1797344498.073783,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1998, 'completion_tokens': 8192, 'total_tokens': 10190}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_archive_boxes:tiling",
+   "ts": 1797344498.1673658,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1511, 'completion_tokens': 8192, 'total_tokens': 9703}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_oak_year:cycle",
+   "ts": 1797344499.018791,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1970, 'completion_tokens': 8192, 'total_tokens': 10162}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:nesting_en_s0",
+   "ts": 1797344499.267058,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 789, 'completion_tokens': 8192, 'total_tokens': 8981}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:interference_en_s3",
+   "ts": 1797344500.057787,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3830, 'completion_tokens': 8192, 'total_tokens': 12022}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_ant_nest:convergence",
+   "ts": 1797344510.70447,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 2029, 'completion_tokens': 8192, 'total_tokens': 10221}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvt:scene_vineyard_hills:figure_ground",
+   "ts": 1797344512.964019,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1274, 'completion_tokens': 8192, 'total_tokens': 9466}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_porcelain_teacups:infinite_descent",
+   "ts": 1797344528.8100328,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1936, 'completion_tokens': 8192, 'total_tokens': 10128}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:convergence_en_s2",
+   "ts": 1797344537.40515,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 933, 'completion_tokens': 8192, 'total_tokens': 9125}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_joinery_bench:projective_duality",
+   "ts": 1797344545.531252,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1341, 'completion_tokens': 8192, 'total_tokens': 9533}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:mobius_en_s3",
+   "ts": 1797344548.540095,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 880, 'completion_tokens': 8192, 'total_tokens': 9072}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "story:nesting_en_s4",
+   "ts": 1797344551.0441449,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 3681, 'completion_tokens': 8192, 'total_tokens': 11873}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_jacquard_loom:diagonalization",
+   "ts": 1797344555.0578,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1813, 'completion_tokens': 8192, 'total_tokens': 10005}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_filtration_corridor:isomorphism",
+   "ts": 1797344556.4112499,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1528, 'completion_tokens': 8192, 'total_tokens': 9720}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xv:scene_candle_wax_pools:projective_duality",
+   "ts": 1797344556.470033,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 1680, 'completion_tokens': 8192, 'total_tokens': 9872}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:figure_ground_en_s2",
+   "ts": 1797344560.271667,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 632, 'completion_tokens': 8192, 'total_tokens': 8824}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s0",
+   "ts": 1797344561.417789,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 961, 'completion_tokens': 8192, 'total_tokens': 9153}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:symmetry_breaking_en_s4",
+   "ts": 1797344561.666446,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 883, 'completion_tokens': 8192, 'total_tokens': 9075}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  },
+  {
+   "id": "xvs:tiling_en_s2",
+   "ts": 1797344563.816745,
+   "error": "empty or truncated response: length, usage {'prompt_tokens': 901, 'completion_tokens': 8192, 'total_tokens': 9093}",
+   "reasoning_effort": null,
+   "thinking": null,
+   "native": false,
+   "output_config": null,
+   "max_tokens": 8192,
+   "temperature": 0.0
+  }
+ ],
+ "recovery_settings": {
+  "xvs:nesting_en_s0": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:mobius_en_s3": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "story:interference_en_s3": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:convergence_en_s2": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:symmetry_breaking_en_s1": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "story:nesting_en_s4": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:figure_ground_en_s2": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvt:scene_reef_polyps:projective_duality": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_oak_year:cycle": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_porcelain_teacups:infinite_descent": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_archive_boxes:tiling": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_parking_bays:diagonalization": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvt:scene_papercut:figure_ground": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:tiling_en_s0": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:symmetry_breaking_en_s4": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_snow_paths_woodblock:recursion": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvt:scene_vineyard_hills:figure_ground": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_monastery_candles:diagonalization": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xvs:tiling_en_s2": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_filtration_corridor:isomorphism": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_candle_wax_pools:projective_duality": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_ant_nest:convergence": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_joinery_bench:projective_duality": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "xv:scene_jacquard_loom:diagonalization": {
+   "native": true,
+   "thinking": {
+    "type": "disabled"
+   }
+  }
+ }
+}

@@ -1,0 +1,5143 @@
+{
+ "models": {
+  "gpt-6-luna": {
+   "exact": {
+    "all": {
+     "exact_iso_direct": {
+      "n": 80,
+      "count": 71,
+      "rate": 0.8875,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 80,
+      "count": 74,
+      "rate": 0.925,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 80,
+      "count": 71,
+      "rate": 0.8875,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 7,
+       "lost": 4,
+       "delta_pp": 3.75
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 7,
+       "lost": 7,
+       "delta_pp": 0.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 80,
+       "gained": 5,
+       "lost": 8,
+       "delta_pp": -3.75
+      }
+     }
+    },
+    "domain": {
+     "lo_shu": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "catalan": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 13,
+       "rate": 0.65,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 15,
+       "rate": 0.75,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 16,
+       "rate": 0.8,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 5,
+        "lost": 3,
+        "delta_pp": 10.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 5,
+        "lost": 2,
+        "delta_pp": 15.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 4,
+        "lost": 3,
+        "delta_pp": 5.0
+       }
+      }
+     },
+     "fano": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -5.0
+       }
+      }
+     },
+     "cyclic_group": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 16,
+       "rate": 0.8,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 4,
+        "delta_pp": -15.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 1,
+        "lost": 4,
+        "delta_pp": -15.0
+       }
+      }
+     }
+    },
+    "steps": {
+     "1": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 36,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 37,
+       "rate": 0.925,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 34,
+       "rate": 0.85,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 4,
+        "lost": 3,
+        "delta_pp": 2.5
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 3,
+        "lost": 5,
+        "delta_pp": -5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 3,
+        "lost": 6,
+        "delta_pp": -7.5
+       }
+      }
+     },
+     "2": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 35,
+       "rate": 0.875,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 37,
+       "rate": 0.925,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 37,
+       "rate": 0.925,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 3,
+        "lost": 1,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 4,
+        "lost": 2,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 2,
+        "lost": 2,
+        "delta_pp": 0.0
+       }
+      }
+     }
+    }
+   },
+   "square": {
+    "all": {
+     "xvoice_sq_direct": {
+      "n": 48,
+      "count": 34,
+      "rate": 0.7083333333333334,
+      "unparsed": 0
+     },
+     "xvoice_sq_abstract_tool": {
+      "n": 48,
+      "count": 37,
+      "rate": 0.7708333333333334,
+      "unparsed": 0
+     },
+     "paired": {
+      "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+       "n": 48,
+       "gained": 10,
+       "lost": 7,
+       "delta_pp": 6.25
+      }
+     }
+    },
+    "voice_pair": {
+     "theorem_to_story": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 3,
+        "lost": 3,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "scene_to_theorem": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 14,
+       "rate": 0.5833333333333334,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 17,
+       "rate": 0.7083333333333334,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 7,
+        "lost": 4,
+        "delta_pp": 12.5
+       }
+      }
+     }
+    }
+   },
+   "imagination": {
+    "all": {
+     "recomb_raw_exemplars": {
+      "n": 48,
+      "count": 30,
+      "rate": 0.625,
+      "first": {
+       "n": 48,
+       "count": 33,
+       "rate": 0.6875
+      },
+      "second": {
+       "n": 48,
+       "count": 34,
+       "rate": 0.7083333333333334
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 48,
+      "count": 30,
+      "rate": 0.625,
+      "first": {
+       "n": 48,
+       "count": 31,
+       "rate": 0.6458333333333334
+      },
+      "second": {
+       "n": 48,
+       "count": 30,
+       "rate": 0.625
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 48,
+       "gained": 12,
+       "lost": 12,
+       "delta_pp": 0.0
+      }
+     }
+    },
+    "pair_id": {
+     "symmetry__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 3,
+       "rate": 0.375,
+       "first": {
+        "n": 8,
+        "count": 3,
+        "rate": 0.375
+       },
+       "second": {
+        "n": 8,
+        "count": 3,
+        "rate": 0.375
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 5,
+        "delta_pp": -62.5
+       }
+      }
+     },
+     "cycle__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 0,
+       "rate": 0.0,
+       "first": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       },
+       "second": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 8,
+        "lost": 0,
+        "delta_pp": 100.0
+       }
+      }
+     },
+     "symmetry_breaking__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 3,
+       "rate": 0.375,
+       "first": {
+        "n": 8,
+        "count": 4,
+        "rate": 0.5
+       },
+       "second": {
+        "n": 8,
+        "count": 6,
+        "rate": 0.75
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 2,
+       "rate": 0.25,
+       "first": {
+        "n": 8,
+        "count": 2,
+        "rate": 0.25
+       },
+       "second": {
+        "n": 8,
+        "count": 2,
+        "rate": 0.25
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 1,
+        "lost": 2,
+        "delta_pp": -12.5
+       }
+      }
+     },
+     "mobius__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "tiling__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 4,
+       "rate": 0.5,
+       "first": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       },
+       "second": {
+        "n": 8,
+        "count": 4,
+        "rate": 0.5
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 4,
+        "delta_pp": -50.0
+       }
+      }
+     },
+     "nesting__symmetry": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 3,
+       "rate": 0.375,
+       "first": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       },
+       "second": {
+        "n": 8,
+        "count": 4,
+        "rate": 0.5
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 5,
+       "rate": 0.625,
+       "first": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       },
+       "second": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 3,
+        "lost": 1,
+        "delta_pp": 25.0
+       }
+      }
+     }
+    }
+   },
+   "loop": {
+    "all": {
+     "loop_eval_z0": {
+      "n": 48,
+      "count": 30,
+      "rate": 0.625,
+      "foil": {
+       "n": 48,
+       "count": 4,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 48,
+      "count": 29,
+      "rate": 0.6041666666666666,
+      "foil": {
+       "n": 48,
+       "count": 4,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 48,
+       "gained": 4,
+       "lost": 5,
+       "delta_pp": -2.0833333333333335,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "voice": {
+     "heldout_story": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 10,
+       "rate": 0.8333333333333334,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     },
+     "heldout_theorem": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 7,
+       "rate": 0.5833333333333334,
+       "foil": {
+        "n": 12,
+        "count": 2,
+        "rate": 0.16666666666666666
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 5,
+       "rate": 0.4166666666666667,
+       "foil": {
+        "n": 12,
+        "count": 2,
+        "rate": 0.16666666666666666
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 3,
+        "delta_pp": -16.666666666666668,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "heldout_scene_montage": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 5,
+       "rate": 0.4166666666666667,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 5,
+       "rate": 0.4166666666666667,
+       "foil": {
+        "n": 12,
+        "count": 2,
+        "rate": 0.16666666666666666
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 16.666666666666668
+       }
+      }
+     },
+     "heldout_wild_artifact": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     }
+    },
+    "target": {
+     "strange_loop": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "self_reference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "recursion": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 2,
+        "rate": 0.5
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 50.0
+       }
+      }
+     },
+     "contraction_fixed_point": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 2,
+        "delta_pp": -50.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "mobius": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "symmetry_breaking": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -25.0,
+        "foil_delta_pp": 25.0
+       }
+      }
+     },
+     "aperiodic_tiling": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "projective_duality": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "figure_ground": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "bottleneck": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "interference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 25.0
+       }
+      }
+     },
+     "diagonalization": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     }
+    }
+   },
+   "quality": {
+    "completed": 552,
+    "api_fail": 0,
+    "failed_attempts": 8,
+    "native_messages": 0,
+    "disabled_thinking": 0,
+    "reduced_reasoning": 0,
+    "served_models": {
+     "gpt-6-luna-2026-09-22": 552
+    },
+    "loop_encode_z0": {
+     "n": 12,
+     "mean_words": 30.583333333333332,
+     "above_50_words": 0,
+     "parse_fallback": 0
+    },
+    "loop_reconstruct_z1": {
+     "n": 12,
+     "mean_words": 42.833333333333336,
+     "above_50_words": 0,
+     "parse_fallback": 0
+    }
+   },
+   "primary": {
+    "tasks": {
+     "scene2motif": {
+      "n": 210,
+      "correct": 148,
+      "accuracy": 0.7047619047619048,
+      "chance": 0.04,
+      "kappa": 0.6924603174603176,
+      "unparsed": 0
+     },
+     "skeleton2motif": {
+      "n": 49,
+      "correct": 37,
+      "accuracy": 0.7551020408163265,
+      "chance": 0.04,
+      "kappa": 0.7448979591836734,
+      "unparsed": 0
+     },
+     "story2motif": {
+      "n": 121,
+      "correct": 107,
+      "accuracy": 0.8842975206611571,
+      "chance": 0.04,
+      "kappa": 0.8794765840220387,
+      "unparsed": 0
+     },
+     "theorem2motif": {
+      "n": 25,
+      "correct": 21,
+      "accuracy": 0.84,
+      "chance": 0.04,
+      "kappa": 0.8333333333333333,
+      "unparsed": 0
+     },
+     "crossvoice": {
+      "n": 210,
+      "correct": 134,
+      "accuracy": 0.638095238095238,
+      "chance": 0.25,
+      "kappa": 0.5174603174603174,
+      "unparsed": 0
+     },
+     "xv_scene_thm": {
+      "n": 210,
+      "correct": 173,
+      "accuracy": 0.8238095238095238,
+      "chance": 0.25,
+      "kappa": 0.765079365079365,
+      "unparsed": 0
+     },
+     "xv_story_thm": {
+      "n": 121,
+      "correct": 90,
+      "accuracy": 0.743801652892562,
+      "chance": 0.25,
+      "kappa": 0.6584022038567493,
+      "unparsed": 0
+     },
+     "scene2motif_family4": {
+      "n": 210,
+      "correct": 181,
+      "accuracy": 0.861904761904762,
+      "chance": 0.25,
+      "kappa": 0.815873015873016,
+      "unparsed": 0
+     }
+    },
+    "vision_average": 0.7814715803676843,
+    "macro_kappa": 0.7383728870336013,
+    "n": 1156,
+    "api_fail": 0,
+    "recovery_settings": {},
+    "failed_attempts": 0
+   }
+  },
+  "gemini-4-hydrogen": {
+   "exact": {
+    "all": {
+     "exact_iso_direct": {
+      "n": 80,
+      "count": 80,
+      "rate": 1.0,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 80,
+      "count": 80,
+      "rate": 1.0,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 80,
+      "count": 79,
+      "rate": 0.9875,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 0,
+       "lost": 0,
+       "delta_pp": 0.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 0,
+       "lost": 1,
+       "delta_pp": -1.25
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 80,
+       "gained": 0,
+       "lost": 1,
+       "delta_pp": -1.25
+      }
+     }
+    },
+    "domain": {
+     "lo_shu": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "catalan": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -5.0
+       }
+      }
+     },
+     "fano": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "cyclic_group": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     }
+    },
+    "steps": {
+     "1": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 40,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 40,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 40,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "2": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 40,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 40,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 39,
+       "rate": 0.975,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -2.5
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -2.5
+       }
+      }
+     }
+    }
+   },
+   "square": {
+    "all": {
+     "xvoice_sq_direct": {
+      "n": 48,
+      "count": 44,
+      "rate": 0.9166666666666666,
+      "unparsed": 0
+     },
+     "xvoice_sq_abstract_tool": {
+      "n": 48,
+      "count": 43,
+      "rate": 0.8958333333333334,
+      "unparsed": 0
+     },
+     "paired": {
+      "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+       "n": 48,
+       "gained": 2,
+       "lost": 3,
+       "delta_pp": -2.0833333333333335
+      }
+     }
+    },
+    "voice_pair": {
+     "theorem_to_story": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 23,
+       "rate": 0.9583333333333334,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -4.166666666666667
+       }
+      }
+     },
+     "scene_to_theorem": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 2,
+        "lost": 2,
+        "delta_pp": 0.0
+       }
+      }
+     }
+    }
+   },
+   "imagination": {
+    "all": {
+     "recomb_raw_exemplars": {
+      "n": 48,
+      "count": 35,
+      "rate": 0.7291666666666666,
+      "first": {
+       "n": 48,
+       "count": 39,
+       "rate": 0.8125
+      },
+      "second": {
+       "n": 48,
+       "count": 36,
+       "rate": 0.75
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 48,
+      "count": 48,
+      "rate": 1.0,
+      "first": {
+       "n": 48,
+       "count": 48,
+       "rate": 1.0
+      },
+      "second": {
+       "n": 48,
+       "count": 48,
+       "rate": 1.0
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 48,
+       "gained": 13,
+       "lost": 0,
+       "delta_pp": 27.083333333333332
+      }
+     }
+    },
+    "pair_id": {
+     "symmetry__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "cycle__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 0,
+       "rate": 0.0,
+       "first": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       },
+       "second": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 8,
+        "lost": 0,
+        "delta_pp": 100.0
+       }
+      }
+     },
+     "symmetry_breaking__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "mobius__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "tiling__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "nesting__symmetry": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 3,
+       "rate": 0.375,
+       "first": {
+        "n": 8,
+        "count": 7,
+        "rate": 0.875
+       },
+       "second": {
+        "n": 8,
+        "count": 4,
+        "rate": 0.5
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 5,
+        "lost": 0,
+        "delta_pp": 62.5
+       }
+      }
+     }
+    }
+   },
+   "loop": {
+    "all": {
+     "loop_eval_z0": {
+      "n": 48,
+      "count": 36,
+      "rate": 0.75,
+      "foil": {
+       "n": 48,
+       "count": 7,
+       "rate": 0.14583333333333334
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 48,
+      "count": 39,
+      "rate": 0.8125,
+      "foil": {
+       "n": 48,
+       "count": 3,
+       "rate": 0.0625
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 48,
+       "gained": 3,
+       "lost": 0,
+       "delta_pp": 6.25,
+       "foil_delta_pp": -8.333333333333334
+      }
+     }
+    },
+    "voice": {
+     "heldout_story": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 11,
+       "rate": 0.9166666666666666,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 11,
+       "rate": 0.9166666666666666,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     },
+     "heldout_theorem": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 10,
+       "rate": 0.8333333333333334,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     },
+     "heldout_scene_montage": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 7,
+       "rate": 0.5833333333333334,
+       "foil": {
+        "n": 12,
+        "count": 2,
+        "rate": 0.16666666666666666
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 8,
+       "rate": 0.6666666666666666,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     },
+     "heldout_wild_artifact": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 3,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 10,
+       "rate": 0.8333333333333334,
+       "foil": {
+        "n": 12,
+        "count": 2,
+        "rate": 0.16666666666666666
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     }
+    },
+    "target": {
+     "strange_loop": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "self_reference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "recursion": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 3,
+        "rate": 0.75
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 2,
+        "rate": 0.5
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "contraction_fixed_point": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "mobius": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "symmetry_breaking": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "aperiodic_tiling": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "projective_duality": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "figure_ground": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "bottleneck": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "interference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "diagonalization": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     }
+    }
+   },
+   "quality": {
+    "completed": 552,
+    "api_fail": 0,
+    "failed_attempts": 78,
+    "native_messages": 0,
+    "disabled_thinking": 0,
+    "reduced_reasoning": 5,
+    "served_models": {
+     "gemini-4-hydrogen": 552
+    },
+    "loop_encode_z0": {
+     "n": 12,
+     "mean_words": 50.333333333333336,
+     "above_50_words": 5,
+     "parse_fallback": 0
+    },
+    "loop_reconstruct_z1": {
+     "n": 12,
+     "mean_words": 44.833333333333336,
+     "above_50_words": 0,
+     "parse_fallback": 0
+    }
+   },
+   "primary": {
+    "tasks": {
+     "scene2motif": {
+      "n": 210,
+      "correct": 181,
+      "accuracy": 0.861904761904762,
+      "chance": 0.04,
+      "kappa": 0.8561507936507937,
+      "unparsed": 0
+     },
+     "skeleton2motif": {
+      "n": 49,
+      "correct": 43,
+      "accuracy": 0.8775510204081632,
+      "chance": 0.04,
+      "kappa": 0.8724489795918366,
+      "unparsed": 0
+     },
+     "story2motif": {
+      "n": 121,
+      "correct": 115,
+      "accuracy": 0.9504132231404959,
+      "chance": 0.04,
+      "kappa": 0.9483471074380165,
+      "unparsed": 0
+     },
+     "theorem2motif": {
+      "n": 25,
+      "correct": 23,
+      "accuracy": 0.92,
+      "chance": 0.04,
+      "kappa": 0.9166666666666667,
+      "unparsed": 0
+     },
+     "crossvoice": {
+      "n": 210,
+      "correct": 148,
+      "accuracy": 0.7047619047619048,
+      "chance": 0.25,
+      "kappa": 0.6063492063492064,
+      "unparsed": 0
+     },
+     "xv_scene_thm": {
+      "n": 210,
+      "correct": 189,
+      "accuracy": 0.9,
+      "chance": 0.25,
+      "kappa": 0.8666666666666667,
+      "unparsed": 0
+     },
+     "xv_story_thm": {
+      "n": 121,
+      "correct": 100,
+      "accuracy": 0.8264462809917356,
+      "chance": 0.25,
+      "kappa": 0.768595041322314,
+      "unparsed": 0
+     },
+     "scene2motif_family4": {
+      "n": 210,
+      "correct": 189,
+      "accuracy": 0.9,
+      "chance": 0.25,
+      "kappa": 0.8666666666666667,
+      "unparsed": 0
+     }
+    },
+    "vision_average": 0.8676346489008827,
+    "macro_kappa": 0.837736391044021,
+    "n": 1156,
+    "api_fail": 0,
+    "recovery_settings": {
+     "{\"reasoning_effort\": \"low\"}": 20
+    },
+    "failed_attempts": 133
+   }
+  },
+  "claude-haiku-5-5": {
+   "exact": {
+    "all": {
+     "exact_iso_direct": {
+      "n": 80,
+      "count": 73,
+      "rate": 0.9125,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 80,
+      "count": 75,
+      "rate": 0.9375,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 80,
+      "count": 74,
+      "rate": 0.925,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 6,
+       "lost": 4,
+       "delta_pp": 2.5
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 80,
+       "gained": 7,
+       "lost": 6,
+       "delta_pp": 1.25
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 80,
+       "gained": 4,
+       "lost": 5,
+       "delta_pp": -1.25
+      }
+     }
+    },
+    "domain": {
+     "lo_shu": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 18,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 18,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 2,
+        "lost": 2,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 2,
+        "lost": 0,
+        "delta_pp": 10.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 2,
+        "lost": 0,
+        "delta_pp": 10.0
+       }
+      }
+     },
+     "catalan": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 18,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 15,
+       "rate": 0.75,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 2,
+        "lost": 1,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 2,
+        "lost": 5,
+        "delta_pp": -15.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 4,
+        "delta_pp": -20.0
+       }
+      }
+     },
+     "fano": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 19,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 0,
+        "lost": 1,
+        "delta_pp": -5.0
+       }
+      }
+     },
+     "cyclic_group": {
+      "exact_iso_direct": {
+       "n": 20,
+       "count": 18,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 20,
+       "count": 18,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 20,
+       "count": 20,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 20,
+        "gained": 2,
+        "lost": 0,
+        "delta_pp": 10.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 20,
+        "gained": 2,
+        "lost": 0,
+        "delta_pp": 10.0
+       }
+      }
+     }
+    },
+    "steps": {
+     "1": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 36,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 36,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 38,
+       "rate": 0.95,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 3,
+        "lost": 3,
+        "delta_pp": 0.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 4,
+        "lost": 2,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 4,
+        "lost": 2,
+        "delta_pp": 5.0
+       }
+      }
+     },
+     "2": {
+      "exact_iso_direct": {
+       "n": 40,
+       "count": 37,
+       "rate": 0.925,
+       "unparsed": 0
+      },
+      "exact_iso_cot": {
+       "n": 40,
+       "count": 39,
+       "rate": 0.975,
+       "unparsed": 0
+      },
+      "exact_iso_functor_tool": {
+       "n": 40,
+       "count": 36,
+       "rate": 0.9,
+       "unparsed": 0
+      },
+      "paired": {
+       "exact_iso_cot_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 3,
+        "lost": 1,
+        "delta_pp": 5.0
+       },
+       "exact_iso_functor_tool_minus_exact_iso_direct": {
+        "n": 40,
+        "gained": 3,
+        "lost": 4,
+        "delta_pp": -2.5
+       },
+       "exact_iso_functor_tool_minus_exact_iso_cot": {
+        "n": 40,
+        "gained": 0,
+        "lost": 3,
+        "delta_pp": -7.5
+       }
+      }
+     }
+    }
+   },
+   "square": {
+    "all": {
+     "xvoice_sq_direct": {
+      "n": 48,
+      "count": 29,
+      "rate": 0.6041666666666666,
+      "unparsed": 0
+     },
+     "xvoice_sq_abstract_tool": {
+      "n": 48,
+      "count": 46,
+      "rate": 0.9583333333333334,
+      "unparsed": 0
+     },
+     "paired": {
+      "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+       "n": 48,
+       "gained": 17,
+       "lost": 0,
+       "delta_pp": 35.416666666666664
+      }
+     }
+    },
+    "voice_pair": {
+     "theorem_to_story": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 5,
+        "lost": 0,
+        "delta_pp": 20.833333333333332
+       }
+      }
+     },
+     "scene_to_theorem": {
+      "xvoice_sq_direct": {
+       "n": 24,
+       "count": 10,
+       "rate": 0.4166666666666667,
+       "unparsed": 0
+      },
+      "xvoice_sq_abstract_tool": {
+       "n": 24,
+       "count": 22,
+       "rate": 0.9166666666666666,
+       "unparsed": 0
+      },
+      "paired": {
+       "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+        "n": 24,
+        "gained": 12,
+        "lost": 0,
+        "delta_pp": 50.0
+       }
+      }
+     }
+    }
+   },
+   "imagination": {
+    "all": {
+     "recomb_raw_exemplars": {
+      "n": 48,
+      "count": 34,
+      "rate": 0.7083333333333334,
+      "first": {
+       "n": 48,
+       "count": 37,
+       "rate": 0.7708333333333334
+      },
+      "second": {
+       "n": 48,
+       "count": 34,
+       "rate": 0.7083333333333334
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 48,
+      "count": 45,
+      "rate": 0.9375,
+      "first": {
+       "n": 48,
+       "count": 45,
+       "rate": 0.9375
+      },
+      "second": {
+       "n": 48,
+       "count": 45,
+       "rate": 0.9375
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 48,
+       "gained": 13,
+       "lost": 2,
+       "delta_pp": 22.916666666666668
+      }
+     }
+    },
+    "pair_id": {
+     "symmetry__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "cycle__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 0,
+       "rate": 0.0,
+       "first": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       },
+       "second": {
+        "n": 8,
+        "count": 0,
+        "rate": 0.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 8,
+        "lost": 0,
+        "delta_pp": 100.0
+       }
+      }
+     },
+     "symmetry_breaking__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "mobius__alternation": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 8,
+       "rate": 1.0,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0
+       }
+      }
+     },
+     "tiling__self_reference": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 5,
+       "rate": 0.625,
+       "first": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       },
+       "second": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 7,
+       "rate": 0.875,
+       "first": {
+        "n": 8,
+        "count": 7,
+        "rate": 0.875
+       },
+       "second": {
+        "n": 8,
+        "count": 7,
+        "rate": 0.875
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 3,
+        "lost": 1,
+        "delta_pp": 25.0
+       }
+      }
+     },
+     "nesting__symmetry": {
+      "recomb_raw_exemplars": {
+       "n": 8,
+       "count": 5,
+       "rate": 0.625,
+       "first": {
+        "n": 8,
+        "count": 8,
+        "rate": 1.0
+       },
+       "second": {
+        "n": 8,
+        "count": 5,
+        "rate": 0.625
+       }
+      },
+      "recomb_abstract_tools": {
+       "n": 8,
+       "count": 6,
+       "rate": 0.75,
+       "first": {
+        "n": 8,
+        "count": 6,
+        "rate": 0.75
+       },
+       "second": {
+        "n": 8,
+        "count": 6,
+        "rate": 0.75
+       }
+      },
+      "paired": {
+       "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+        "n": 8,
+        "gained": 2,
+        "lost": 1,
+        "delta_pp": 12.5
+       }
+      }
+     }
+    }
+   },
+   "loop": {
+    "all": {
+     "loop_eval_z0": {
+      "n": 48,
+      "count": 27,
+      "rate": 0.5625,
+      "foil": {
+       "n": 48,
+       "count": 8,
+       "rate": 0.16666666666666666
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 48,
+      "count": 29,
+      "rate": 0.6041666666666666,
+      "foil": {
+       "n": 48,
+       "count": 3,
+       "rate": 0.0625
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 48,
+       "gained": 7,
+       "lost": 5,
+       "delta_pp": 4.166666666666667,
+       "foil_delta_pp": -10.416666666666666
+      }
+     }
+    },
+    "voice": {
+     "heldout_story": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 9,
+       "rate": 0.75,
+       "foil": {
+        "n": 12,
+        "count": 3,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 10,
+       "rate": 0.8333333333333334,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -16.666666666666668
+       }
+      }
+     },
+     "heldout_theorem": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 6,
+       "rate": 0.5,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 6,
+       "rate": 0.5,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 1,
+        "lost": 1,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "heldout_scene_montage": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 5,
+       "rate": 0.4166666666666667,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 6,
+       "rate": 0.5,
+       "foil": {
+        "n": 12,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 3,
+        "lost": 2,
+        "delta_pp": 8.333333333333334,
+        "foil_delta_pp": -8.333333333333334
+       }
+      }
+     },
+     "heldout_wild_artifact": {
+      "loop_eval_z0": {
+       "n": 12,
+       "count": 7,
+       "rate": 0.5833333333333334,
+       "foil": {
+        "n": 12,
+        "count": 3,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 12,
+       "count": 7,
+       "rate": 0.5833333333333334,
+       "foil": {
+        "n": 12,
+        "count": 1,
+        "rate": 0.08333333333333333
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 12,
+        "gained": 2,
+        "lost": 2,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -16.666666666666668
+       }
+      }
+     }
+    },
+    "target": {
+     "strange_loop": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 2,
+        "delta_pp": -25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "self_reference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "recursion": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "contraction_fixed_point": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 2,
+        "lost": 1,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "mobius": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 2,
+        "delta_pp": -50.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "symmetry_breaking": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "aperiodic_tiling": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "projective_duality": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "figure_ground": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 2,
+       "rate": 0.5,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 0,
+        "lost": 0,
+        "delta_pp": 0.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "bottleneck": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": 0.0
+       }
+      }
+     },
+     "interference": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 0,
+       "rate": 0.0,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 1,
+       "rate": 0.25,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     },
+     "diagonalization": {
+      "loop_eval_z0": {
+       "n": 4,
+       "count": 3,
+       "rate": 0.75,
+       "foil": {
+        "n": 4,
+        "count": 1,
+        "rate": 0.25
+       },
+       "unparsed": 0
+      },
+      "loop_eval_z1": {
+       "n": 4,
+       "count": 4,
+       "rate": 1.0,
+       "foil": {
+        "n": 4,
+        "count": 0,
+        "rate": 0.0
+       },
+       "unparsed": 0
+      },
+      "paired": {
+       "loop_eval_z1_minus_loop_eval_z0": {
+        "n": 4,
+        "gained": 1,
+        "lost": 0,
+        "delta_pp": 25.0,
+        "foil_delta_pp": -25.0
+       }
+      }
+     }
+    }
+   },
+   "quality": {
+    "completed": 552,
+    "api_fail": 0,
+    "failed_attempts": 286,
+    "native_messages": 12,
+    "disabled_thinking": 12,
+    "reduced_reasoning": 15,
+    "served_models": {
+     "claude-haiku-5-5": 552
+    },
+    "loop_encode_z0": {
+     "n": 12,
+     "mean_words": 54.166666666666664,
+     "above_50_words": 8,
+     "parse_fallback": 0
+    },
+    "loop_reconstruct_z1": {
+     "n": 12,
+     "mean_words": 44.583333333333336,
+     "above_50_words": 1,
+     "parse_fallback": 0
+    }
+   },
+   "primary": {
+    "tasks": {
+     "scene2motif": {
+      "n": 210,
+      "correct": 154,
+      "accuracy": 0.7333333333333333,
+      "chance": 0.04,
+      "kappa": 0.7222222222222222,
+      "unparsed": 0
+     },
+     "skeleton2motif": {
+      "n": 49,
+      "correct": 37,
+      "accuracy": 0.7551020408163265,
+      "chance": 0.04,
+      "kappa": 0.7448979591836734,
+      "unparsed": 0
+     },
+     "story2motif": {
+      "n": 121,
+      "correct": 101,
+      "accuracy": 0.8347107438016529,
+      "chance": 0.04,
+      "kappa": 0.8278236914600551,
+      "unparsed": 0
+     },
+     "theorem2motif": {
+      "n": 25,
+      "correct": 22,
+      "accuracy": 0.88,
+      "chance": 0.04,
+      "kappa": 0.875,
+      "unparsed": 0
+     },
+     "crossvoice": {
+      "n": 210,
+      "correct": 123,
+      "accuracy": 0.5857142857142857,
+      "chance": 0.25,
+      "kappa": 0.44761904761904764,
+      "unparsed": 0
+     },
+     "xv_scene_thm": {
+      "n": 210,
+      "correct": 167,
+      "accuracy": 0.7952380952380952,
+      "chance": 0.25,
+      "kappa": 0.726984126984127,
+      "unparsed": 0
+     },
+     "xv_story_thm": {
+      "n": 121,
+      "correct": 96,
+      "accuracy": 0.7933884297520661,
+      "chance": 0.25,
+      "kappa": 0.7245179063360881,
+      "unparsed": 0
+     },
+     "scene2motif_family4": {
+      "n": 210,
+      "correct": 174,
+      "accuracy": 0.8285714285714286,
+      "chance": 0.25,
+      "kappa": 0.7714285714285715,
+      "unparsed": 0
+     }
+    },
+    "vision_average": 0.7757572946533986,
+    "macro_kappa": 0.7300616906542231,
+    "n": 1156,
+    "api_fail": 0,
+    "recovery_settings": {
+     "{\"native\": true, \"thinking\": {\"type\": \"disabled\"}}": 24
+    },
+    "failed_attempts": 124
+   }
+  }
+ },
+ "pooled": {
+  "exact": {
+   "all": {
+    "exact_iso_direct": {
+     "n": 240,
+     "count": 224,
+     "rate": 0.9333333333333333,
+     "unparsed": 0
+    },
+    "exact_iso_cot": {
+     "n": 240,
+     "count": 229,
+     "rate": 0.9541666666666667,
+     "unparsed": 0
+    },
+    "exact_iso_functor_tool": {
+     "n": 240,
+     "count": 224,
+     "rate": 0.9333333333333333,
+     "unparsed": 0
+    },
+    "paired": {
+     "exact_iso_cot_minus_exact_iso_direct": {
+      "n": 240,
+      "gained": 13,
+      "lost": 8,
+      "delta_pp": 2.0833333333333335
+     },
+     "exact_iso_functor_tool_minus_exact_iso_direct": {
+      "n": 240,
+      "gained": 14,
+      "lost": 14,
+      "delta_pp": 0.0
+     },
+     "exact_iso_functor_tool_minus_exact_iso_cot": {
+      "n": 240,
+      "gained": 9,
+      "lost": 14,
+      "delta_pp": -2.0833333333333335
+     }
+    }
+   },
+   "domain": {
+    "lo_shu": {
+     "exact_iso_direct": {
+      "n": 60,
+      "count": 57,
+      "rate": 0.95,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 60,
+      "count": 58,
+      "rate": 0.9666666666666667,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 60,
+      "count": 60,
+      "rate": 1.0,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 3,
+       "lost": 2,
+       "delta_pp": 1.6666666666666667
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 3,
+       "lost": 0,
+       "delta_pp": 5.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 60,
+       "gained": 2,
+       "lost": 0,
+       "delta_pp": 3.3333333333333335
+      }
+     }
+    },
+    "catalan": {
+     "exact_iso_direct": {
+      "n": 60,
+      "count": 51,
+      "rate": 0.85,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 60,
+      "count": 54,
+      "rate": 0.9,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 60,
+      "count": 50,
+      "rate": 0.8333333333333334,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 7,
+       "lost": 4,
+       "delta_pp": 5.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 7,
+       "lost": 8,
+       "delta_pp": -1.6666666666666667
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 60,
+       "gained": 4,
+       "lost": 8,
+       "delta_pp": -6.666666666666667
+      }
+     }
+    },
+    "fano": {
+     "exact_iso_direct": {
+      "n": 60,
+      "count": 59,
+      "rate": 0.9833333333333333,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 60,
+      "count": 60,
+      "rate": 1.0,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 60,
+      "count": 58,
+      "rate": 0.9666666666666667,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 1,
+       "lost": 0,
+       "delta_pp": 1.6666666666666667
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 1,
+       "lost": 2,
+       "delta_pp": -1.6666666666666667
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 60,
+       "gained": 0,
+       "lost": 2,
+       "delta_pp": -3.3333333333333335
+      }
+     }
+    },
+    "cyclic_group": {
+     "exact_iso_direct": {
+      "n": 60,
+      "count": 57,
+      "rate": 0.95,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 60,
+      "count": 57,
+      "rate": 0.95,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 60,
+      "count": 56,
+      "rate": 0.9333333333333333,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 2,
+       "lost": 2,
+       "delta_pp": 0.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 60,
+       "gained": 3,
+       "lost": 4,
+       "delta_pp": -1.6666666666666667
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 60,
+       "gained": 3,
+       "lost": 4,
+       "delta_pp": -1.6666666666666667
+      }
+     }
+    }
+   },
+   "steps": {
+    "1": {
+     "exact_iso_direct": {
+      "n": 120,
+      "count": 112,
+      "rate": 0.9333333333333333,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 120,
+      "count": 113,
+      "rate": 0.9416666666666667,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 120,
+      "count": 112,
+      "rate": 0.9333333333333333,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 120,
+       "gained": 7,
+       "lost": 6,
+       "delta_pp": 0.8333333333333334
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 120,
+       "gained": 7,
+       "lost": 7,
+       "delta_pp": 0.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 120,
+       "gained": 7,
+       "lost": 8,
+       "delta_pp": -0.8333333333333334
+      }
+     }
+    },
+    "2": {
+     "exact_iso_direct": {
+      "n": 120,
+      "count": 112,
+      "rate": 0.9333333333333333,
+      "unparsed": 0
+     },
+     "exact_iso_cot": {
+      "n": 120,
+      "count": 116,
+      "rate": 0.9666666666666667,
+      "unparsed": 0
+     },
+     "exact_iso_functor_tool": {
+      "n": 120,
+      "count": 112,
+      "rate": 0.9333333333333333,
+      "unparsed": 0
+     },
+     "paired": {
+      "exact_iso_cot_minus_exact_iso_direct": {
+       "n": 120,
+       "gained": 6,
+       "lost": 2,
+       "delta_pp": 3.3333333333333335
+      },
+      "exact_iso_functor_tool_minus_exact_iso_direct": {
+       "n": 120,
+       "gained": 7,
+       "lost": 7,
+       "delta_pp": 0.0
+      },
+      "exact_iso_functor_tool_minus_exact_iso_cot": {
+       "n": 120,
+       "gained": 2,
+       "lost": 6,
+       "delta_pp": -3.3333333333333335
+      }
+     }
+    }
+   }
+  },
+  "square": {
+   "all": {
+    "xvoice_sq_direct": {
+     "n": 144,
+     "count": 107,
+     "rate": 0.7430555555555556,
+     "unparsed": 0
+    },
+    "xvoice_sq_abstract_tool": {
+     "n": 144,
+     "count": 126,
+     "rate": 0.875,
+     "unparsed": 0
+    },
+    "paired": {
+     "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+      "n": 144,
+      "gained": 29,
+      "lost": 10,
+      "delta_pp": 13.194444444444445
+     }
+    }
+   },
+   "voice_pair": {
+    "theorem_to_story": {
+     "xvoice_sq_direct": {
+      "n": 72,
+      "count": 63,
+      "rate": 0.875,
+      "unparsed": 0
+     },
+     "xvoice_sq_abstract_tool": {
+      "n": 72,
+      "count": 67,
+      "rate": 0.9305555555555556,
+      "unparsed": 0
+     },
+     "paired": {
+      "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+       "n": 72,
+       "gained": 8,
+       "lost": 4,
+       "delta_pp": 5.555555555555555
+      }
+     }
+    },
+    "scene_to_theorem": {
+     "xvoice_sq_direct": {
+      "n": 72,
+      "count": 44,
+      "rate": 0.6111111111111112,
+      "unparsed": 0
+     },
+     "xvoice_sq_abstract_tool": {
+      "n": 72,
+      "count": 59,
+      "rate": 0.8194444444444444,
+      "unparsed": 0
+     },
+     "paired": {
+      "xvoice_sq_abstract_tool_minus_xvoice_sq_direct": {
+       "n": 72,
+       "gained": 21,
+       "lost": 6,
+       "delta_pp": 20.833333333333332
+      }
+     }
+    }
+   }
+  },
+  "imagination": {
+   "all": {
+    "recomb_raw_exemplars": {
+     "n": 144,
+     "count": 99,
+     "rate": 0.6875,
+     "first": {
+      "n": 144,
+      "count": 109,
+      "rate": 0.7569444444444444
+     },
+     "second": {
+      "n": 144,
+      "count": 104,
+      "rate": 0.7222222222222222
+     }
+    },
+    "recomb_abstract_tools": {
+     "n": 144,
+     "count": 123,
+     "rate": 0.8541666666666666,
+     "first": {
+      "n": 144,
+      "count": 124,
+      "rate": 0.8611111111111112
+     },
+     "second": {
+      "n": 144,
+      "count": 123,
+      "rate": 0.8541666666666666
+     }
+    },
+    "paired": {
+     "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+      "n": 144,
+      "gained": 38,
+      "lost": 14,
+      "delta_pp": 16.666666666666668
+     }
+    }
+   },
+   "pair_id": {
+    "symmetry__self_reference": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 24,
+      "rate": 1.0,
+      "first": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      },
+      "second": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 19,
+      "rate": 0.7916666666666666,
+      "first": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666
+      },
+      "second": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 0,
+       "lost": 5,
+       "delta_pp": -20.833333333333332
+      }
+     }
+    },
+    "cycle__alternation": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 0,
+      "rate": 0.0,
+      "first": {
+       "n": 24,
+       "count": 0,
+       "rate": 0.0
+      },
+      "second": {
+       "n": 24,
+       "count": 0,
+       "rate": 0.0
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 24,
+      "rate": 1.0,
+      "first": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      },
+      "second": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 24,
+       "lost": 0,
+       "delta_pp": 100.0
+      }
+     }
+    },
+    "symmetry_breaking__self_reference": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 19,
+      "rate": 0.7916666666666666,
+      "first": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334
+      },
+      "second": {
+       "n": 24,
+       "count": 22,
+       "rate": 0.9166666666666666
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 18,
+      "rate": 0.75,
+      "first": {
+       "n": 24,
+       "count": 18,
+       "rate": 0.75
+      },
+      "second": {
+       "n": 24,
+       "count": 18,
+       "rate": 0.75
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 1,
+       "lost": 2,
+       "delta_pp": -4.166666666666667
+      }
+     }
+    },
+    "mobius__alternation": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 24,
+      "rate": 1.0,
+      "first": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      },
+      "second": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 24,
+      "rate": 1.0,
+      "first": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      },
+      "second": {
+       "n": 24,
+       "count": 24,
+       "rate": 1.0
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 0,
+       "lost": 0,
+       "delta_pp": 0.0
+      }
+     }
+    },
+    "tiling__self_reference": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 21,
+      "rate": 0.875,
+      "first": {
+       "n": 24,
+       "count": 21,
+       "rate": 0.875
+      },
+      "second": {
+       "n": 24,
+       "count": 21,
+       "rate": 0.875
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 19,
+      "rate": 0.7916666666666666,
+      "first": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334
+      },
+      "second": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 3,
+       "lost": 5,
+       "delta_pp": -8.333333333333334
+      }
+     }
+    },
+    "nesting__symmetry": {
+     "recomb_raw_exemplars": {
+      "n": 24,
+      "count": 11,
+      "rate": 0.4583333333333333,
+      "first": {
+       "n": 24,
+       "count": 20,
+       "rate": 0.8333333333333334
+      },
+      "second": {
+       "n": 24,
+       "count": 13,
+       "rate": 0.5416666666666666
+      }
+     },
+     "recomb_abstract_tools": {
+      "n": 24,
+      "count": 19,
+      "rate": 0.7916666666666666,
+      "first": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666
+      },
+      "second": {
+       "n": 24,
+       "count": 19,
+       "rate": 0.7916666666666666
+      }
+     },
+     "paired": {
+      "recomb_abstract_tools_minus_recomb_raw_exemplars": {
+       "n": 24,
+       "gained": 10,
+       "lost": 2,
+       "delta_pp": 33.333333333333336
+      }
+     }
+    }
+   }
+  },
+  "loop": {
+   "all": {
+    "loop_eval_z0": {
+     "n": 144,
+     "count": 93,
+     "rate": 0.6458333333333334,
+     "foil": {
+      "n": 144,
+      "count": 19,
+      "rate": 0.13194444444444445
+     },
+     "unparsed": 0
+    },
+    "loop_eval_z1": {
+     "n": 144,
+     "count": 97,
+     "rate": 0.6736111111111112,
+     "foil": {
+      "n": 144,
+      "count": 10,
+      "rate": 0.06944444444444445
+     },
+     "unparsed": 0
+    },
+    "paired": {
+     "loop_eval_z1_minus_loop_eval_z0": {
+      "n": 144,
+      "gained": 14,
+      "lost": 10,
+      "delta_pp": 2.7777777777777777,
+      "foil_delta_pp": -6.25
+     }
+    }
+   },
+   "voice": {
+    "heldout_story": {
+     "loop_eval_z0": {
+      "n": 36,
+      "count": 29,
+      "rate": 0.8055555555555556,
+      "foil": {
+       "n": 36,
+       "count": 5,
+       "rate": 0.1388888888888889
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 36,
+      "count": 31,
+      "rate": 0.8611111111111112,
+      "foil": {
+       "n": 36,
+       "count": 1,
+       "rate": 0.027777777777777776
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 36,
+       "gained": 2,
+       "lost": 0,
+       "delta_pp": 5.555555555555555,
+       "foil_delta_pp": -11.11111111111111
+      }
+     }
+    },
+    "heldout_theorem": {
+     "loop_eval_z0": {
+      "n": 36,
+      "count": 22,
+      "rate": 0.6111111111111112,
+      "foil": {
+       "n": 36,
+       "count": 4,
+       "rate": 0.1111111111111111
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 36,
+      "count": 21,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 36,
+       "count": 3,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 36,
+       "gained": 3,
+       "lost": 4,
+       "delta_pp": -2.7777777777777777,
+       "foil_delta_pp": -2.7777777777777777
+      }
+     }
+    },
+    "heldout_scene_montage": {
+     "loop_eval_z0": {
+      "n": 36,
+      "count": 17,
+      "rate": 0.4722222222222222,
+      "foil": {
+       "n": 36,
+       "count": 3,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 36,
+      "count": 19,
+      "rate": 0.5277777777777778,
+      "foil": {
+       "n": 36,
+       "count": 3,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 36,
+       "gained": 5,
+       "lost": 3,
+       "delta_pp": 5.555555555555555,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "heldout_wild_artifact": {
+     "loop_eval_z0": {
+      "n": 36,
+      "count": 25,
+      "rate": 0.6944444444444444,
+      "foil": {
+       "n": 36,
+       "count": 7,
+       "rate": 0.19444444444444445
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 36,
+      "count": 26,
+      "rate": 0.7222222222222222,
+      "foil": {
+       "n": 36,
+       "count": 3,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 36,
+       "gained": 4,
+       "lost": 3,
+       "delta_pp": 2.7777777777777777,
+       "foil_delta_pp": -11.11111111111111
+      }
+     }
+    }
+   },
+   "target": {
+    "strange_loop": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 9,
+      "rate": 0.75,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 9,
+      "rate": 0.75,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 2,
+       "lost": 2,
+       "delta_pp": 0.0,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "self_reference": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 7,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 12,
+       "count": 3,
+       "rate": 0.25
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 7,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 1,
+       "lost": 1,
+       "delta_pp": 0.0,
+       "foil_delta_pp": -16.666666666666668
+      }
+     }
+    },
+    "recursion": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 3,
+      "rate": 0.25,
+      "foil": {
+       "n": 12,
+       "count": 3,
+       "rate": 0.25
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 3,
+      "rate": 0.25,
+      "foil": {
+       "n": 12,
+       "count": 4,
+       "rate": 0.3333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 0,
+       "lost": 0,
+       "delta_pp": 0.0,
+       "foil_delta_pp": 8.333333333333334
+      }
+     }
+    },
+    "contraction_fixed_point": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 9,
+      "rate": 0.75,
+      "foil": {
+       "n": 12,
+       "count": 2,
+       "rate": 0.16666666666666666
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 8,
+      "rate": 0.6666666666666666,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 2,
+       "lost": 3,
+       "delta_pp": -8.333333333333334,
+       "foil_delta_pp": -16.666666666666668
+      }
+     }
+    },
+    "mobius": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 8,
+      "rate": 0.6666666666666666,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 7,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 1,
+       "lost": 2,
+       "delta_pp": -8.333333333333334,
+       "foil_delta_pp": -8.333333333333334
+      }
+     }
+    },
+    "symmetry_breaking": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 6,
+      "rate": 0.5,
+      "foil": {
+       "n": 12,
+       "count": 2,
+       "rate": 0.16666666666666666
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 5,
+      "rate": 0.4166666666666667,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 0,
+       "lost": 1,
+       "delta_pp": -8.333333333333334,
+       "foil_delta_pp": -8.333333333333334
+      }
+     }
+    },
+    "aperiodic_tiling": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 12,
+      "rate": 1.0,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 12,
+      "rate": 1.0,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 0,
+       "lost": 0,
+       "delta_pp": 0.0,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "projective_duality": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 6,
+      "rate": 0.5,
+      "foil": {
+       "n": 12,
+       "count": 3,
+       "rate": 0.25
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 7,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 1,
+       "lost": 0,
+       "delta_pp": 8.333333333333334,
+       "foil_delta_pp": -16.666666666666668
+      }
+     }
+    },
+    "figure_ground": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 6,
+      "rate": 0.5,
+      "foil": {
+       "n": 12,
+       "count": 2,
+       "rate": 0.16666666666666666
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 8,
+      "rate": 0.6666666666666666,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 2,
+       "lost": 0,
+       "delta_pp": 16.666666666666668,
+       "foil_delta_pp": -8.333333333333334
+      }
+     }
+    },
+    "bottleneck": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 11,
+      "rate": 0.9166666666666666,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 12,
+      "rate": 1.0,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 1,
+       "lost": 0,
+       "delta_pp": 8.333333333333334,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "interference": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 5,
+      "rate": 0.4166666666666667,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 7,
+      "rate": 0.5833333333333334,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 3,
+       "lost": 1,
+       "delta_pp": 16.666666666666668,
+       "foil_delta_pp": 0.0
+      }
+     }
+    },
+    "diagonalization": {
+     "loop_eval_z0": {
+      "n": 12,
+      "count": 11,
+      "rate": 0.9166666666666666,
+      "foil": {
+       "n": 12,
+       "count": 1,
+       "rate": 0.08333333333333333
+      },
+      "unparsed": 0
+     },
+     "loop_eval_z1": {
+      "n": 12,
+      "count": 12,
+      "rate": 1.0,
+      "foil": {
+       "n": 12,
+       "count": 0,
+       "rate": 0.0
+      },
+      "unparsed": 0
+     },
+     "paired": {
+      "loop_eval_z1_minus_loop_eval_z0": {
+       "n": 12,
+       "gained": 1,
+       "lost": 0,
+       "delta_pp": 8.333333333333334,
+       "foil_delta_pp": -8.333333333333334
+      }
+     }
+    }
+   }
+  }
+ },
+ "protocol": {
+  "items_sha256": "c63f64648eaf7c5b31c4fd83abee85464493eefa36b1ace69da1ba5290ebbf44",
+  "primary": "Unweighted mean of eight task accuracies before rounding",
+  "chance": "Uniform choice among 25 identification or 4 matching and family options",
+  "imagination": "Exact structural form only. Narrative quality and relevance are ungraded.",
+  "loop": "Foil selections divided by all queries. Both tools use the same candidate order.",
+  "pooled": "Descriptive counts over model and item pairs, with no independence assumption."
+ }
+}
