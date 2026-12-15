@@ -16,6 +16,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
 from matplotlib.ticker import LogLocator, ScalarFormatter
 import numpy as np
 from scipy.stats import binomtest
@@ -425,7 +426,9 @@ def plot_all_figures(s):
         axes[0].text(x, -.17, name, transform=axes[0].transAxes, ha="center", fontsize=8.7)
     for ax in axes[1:]:
         ax.set_xticks(range(3), short, fontsize=7.3)
-    arm_legend(fig, ("Direct", "Generic CoT", "Abstract morphism tool"))
+    patches = [Patch(facecolor=c, label=name)
+               for name, c in zip(("Direct", "Generic CoT", "Abstract morphism tool"), ARM_COLORS)]
+    fig.legend(handles=patches, loc="lower center", ncol=3, frameon=False)
     save_fig(fig, "isomorphism_and_composition")
 
 
