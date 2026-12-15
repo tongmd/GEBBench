@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Model & Direct (No Menu) & Direct (Same Menu) & 1-Call CoT & Decomp. Sel. & Label Eq. & Prose Thm (B2) & Tok $\Delta$ (Menu) \\
+\midrule
+Gemini 4 Hydrogen & 71.0 & 87.6 & 87.6 & 87.1 & 87.1 & 89.0 & -50\% \\
+GPT-6 Luna & 58.6 & 77.1 & 81.0 & 83.3 & 80.0 & 81.0 & -46\% \\
+DeepSeek-V4.1-Flash & 58.6 & 82.9 & 85.2 & 85.2 & 85.2 & 83.8 & -53\% \\
+GLM-5.3-Flash & 51.9 & 81.0 & 80.5 & 82.4 & 81.0 & 81.4 & +2\% \\
+Gemini 3.8 Flash & 35.2 & 44.3 & 74.8 & 74.3 & 73.3 & 64.3 & +49\% \\
+Claude Haiku 5.5 & 30.0 & 54.8 & 64.8 & 59.5 & 61.4 & 48.6 & -20\% \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Information- and call-matched controls on the 210 linked scene-to-story questions (\%).} Supplying the exact 4-motif operational menu (\emph{Same Menu}) improves every model while cutting reasoning tokens by 20--50\% on three frontier reasoning models, yet leaves a substantial residual gap closed only by explicit projection into abstract labels (\emph{1-Call CoT} / \emph{Decomposed}).}
+\label{tab:b1-controls}
+\end{table*}

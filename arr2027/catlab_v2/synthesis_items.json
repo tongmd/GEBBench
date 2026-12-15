@@ -1,0 +1,770 @@
+[
+  {
+    "id": "syn_acrostic|s0",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "LAMP"
+    },
+    "prompt": "Write a 4-line micro-story set at a harbor with a lantern (characters Mara, Ben) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"LAMP\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s1",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "RING"
+    },
+    "prompt": "Write a 4-line micro-story set at a orchard with a apple (characters Lina, Owen) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"RING\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s2",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "LOOP"
+    },
+    "prompt": "Write a 4-line micro-story set at a station with a whistle (characters Nora, Eli) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"LOOP\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s3",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "GATE"
+    },
+    "prompt": "Write a 4-line micro-story set at a library with a notebook (characters Clara, Milo) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"GATE\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s4",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "BELL"
+    },
+    "prompt": "Write a 4-line micro-story set at a bakery with a loaf (characters Vera, Hugo) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"BELL\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s5",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "SHIP"
+    },
+    "prompt": "Write a 4-line micro-story set at a meadow with a kite (characters Hana, Toby) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"SHIP\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s6",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "TREE"
+    },
+    "prompt": "Write a 4-line micro-story set at a bridge with a pebble (characters Rina, Caleb) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"TREE\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s7",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "STAR"
+    },
+    "prompt": "Write a 4-line micro-story set at a courtyard with a violin (characters Dara, Nils) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"STAR\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s8",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "PATH"
+    },
+    "prompt": "Write a 4-line micro-story set at a lighthouse with a compass (characters Sera, Bram) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"PATH\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s9",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "MOON"
+    },
+    "prompt": "Write a 4-line micro-story set at a windmill with a spindle (characters Tilda, Gabe) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"MOON\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s10",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "BOOK"
+    },
+    "prompt": "Write a 4-line micro-story set at a ferry with a rope (characters Maren, Ivo) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"BOOK\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_acrostic|s11",
+    "task": "synthesis_single",
+    "motif": "self_reference",
+    "verifier": "acrostic_exact",
+    "params": {
+      "target_word": "WIND"
+    },
+    "prompt": "Write a 4-line micro-story set at a tower with a feather (characters Klara, Arlo) that realizes self-reference via an exact acrostic fixed point: the FIRST letter of each line, read from line 1 to line 4, must spell \"WIND\" (case-insensitive).\nOutput JSON only: {\"lines\": [\"line 1...\", ...]} with exactly 4 non-empty lines."
+  },
+  {
+    "id": "syn_symbreak|s0",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Mara set a lantern beside the harbor gate.\n2. Ben rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Ben rang the small bell twice at noon.\n5. Mara set a lantern beside the harbor gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s1",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Lina set a apple beside the orchard gate.\n2. Owen rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Owen rang the small bell twice at noon.\n5. Lina set a apple beside the orchard gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s2",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Nora set a whistle beside the station gate.\n2. Eli rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Eli rang the small bell twice at noon.\n5. Nora set a whistle beside the station gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s3",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Clara set a notebook beside the library gate.\n2. Milo rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Milo rang the small bell twice at noon.\n5. Clara set a notebook beside the library gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s4",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Vera set a loaf beside the bakery gate.\n2. Hugo rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Hugo rang the small bell twice at noon.\n5. Vera set a loaf beside the bakery gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s5",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Hana set a kite beside the meadow gate.\n2. Toby rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Toby rang the small bell twice at noon.\n5. Hana set a kite beside the meadow gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s6",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Rina set a pebble beside the bridge gate.\n2. Caleb rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Caleb rang the small bell twice at noon.\n5. Rina set a pebble beside the bridge gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s7",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Dara set a violin beside the courtyard gate.\n2. Nils rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Nils rang the small bell twice at noon.\n5. Dara set a violin beside the courtyard gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s8",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Sera set a compass beside the lighthouse gate.\n2. Bram rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Bram rang the small bell twice at noon.\n5. Sera set a compass beside the lighthouse gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s9",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Tilda set a spindle beside the windmill gate.\n2. Gabe rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Gabe rang the small bell twice at noon.\n5. Tilda set a spindle beside the windmill gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s10",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Maren set a rope beside the ferry gate.\n2. Ivo rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Ivo rang the small bell twice at noon.\n5. Maren set a rope beside the ferry gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_symbreak|s11",
+    "task": "synthesis_surgery",
+    "motif": "symmetry_breaking",
+    "verifier": "exact_one_mirror_break",
+    "params": {
+      "n_lines": 5
+    },
+    "prompt": "Apply the structural transformation g (symmetry -> symmetry_breaking) to the 5-line palindromic story below: edit the lines so that EXACTLY ONE mirror pair (either line 1 vs line 5, or line 2 vs line 4) is broken (differs in text), while the other mirror pair stays verbatim identical.\n\nBEFORE story:\n1. Klara set a feather beside the tower gate.\n2. Arlo rang the small bell twice at noon.\n3. Warm rain drifted softly over the roof.\n4. Arlo rang the small bell twice at noon.\n5. Klara set a feather beside the tower gate.\n\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]} (5 lines, without leading numbers)."
+  },
+  {
+    "id": "syn_mobius|s0",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a harbor (Mara, Ben, lantern) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s1",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a orchard (Lina, Owen, apple) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s2",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a station (Nora, Eli, whistle) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s3",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a library (Clara, Milo, notebook) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s4",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a bakery (Vera, Hugo, loaf) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s5",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a meadow (Hana, Toby, kite) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s6",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a bridge (Rina, Caleb, pebble) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s7",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a courtyard (Dara, Nils, violin) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s8",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a lighthouse (Sera, Bram, compass) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s9",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a windmill (Tilda, Gabe, spindle) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s10",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a ferry (Maren, Ivo, rope) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_mobius|s11",
+    "task": "synthesis_surgery",
+    "motif": "mobius",
+    "verifier": "mobius_orientation_flip",
+    "params": {
+      "lap_len": 3
+    },
+    "prompt": "Construct a 7-line micro-story set at a tower (Klara, Arlo, feather) that realizes a M\u00f6bius half-twist:\n- Lines 1, 2, 3 form Lap 1, each containing an orientation word (either LEFT or RIGHT, uppercase).\n- Lines 4, 5, 6 form Lap 2: each line k+3 must be IDENTICAL to line k EXCEPT every 'LEFT' is replaced by 'RIGHT' and every 'RIGHT' is replaced by 'LEFT'.\n- Line 7 must be VERBATIM IDENTICAL to Line 1 (two laps restore initial orientation).\nOutput JSON only: {\"lines\": [\"line1\", ..., \"line7\"]} (exactly 7 lines)."
+  },
+  {
+    "id": "syn_aperiodic|s0",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 13,
+      "a": "L",
+      "b": "S"
+    },
+    "prompt": "Generate a string of length EXACTLY 13 over the two-letter alphabet {L, S} that is a valid prefix of the aperiodic Fibonacci substitution (L -> LS, S -> L, starting from L) and admits NO global translation period p (1 <= p <= 6).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s1",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 14,
+      "a": "A",
+      "b": "B"
+    },
+    "prompt": "Generate a string of length EXACTLY 14 over the two-letter alphabet {A, B} that is a valid prefix of the aperiodic Fibonacci substitution (A -> AB, B -> A, starting from A) and admits NO global translation period p (1 <= p <= 7).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s2",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 15,
+      "a": "X",
+      "b": "Y"
+    },
+    "prompt": "Generate a string of length EXACTLY 15 over the two-letter alphabet {X, Y} that is a valid prefix of the aperiodic Fibonacci substitution (X -> XY, Y -> X, starting from X) and admits NO global translation period p (1 <= p <= 7).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s3",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 20,
+      "a": "P",
+      "b": "Q"
+    },
+    "prompt": "Generate a string of length EXACTLY 20 over the two-letter alphabet {P, Q} that is a valid prefix of the aperiodic Fibonacci substitution (P -> PQ, Q -> P, starting from P) and admits NO global translation period p (1 <= p <= 10).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s4",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 21,
+      "a": "L",
+      "b": "S"
+    },
+    "prompt": "Generate a string of length EXACTLY 21 over the two-letter alphabet {L, S} that is a valid prefix of the aperiodic Fibonacci substitution (L -> LS, S -> L, starting from L) and admits NO global translation period p (1 <= p <= 10).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s5",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 22,
+      "a": "A",
+      "b": "B"
+    },
+    "prompt": "Generate a string of length EXACTLY 22 over the two-letter alphabet {A, B} that is a valid prefix of the aperiodic Fibonacci substitution (A -> AB, B -> A, starting from A) and admits NO global translation period p (1 <= p <= 11).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s6",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 13,
+      "a": "X",
+      "b": "Y"
+    },
+    "prompt": "Generate a string of length EXACTLY 13 over the two-letter alphabet {X, Y} that is a valid prefix of the aperiodic Fibonacci substitution (X -> XY, Y -> X, starting from X) and admits NO global translation period p (1 <= p <= 6).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s7",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 14,
+      "a": "P",
+      "b": "Q"
+    },
+    "prompt": "Generate a string of length EXACTLY 14 over the two-letter alphabet {P, Q} that is a valid prefix of the aperiodic Fibonacci substitution (P -> PQ, Q -> P, starting from P) and admits NO global translation period p (1 <= p <= 7).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s8",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 15,
+      "a": "L",
+      "b": "S"
+    },
+    "prompt": "Generate a string of length EXACTLY 15 over the two-letter alphabet {L, S} that is a valid prefix of the aperiodic Fibonacci substitution (L -> LS, S -> L, starting from L) and admits NO global translation period p (1 <= p <= 7).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s9",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 20,
+      "a": "A",
+      "b": "B"
+    },
+    "prompt": "Generate a string of length EXACTLY 20 over the two-letter alphabet {A, B} that is a valid prefix of the aperiodic Fibonacci substitution (A -> AB, B -> A, starting from A) and admits NO global translation period p (1 <= p <= 10).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s10",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 21,
+      "a": "X",
+      "b": "Y"
+    },
+    "prompt": "Generate a string of length EXACTLY 21 over the two-letter alphabet {X, Y} that is a valid prefix of the aperiodic Fibonacci substitution (X -> XY, Y -> X, starting from X) and admits NO global translation period p (1 <= p <= 10).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_aperiodic|s11",
+    "task": "synthesis_single",
+    "motif": "aperiodic_tiling",
+    "verifier": "aperiodic_prefix",
+    "params": {
+      "length": 22,
+      "a": "P",
+      "b": "Q"
+    },
+    "prompt": "Generate a string of length EXACTLY 22 over the two-letter alphabet {P, Q} that is a valid prefix of the aperiodic Fibonacci substitution (P -> PQ, Q -> P, starting from P) and admits NO global translation period p (1 <= p <= 11).\nOutput JSON only: {\"sequence\": \"...\"}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s0",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Mara",
+      "s2": "Ben"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a harbor between Mara and Ben (mentioning a lantern) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Mara:' and lines 2, 4 start with 'Ben:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s1",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Lina",
+      "s2": "Owen"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a orchard between Lina and Owen (mentioning a apple) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Lina:' and lines 2, 4 start with 'Owen:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s2",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Nora",
+      "s2": "Eli"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a station between Nora and Eli (mentioning a whistle) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Nora:' and lines 2, 4 start with 'Eli:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s3",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Clara",
+      "s2": "Milo"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a library between Clara and Milo (mentioning a notebook) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Clara:' and lines 2, 4 start with 'Milo:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s4",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Vera",
+      "s2": "Hugo"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a bakery between Vera and Hugo (mentioning a loaf) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Vera:' and lines 2, 4 start with 'Hugo:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s5",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Hana",
+      "s2": "Toby"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a meadow between Hana and Toby (mentioning a kite) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Hana:' and lines 2, 4 start with 'Toby:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s6",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Rina",
+      "s2": "Caleb"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a bridge between Rina and Caleb (mentioning a pebble) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Rina:' and lines 2, 4 start with 'Caleb:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s7",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Dara",
+      "s2": "Nils"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a courtyard between Dara and Nils (mentioning a violin) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Dara:' and lines 2, 4 start with 'Nils:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s8",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Sera",
+      "s2": "Bram"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a lighthouse between Sera and Bram (mentioning a compass) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Sera:' and lines 2, 4 start with 'Bram:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s9",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Tilda",
+      "s2": "Gabe"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a windmill between Tilda and Gabe (mentioning a spindle) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Tilda:' and lines 2, 4 start with 'Gabe:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s10",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Maren",
+      "s2": "Ivo"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a ferry between Maren and Ivo (mentioning a rope) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Maren:' and lines 2, 4 start with 'Ivo:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_pal_alt|s11",
+    "task": "synthesis_compositional",
+    "motif": "symmetry+alternation",
+    "verifier": "palindrome_and_alternation",
+    "params": {
+      "n_lines": 5,
+      "s1": "Klara",
+      "s2": "Arlo"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 5-line dialogue at a tower between Klara and Arlo (mentioning a feather) that satisfies BOTH:\n  1. Strict alternation: lines 1, 3, 5 start with 'Klara:' and lines 2, 4 start with 'Arlo:'.\n  2. Exact line palindrome: line 5 is verbatim identical to line 1, and line 4 is verbatim identical to line 2 (while line 1 != line 3).\nOutput JSON only: {\"lines\": [\"...\", \"...\", \"...\", \"...\", \"...\"]}"
+  },
+  {
+    "id": "syn_comp_cyc_acr|s0",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "RING"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a harbor as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"RING\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s1",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "LOOP"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a orchard as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"LOOP\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s2",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "ARCH"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a station as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"ARCH\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s3",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "WAVE"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a library as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"WAVE\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s4",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "STEP"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a bakery as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"STEP\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s5",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "ECHO"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a meadow as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"ECHO\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s6",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "TURN"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a bridge as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"TURN\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s7",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "SPIN"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a courtyard as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"SPIN\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s8",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "DIAL"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a lighthouse as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"DIAL\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s9",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "KNOT"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a windmill as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"KNOT\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s10",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "BAND"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a ferry as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"BAND\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  },
+  {
+    "id": "syn_comp_cyc_acr|s11",
+    "task": "synthesis_compositional",
+    "motif": "cycle+self_reference",
+    "verifier": "cycle_and_acrostic",
+    "params": {
+      "target_word": "FLOW"
+    },
+    "prompt": "Compositional synthesis (combine TWO structures simultaneously): write a 4-item closed causal chain at a tower as 4 strings [\"X -> Y\", ...] satisfying BOTH:\n  1. Closed cycle: each string has the form \"A -> B\", the right side of item i equals the left side of item (i+1) mod 4 verbatim (all 4 nodes distinct).\n  2. Acrostic fixed point: the FIRST letter of items 1..4 spells \"FLOW\" in order.\nOutput JSON only: {\"lines\": [\"R... -> ...\", \"I... -> ...\", ...]} (exactly 4 items)."
+  }
+]

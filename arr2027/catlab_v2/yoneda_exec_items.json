@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "yoneda|self_reference|s0",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 0,
+    "prompt": "A note has title \"CAT\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Crows wait.\" 2. \"Aloft gleam.\" 3. \"Turn fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "CAT",
+      "spelled": "CAT"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s1",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 1,
+    "prompt": "A note has title \"SUN\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Soft wait.\" 2. \"Under gleam.\" 3. \"Noon fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "SUN",
+      "spelled": "SUN"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s2",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 2,
+    "prompt": "A note has title \"MAP\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Mists wait.\" 2. \"Across gleam.\" 3. \"Peaks fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "MAP",
+      "spelled": "MAP"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s3",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 3,
+    "prompt": "A note has title \"KEY\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Kings wait.\" 2. \"Enter gleam.\" 3. \"Yards fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "KEY",
+      "spelled": "KEY"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s4",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 4,
+    "prompt": "A note has title \"CAT\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Bats wait.\" 2. \"Aloft gleam.\" 3. \"Turn fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "CAT",
+      "spelled": "BAT"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s5",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 5,
+    "prompt": "A note has title \"SUN\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Soft wait.\" 2. \"Over gleam.\" 3. \"Noon fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "SUN",
+      "spelled": "SON"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s6",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 6,
+    "prompt": "A note has title \"MAP\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Mists wait.\" 2. \"Across gleam.\" 3. \"Valleys fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "MAP",
+      "spelled": "MAV"
+    }
+  },
+  {
+    "id": "yoneda|self_reference|s7",
+    "task": "yoneda_exec",
+    "motif_id": "self_reference",
+    "seed": 7,
+    "prompt": "A note has title \"KEY\" and claims: \"The first letters of my three sentences spell my title.\"\nSentences: 1. \"Kings wait.\" 2. \"Leave gleam.\" 3. \"Yards fade.\"\nIs the note's claim about itself literally true? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "title": "KEY",
+      "spelled": "KLY"
+    }
+  },
+  {
+    "id": "yoneda|recursion|s0",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 0,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 2, every current box splits into 2 child boxes inside it.\nHow many smallest (leaf) boxes exist at level 3? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "depth": 3,
+      "ask_leaves": true
+    }
+  },
+  {
+    "id": "yoneda|recursion|s1",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 1,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 4, every current box splits into 2 child boxes.\nHow many TOTAL boxes exist across all levels 0..5? (Return an integer.)",
+    "answer": "63",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "ask_leaves": false
+    }
+  },
+  {
+    "id": "yoneda|recursion|s2",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 2,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 4, every current box splits into 2 child boxes inside it.\nHow many smallest (leaf) boxes exist at level 5? (Return an integer.)",
+    "answer": "32",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "ask_leaves": true
+    }
+  },
+  {
+    "id": "yoneda|recursion|s3",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 3,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 4, every current box splits into 2 child boxes.\nHow many TOTAL boxes exist across all levels 0..5? (Return an integer.)",
+    "answer": "63",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "ask_leaves": false
+    }
+  },
+  {
+    "id": "yoneda|recursion|s4",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 4,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 1, every current box splits into 2 child boxes inside it.\nHow many smallest (leaf) boxes exist at level 2? (Return an integer.)",
+    "answer": "4",
+    "answer_type": "int",
+    "meta": {
+      "depth": 2,
+      "ask_leaves": true
+    }
+  },
+  {
+    "id": "yoneda|recursion|s5",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 5,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 3, every current box splits into 2 child boxes.\nHow many TOTAL boxes exist across all levels 0..4? (Return an integer.)",
+    "answer": "31",
+    "answer_type": "int",
+    "meta": {
+      "depth": 4,
+      "ask_leaves": false
+    }
+  },
+  {
+    "id": "yoneda|recursion|s6",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 6,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 4, every current box splits into 2 child boxes inside it.\nHow many smallest (leaf) boxes exist at level 5? (Return an integer.)",
+    "answer": "32",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "ask_leaves": true
+    }
+  },
+  {
+    "id": "yoneda|recursion|s7",
+    "task": "yoneda_exec",
+    "motif_id": "recursion",
+    "seed": 7,
+    "prompt": "Rule: start with 1 box at level 0. At each level from 0 to 3, every current box splits into 2 child boxes.\nHow many TOTAL boxes exist across all levels 0..4? (Return an integer.)",
+    "answer": "31",
+    "answer_type": "int",
+    "meta": {
+      "depth": 4,
+      "ask_leaves": false
+    }
+  },
+  {
+    "id": "yoneda|nesting|s0",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 0,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'CLOSE', 'CLOSE'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "depth": 3,
+      "pops": 2
+    }
+  },
+  {
+    "id": "yoneda|nesting|s1",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 1,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "7",
+    "answer_type": "int",
+    "meta": {
+      "depth": 7,
+      "pops": 0
+    }
+  },
+  {
+    "id": "yoneda|nesting|s2",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 2,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "6",
+    "answer_type": "int",
+    "meta": {
+      "depth": 6,
+      "pops": 0
+    }
+  },
+  {
+    "id": "yoneda|nesting|s3",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 3,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'CLOSE'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "depth": 3,
+      "pops": 1
+    }
+  },
+  {
+    "id": "yoneda|nesting|s4",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 4,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'CLOSE', 'CLOSE', 'CLOSE'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "depth": 8,
+      "pops": 3
+    }
+  },
+  {
+    "id": "yoneda|nesting|s5",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 5,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "pops": 0
+    }
+  },
+  {
+    "id": "yoneda|nesting|s6",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 6,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'OPEN', 'OPEN', 'CLOSE', 'CLOSE', 'CLOSE'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "depth": 5,
+      "pops": 3
+    }
+  },
+  {
+    "id": "yoneda|nesting|s7",
+    "task": "yoneda_exec",
+    "motif_id": "nesting",
+    "seed": 7,
+    "prompt": "A frame stack starts empty (depth 0). Execute operations in order: ['OPEN', 'OPEN', 'OPEN', 'CLOSE', 'CLOSE'].\nEach OPEN increases nesting depth by 1; each CLOSE decreases it by 1.\nWhat is the final nesting depth? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "depth": 3,
+      "pops": 2
+    }
+  },
+  {
+    "id": "yoneda|cycle|s0",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 0,
+    "prompt": "Directed graph G has vertices 0..8 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 0)].\nStarting at vertex 0, follow the unique outgoing edge 26 times.\nWhich vertex index do you land on? (Return an integer 0..8.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "n": 9,
+      "start": 0,
+      "steps": 26
+    }
+  },
+  {
+    "id": "yoneda|cycle|s1",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 1,
+    "prompt": "Directed graph G has vertices 0..10 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 0)].\nStarting at vertex 8, follow the unique outgoing edge 32 times.\nWhich vertex index do you land on? (Return an integer 0..10.)",
+    "answer": "7",
+    "answer_type": "int",
+    "meta": {
+      "n": 11,
+      "start": 8,
+      "steps": 32
+    }
+  },
+  {
+    "id": "yoneda|cycle|s2",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 2,
+    "prompt": "Directed graph G has vertices 0..8 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 0)].\nStarting at vertex 3, follow the unique outgoing edge 11 times.\nWhich vertex index do you land on? (Return an integer 0..8.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "n": 9,
+      "start": 3,
+      "steps": 11
+    }
+  },
+  {
+    "id": "yoneda|cycle|s3",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 3,
+    "prompt": "Directed graph G has vertices 0..4 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)].\nStarting at vertex 3, follow the unique outgoing edge 7 times.\nWhich vertex index do you land on? (Return an integer 0..4.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n": 5,
+      "start": 3,
+      "steps": 7
+    }
+  },
+  {
+    "id": "yoneda|cycle|s4",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 4,
+    "prompt": "Directed graph G has vertices 0..4 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)].\nStarting at vertex 2, follow the unique outgoing edge 7 times.\nWhich vertex index do you land on? (Return an integer 0..4.)",
+    "answer": "4",
+    "answer_type": "int",
+    "meta": {
+      "n": 5,
+      "start": 2,
+      "steps": 7
+    }
+  },
+  {
+    "id": "yoneda|cycle|s5",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 5,
+    "prompt": "Directed graph G has vertices 0..7 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 0)].\nStarting at vertex 5, follow the unique outgoing edge 26 times.\nWhich vertex index do you land on? (Return an integer 0..7.)",
+    "answer": "7",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "start": 5,
+      "steps": 26
+    }
+  },
+  {
+    "id": "yoneda|cycle|s6",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 6,
+    "prompt": "Directed graph G has vertices 0..10 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10), (10, 0)].\nStarting at vertex 0, follow the unique outgoing edge 35 times.\nWhich vertex index do you land on? (Return an integer 0..10.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n": 11,
+      "start": 0,
+      "steps": 35
+    }
+  },
+  {
+    "id": "yoneda|cycle|s7",
+    "task": "yoneda_exec",
+    "motif_id": "cycle",
+    "seed": 7,
+    "prompt": "Directed graph G has vertices 0..4 and edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)].\nStarting at vertex 2, follow the unique outgoing edge 18 times.\nWhich vertex index do you land on? (Return an integer 0..4.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n": 5,
+      "start": 2,
+      "steps": 18
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s0",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 0,
+    "prompt": "Sequence S = [1, 9, 5, 5, 5, 9, 1].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": false
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s1",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 1,
+    "prompt": "Sequence S = [5, 2, 5, 1, 5].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": true
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s2",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 2,
+    "prompt": "Sequence S = [6, 5, 2, 5, 6].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": false
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s3",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 3,
+    "prompt": "Sequence S = [4, 1, 2, 9, 4].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": true
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s4",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 4,
+    "prompt": "Sequence S = [5, 9, 5, 9, 5].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": false
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s5",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 5,
+    "prompt": "Sequence S = [2, 3, 8, 9, 4, 9, 7, 3, 2].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": true
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s6",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 6,
+    "prompt": "Sequence S = [9, 6, 6, 8, 6, 6, 9].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": false
+    }
+  },
+  {
+    "id": "yoneda|symmetry|s7",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry",
+    "seed": 7,
+    "prompt": "Sequence S = [5, 9, 1, 5, 1, 8, 5].\nIf you reverse S completely from end to start, do you get the exact same sequence? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "corrupted": true
+    }
+  },
+  {
+    "id": "yoneda|alternation|s0",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 0,
+    "prompt": "A ring of 13 vertices connects 0-1-2-...-12-0.\nCan you color every vertex either RED or BLUE so no two adjacent vertices share a color? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 13,
+      "is_cycle": true
+    }
+  },
+  {
+    "id": "yoneda|alternation|s1",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 1,
+    "prompt": "Two speakers strictly alternate turns: turn 1 is A, turn 2 is B, turn 3 is A, ...\nWho speaks on turn 7? Answer A or B.",
+    "answer": "A",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 7,
+      "is_cycle": false
+    }
+  },
+  {
+    "id": "yoneda|alternation|s2",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 2,
+    "prompt": "A ring of 7 vertices connects 0-1-2-...-6-0.\nCan you color every vertex either RED or BLUE so no two adjacent vertices share a color? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 7,
+      "is_cycle": true
+    }
+  },
+  {
+    "id": "yoneda|alternation|s3",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 3,
+    "prompt": "Two speakers strictly alternate turns: turn 1 is A, turn 2 is B, turn 3 is A, ...\nWho speaks on turn 14? Answer A or B.",
+    "answer": "B",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 14,
+      "is_cycle": false
+    }
+  },
+  {
+    "id": "yoneda|alternation|s4",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 4,
+    "prompt": "A ring of 7 vertices connects 0-1-2-...-6-0.\nCan you color every vertex either RED or BLUE so no two adjacent vertices share a color? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 7,
+      "is_cycle": true
+    }
+  },
+  {
+    "id": "yoneda|alternation|s5",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 5,
+    "prompt": "Two speakers strictly alternate turns: turn 1 is A, turn 2 is B, turn 3 is A, ...\nWho speaks on turn 12? Answer A or B.",
+    "answer": "B",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 12,
+      "is_cycle": false
+    }
+  },
+  {
+    "id": "yoneda|alternation|s6",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 6,
+    "prompt": "A ring of 11 vertices connects 0-1-2-...-10-0.\nCan you color every vertex either RED or BLUE so no two adjacent vertices share a color? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 11,
+      "is_cycle": true
+    }
+  },
+  {
+    "id": "yoneda|alternation|s7",
+    "task": "yoneda_exec",
+    "motif_id": "alternation",
+    "seed": 7,
+    "prompt": "Two speakers strictly alternate turns: turn 1 is A, turn 2 is B, turn 3 is A, ...\nWho speaks on turn 9? Answer A or B.",
+    "answer": "A",
+    "answer_type": "choice2",
+    "meta": {
+      "n": 9,
+      "is_cycle": false
+    }
+  },
+  {
+    "id": "yoneda|spiral|s0",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 0,
+    "prompt": "A sequence of segment lengths starts at L_0 = 5 and multiplies by 3 at every quarter-turn: L_{t+1} = 3 * L_t.\nWhat is L_4? (Return an integer.)",
+    "answer": "405",
+    "answer_type": "int",
+    "meta": {
+      "a0": 5,
+      "r": 3,
+      "k": 4
+    }
+  },
+  {
+    "id": "yoneda|spiral|s1",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 1,
+    "prompt": "A sequence of segment lengths starts at L_0 = 5 and multiplies by 2 at every quarter-turn: L_{t+1} = 2 * L_t.\nWhat is L_3? (Return an integer.)",
+    "answer": "40",
+    "answer_type": "int",
+    "meta": {
+      "a0": 5,
+      "r": 2,
+      "k": 3
+    }
+  },
+  {
+    "id": "yoneda|spiral|s2",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 2,
+    "prompt": "A sequence of segment lengths starts at L_0 = 2 and multiplies by 3 at every quarter-turn: L_{t+1} = 3 * L_t.\nWhat is L_5? (Return an integer.)",
+    "answer": "486",
+    "answer_type": "int",
+    "meta": {
+      "a0": 2,
+      "r": 3,
+      "k": 5
+    }
+  },
+  {
+    "id": "yoneda|spiral|s3",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 3,
+    "prompt": "A sequence of segment lengths starts at L_0 = 3 and multiplies by 3 at every quarter-turn: L_{t+1} = 3 * L_t.\nWhat is L_3? (Return an integer.)",
+    "answer": "81",
+    "answer_type": "int",
+    "meta": {
+      "a0": 3,
+      "r": 3,
+      "k": 3
+    }
+  },
+  {
+    "id": "yoneda|spiral|s4",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 4,
+    "prompt": "A sequence of segment lengths starts at L_0 = 2 and multiplies by 3 at every quarter-turn: L_{t+1} = 3 * L_t.\nWhat is L_5? (Return an integer.)",
+    "answer": "486",
+    "answer_type": "int",
+    "meta": {
+      "a0": 2,
+      "r": 3,
+      "k": 5
+    }
+  },
+  {
+    "id": "yoneda|spiral|s5",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 5,
+    "prompt": "A sequence of segment lengths starts at L_0 = 3 and multiplies by 2 at every quarter-turn: L_{t+1} = 2 * L_t.\nWhat is L_4? (Return an integer.)",
+    "answer": "48",
+    "answer_type": "int",
+    "meta": {
+      "a0": 3,
+      "r": 2,
+      "k": 4
+    }
+  },
+  {
+    "id": "yoneda|spiral|s6",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 6,
+    "prompt": "A sequence of segment lengths starts at L_0 = 3 and multiplies by 2 at every quarter-turn: L_{t+1} = 2 * L_t.\nWhat is L_4? (Return an integer.)",
+    "answer": "48",
+    "answer_type": "int",
+    "meta": {
+      "a0": 3,
+      "r": 2,
+      "k": 4
+    }
+  },
+  {
+    "id": "yoneda|spiral|s7",
+    "task": "yoneda_exec",
+    "motif_id": "spiral",
+    "seed": 7,
+    "prompt": "A sequence of segment lengths starts at L_0 = 3 and multiplies by 2 at every quarter-turn: L_{t+1} = 2 * L_t.\nWhat is L_3? (Return an integer.)",
+    "answer": "24",
+    "answer_type": "int",
+    "meta": {
+      "a0": 3,
+      "r": 2,
+      "k": 3
+    }
+  },
+  {
+    "id": "yoneda|convergence|s0",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 0,
+    "prompt": "Directed edges: [(4, 5), (2, 1), (6, 2), (1, 3), (5, 3)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "sink": 3
+    }
+  },
+  {
+    "id": "yoneda|convergence|s1",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 1,
+    "prompt": "Directed edges: [(1, 4), (3, 2), (2, 6), (4, 5), (6, 5)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "sink": 5
+    }
+  },
+  {
+    "id": "yoneda|convergence|s2",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 2,
+    "prompt": "Directed edges: [(6, 2), (5, 4), (3, 1), (4, 3), (2, 1)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sink": 1
+    }
+  },
+  {
+    "id": "yoneda|convergence|s3",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 3,
+    "prompt": "Directed edges: [(6, 5), (1, 3), (3, 6), (2, 5), (4, 2)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          6,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "sink": 5
+    }
+  },
+  {
+    "id": "yoneda|convergence|s4",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 4,
+    "prompt": "Directed edges: [(3, 1), (2, 4), (4, 5), (6, 3), (5, 1)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "sink": 1
+    }
+  },
+  {
+    "id": "yoneda|convergence|s5",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 5,
+    "prompt": "Directed edges: [(6, 2), (3, 5), (1, 6), (4, 2), (5, 4)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "sink": 2
+    }
+  },
+  {
+    "id": "yoneda|convergence|s6",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 6,
+    "prompt": "Directed edges: [(5, 4), (2, 3), (6, 2), (4, 1), (1, 3)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          5,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "sink": 3
+    }
+  },
+  {
+    "id": "yoneda|convergence|s7",
+    "task": "yoneda_exec",
+    "motif_id": "convergence",
+    "seed": 7,
+    "prompt": "Directed edges: [(4, 1), (3, 5), (6, 1), (5, 6), (2, 4)].\nStarting from ANY vertex and following outgoing edges until stuck, every path ends at the exact same terminal vertex.\nWhat is that terminal vertex number? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "edges": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "sink": 1
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s0",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 0,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 13), (1, 13), (13, 4), (13, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 13 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 13,
+      "removed": 13
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s1",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 1,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 15), (1, 15), (15, 4), (15, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 2 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 15,
+      "removed": 2
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s2",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 2,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 16), (1, 16), (16, 4), (16, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 16 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 16,
+      "removed": 16
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s3",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 3,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 17), (1, 17), (17, 4), (17, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 2 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 17,
+      "removed": 2
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s4",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 4,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 11), (1, 11), (11, 4), (11, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 11 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 11,
+      "removed": 11
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s5",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 5,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 12), (1, 12), (12, 4), (12, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 2 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 12,
+      "removed": 2
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s6",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 6,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 14), (1, 14), (14, 4), (14, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 14 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 14,
+      "removed": 14
+    }
+  },
+  {
+    "id": "yoneda|bottleneck|s7",
+    "task": "yoneda_exec",
+    "motif_id": "bottleneck",
+    "seed": 7,
+    "prompt": "Undirected graph edges: [(1, 2), (2, 3), (3, 18), (1, 18), (18, 4), (18, 5), (4, 5), (5, 6)].\nSuppose we DELETE vertex 2 and all edges touching it.\nIs there still a path between vertex 1 and vertex 6? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "bridge": 18,
+      "removed": 2
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s0",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 0,
+    "prompt": "Sequence S = [30, 49, 22, 40, 40, 22, 53, 30] (length 8). Pair element i with its mirror element 7-i for i=0..3.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "n_broken": 1
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s1",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 1,
+    "prompt": "Sequence S = [33, 17, 25, 29, 44, 45, 29, 25, 17, 36] (length 10). Pair element i with its mirror element 9-i for i=0..4.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "n_broken": 2
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s2",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 2,
+    "prompt": "Sequence S = [47, 41, 33, 35, 35, 33, 41, 50] (length 8). Pair element i with its mirror element 7-i for i=0..3.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "n_broken": 1
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s3",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 3,
+    "prompt": "Sequence S = [44, 27, 14, 27, 35, 38, 32, 14, 27, 44] (length 10). Pair element i with its mirror element 9-i for i=0..4.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "n_broken": 2
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s4",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 4,
+    "prompt": "Sequence S = [20, 16, 41, 45, 28, 28, 45, 41, 16, 23] (length 10). Pair element i with its mirror element 9-i for i=0..4.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "n_broken": 1
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s5",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 5,
+    "prompt": "Sequence S = [38, 26, 23, 32, 32, 26, 28, 38] (length 8). Pair element i with its mirror element 7-i for i=0..3.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "n_broken": 2
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s6",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 6,
+    "prompt": "Sequence S = [47, 19, 33, 25, 22, 23, 25, 33, 19, 47] (length 10). Pair element i with its mirror element 9-i for i=0..4.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "n_broken": 1
+    }
+  },
+  {
+    "id": "yoneda|symmetry_breaking|s7",
+    "task": "yoneda_exec",
+    "motif_id": "symmetry_breaking",
+    "seed": 7,
+    "prompt": "Sequence S = [39, 34, 24, 20, 23, 25, 34, 39] (length 8). Pair element i with its mirror element 7-i for i=0..3.\nHow many mirror pairs FAIL to match? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "n_broken": 2
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s0",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 0,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 5,
+      "delete_back": false
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s1",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 1,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 4)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 5,
+      "delete_back": true
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s2",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 2,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 0)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 4,
+      "delete_back": false
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s3",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 3,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 4,
+      "delete_back": true
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s4",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 4,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 0)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 4,
+      "delete_back": false
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s5",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 5,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 6,
+      "delete_back": true
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s6",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 6,
+    "prompt": "Edges: [(0, 1), (1, 2), (2, 3), (3, 0)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 4,
+      "delete_back": false
+    }
+  },
+  {
+    "id": "yoneda|strange_loop|s7",
+    "task": "yoneda_exec",
+    "motif_id": "strange_loop",
+    "seed": 7,
+    "prompt": "Edges: [(0, 1), (1, 2)].\nDoes there exist a strict ordering rank(v) where every edge u->v has rank(v) > rank(u)? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "levels": 3,
+      "delete_back": true
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s0",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 0,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [5, 6, 7].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 2 inversions in a row, is element 5 in the foreground? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        5,
+        6,
+        7
+      ],
+      "x": 5,
+      "flips": 2
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s1",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 1,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [1, 3, 4, 5, 6].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 1 inversions in a row, is element 6 in the foreground? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "x": 6,
+      "flips": 1
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s2",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 2,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [1, 7, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 2 inversions in a row, is element 6 in the foreground? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        1,
+        7,
+        8
+      ],
+      "x": 6,
+      "flips": 2
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s3",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 3,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [1, 2, 5, 6, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 2 inversions in a row, is element 8 in the foreground? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "x": 8,
+      "flips": 2
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s4",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 4,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [1, 2, 4, 5, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 3 inversions in a row, is element 7 in the foreground? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "x": 7,
+      "flips": 3
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s5",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 5,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [1, 4, 7, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 4 inversions in a row, is element 3 in the foreground? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "x": 3,
+      "flips": 4
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s6",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 6,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [3, 5, 6, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 3 inversions in a row, is element 1 in the foreground? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "x": 1,
+      "flips": 3
+    }
+  },
+  {
+    "id": "yoneda|figure_ground|s7",
+    "task": "yoneda_exec",
+    "motif_id": "figure_ground",
+    "seed": 7,
+    "prompt": "Universe U = [1, 2, 3, 4, 5, 6, 7, 8]. Foreground set A = [2, 5, 6, 7, 8].\nOne inversion replaces the foreground with its exact complement U \\ A.\nAfter performing 2 inversions in a row, is element 5 in the foreground? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "A": [
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "x": 5,
+      "flips": 2
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s0",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 0,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'W', 'b': 'Z', 'c': 'X', 'd': 'Y'}.\nIn System 2, which element does Z point directly to? (Return one letter W-Z.)",
+    "answer": "X",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "W",
+        "b": "Z",
+        "c": "X",
+        "d": "Y"
+      },
+      "q": "b"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s1",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 1,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Z', 'b': 'W', 'c': 'Y', 'd': 'X'}.\nIn System 2, which element does Z point directly to? (Return one letter W-Z.)",
+    "answer": "W",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Z",
+        "b": "W",
+        "c": "Y",
+        "d": "X"
+      },
+      "q": "a"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s2",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 2,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Z', 'b': 'W', 'c': 'Y', 'd': 'X'}.\nIn System 2, which element does Z point directly to? (Return one letter W-Z.)",
+    "answer": "W",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Z",
+        "b": "W",
+        "c": "Y",
+        "d": "X"
+      },
+      "q": "a"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s3",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 3,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Z', 'b': 'Y', 'c': 'X', 'd': 'W'}.\nIn System 2, which element does X point directly to? (Return one letter W-Z.)",
+    "answer": "W",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Z",
+        "b": "Y",
+        "c": "X",
+        "d": "W"
+      },
+      "q": "c"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s4",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 4,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Y', 'b': 'Z', 'c': 'X', 'd': 'W'}.\nIn System 2, which element does Y point directly to? (Return one letter W-Z.)",
+    "answer": "Z",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Y",
+        "b": "Z",
+        "c": "X",
+        "d": "W"
+      },
+      "q": "a"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s5",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 5,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Y', 'b': 'W', 'c': 'Z', 'd': 'X'}.\nIn System 2, which element does Y point directly to? (Return one letter W-Z.)",
+    "answer": "W",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Y",
+        "b": "W",
+        "c": "Z",
+        "d": "X"
+      },
+      "q": "a"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s6",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 6,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'Z', 'b': 'Y', 'c': 'W', 'd': 'X'}.\nIn System 2, which element does Y point directly to? (Return one letter W-Z.)",
+    "answer": "W",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "Z",
+        "b": "Y",
+        "c": "W",
+        "d": "X"
+      },
+      "q": "b"
+    }
+  },
+  {
+    "id": "yoneda|isomorphism|s7",
+    "task": "yoneda_exec",
+    "motif_id": "isomorphism",
+    "seed": 7,
+    "prompt": "System 1 has directed chain a -> b -> c -> d.\nBijection phi maps System 1 to System 2 preserving arrows: {'a': 'X', 'b': 'Y', 'c': 'W', 'd': 'Z'}.\nIn System 2, which element does X point directly to? (Return one letter W-Z.)",
+    "answer": "Y",
+    "answer_type": "char",
+    "meta": {
+      "phi": {
+        "a": "X",
+        "b": "Y",
+        "c": "W",
+        "d": "Z"
+      },
+      "q": "a"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s0",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 0,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing RIGHT and completes exactly 2 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "RIGHT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 2,
+      "start": "RIGHT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s1",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 1,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing RIGHT and completes exactly 5 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "LEFT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 5,
+      "start": "RIGHT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s2",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 2,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing LEFT and completes exactly 4 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "LEFT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 4,
+      "start": "LEFT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s3",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 3,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing LEFT and completes exactly 4 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "LEFT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 4,
+      "start": "LEFT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s4",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 4,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing RIGHT and completes exactly 4 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "RIGHT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 4,
+      "start": "RIGHT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s5",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 5,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing LEFT and completes exactly 6 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "LEFT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 6,
+      "start": "LEFT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s6",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 6,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing LEFT and completes exactly 7 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "RIGHT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 7,
+      "start": "LEFT"
+    }
+  },
+  {
+    "id": "yoneda|mobius|s7",
+    "task": "yoneda_exec",
+    "motif_id": "mobius",
+    "seed": 7,
+    "prompt": "A strip has a single half-twist: each complete lap around the loop flips orientation (LEFT <-> RIGHT).\nA token starts facing LEFT and completes exactly 7 full laps.\nWhich orientation does it face at the end? Answer LEFT or RIGHT.",
+    "answer": "RIGHT",
+    "answer_type": "choice2",
+    "meta": {
+      "laps": 7,
+      "start": "LEFT"
+    }
+  },
+  {
+    "id": "yoneda|braiding|s0",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 0,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(2,3), swap(0,1), swap(0,1), swap(0,1), swap(2,3).\nWhich letter ends up at index 0? (Return one letter A-D.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "final": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s1",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 1,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(1,2), swap(1,2), swap(0,1), swap(1,2), swap(0,1), swap(0,1), swap(1,2).\nWhich letter ends up at index 2? (Return one letter A-D.)",
+    "answer": "C",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "final": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s2",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 2,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(0,1), swap(1,2), swap(1,2), swap(1,2), swap(0,1), swap(0,1), swap(0,1).\nWhich letter ends up at index 1? (Return one letter A-D.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "final": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s3",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 3,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(0,1), swap(0,1), swap(2,3), swap(1,2), swap(2,3), swap(0,1).\nWhich letter ends up at index 1? (Return one letter A-D.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        0,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "final": [
+        "D",
+        "A",
+        "C",
+        "B"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s4",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 4,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(2,3), swap(2,3), swap(2,3), swap(1,2), swap(2,3), swap(2,3).\nWhich letter ends up at index 1? (Return one letter A-D.)",
+    "answer": "D",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "final": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s5",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 5,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(2,3), swap(0,1), swap(1,2), swap(0,1).\nWhich letter ends up at index 2? (Return one letter A-D.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "final": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s6",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 6,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(2,3), swap(1,2), swap(1,2), swap(2,3), swap(1,2).\nWhich letter ends up at index 2? (Return one letter A-D.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "final": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|braiding|s7",
+    "task": "yoneda_exec",
+    "motif_id": "braiding",
+    "seed": 7,
+    "prompt": "Four strands start in order ['A', 'B', 'C', 'D'] at indices 0,1,2,3.\nApply these adjacent swaps in sequence: swap(1,2), swap(0,1), swap(0,1), swap(2,3).\nWhich letter ends up at index 3? (Return one letter A-D.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "swaps": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "final": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ]
+    }
+  },
+  {
+    "id": "yoneda|interference|s0",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 0,
+    "prompt": "Signal 1 fires on every multiple of 2 (i.e., 2, 4, ...).\nSignal 2 fires on every multiple of 5 (i.e., 5, 10, ...).\nHow many times in the range 1..31 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "p1": 2,
+      "p2": 5,
+      "limit": 31
+    }
+  },
+  {
+    "id": "yoneda|interference|s1",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 1,
+    "prompt": "Signal 1 fires on every multiple of 3 (i.e., 3, 6, ...).\nSignal 2 fires on every multiple of 7 (i.e., 7, 14, ...).\nHow many times in the range 1..38 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "p1": 3,
+      "p2": 7,
+      "limit": 38
+    }
+  },
+  {
+    "id": "yoneda|interference|s2",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 2,
+    "prompt": "Signal 1 fires on every multiple of 3 (i.e., 3, 6, ...).\nSignal 2 fires on every multiple of 7 (i.e., 7, 14, ...).\nHow many times in the range 1..37 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "p1": 3,
+      "p2": 7,
+      "limit": 37
+    }
+  },
+  {
+    "id": "yoneda|interference|s3",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 3,
+    "prompt": "Signal 1 fires on every multiple of 2 (i.e., 2, 4, ...).\nSignal 2 fires on every multiple of 5 (i.e., 5, 10, ...).\nHow many times in the range 1..39 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "p1": 2,
+      "p2": 5,
+      "limit": 39
+    }
+  },
+  {
+    "id": "yoneda|interference|s4",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 4,
+    "prompt": "Signal 1 fires on every multiple of 4 (i.e., 4, 8, ...).\nSignal 2 fires on every multiple of 6 (i.e., 6, 12, ...).\nHow many times in the range 1..42 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "p1": 4,
+      "p2": 6,
+      "limit": 42
+    }
+  },
+  {
+    "id": "yoneda|interference|s5",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 5,
+    "prompt": "Signal 1 fires on every multiple of 3 (i.e., 3, 6, ...).\nSignal 2 fires on every multiple of 4 (i.e., 4, 8, ...).\nHow many times in the range 1..25 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "p1": 3,
+      "p2": 4,
+      "limit": 25
+    }
+  },
+  {
+    "id": "yoneda|interference|s6",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 6,
+    "prompt": "Signal 1 fires on every multiple of 4 (i.e., 4, 8, ...).\nSignal 2 fires on every multiple of 6 (i.e., 6, 12, ...).\nHow many times in the range 1..45 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "p1": 4,
+      "p2": 6,
+      "limit": 45
+    }
+  },
+  {
+    "id": "yoneda|interference|s7",
+    "task": "yoneda_exec",
+    "motif_id": "interference",
+    "seed": 7,
+    "prompt": "Signal 1 fires on every multiple of 3 (i.e., 3, 6, ...).\nSignal 2 fires on every multiple of 5 (i.e., 5, 10, ...).\nHow many times in the range 1..35 (inclusive) do BOTH signals fire on the exact same step? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "p1": 3,
+      "p2": 5,
+      "limit": 35
+    }
+  },
+  {
+    "id": "yoneda|tiling|s0",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 0,
+    "prompt": "A periodic strip repeats the exact block 'AB' forever: 'ABABABAB...' (0-indexed).\nWhat single letter appears at 0-based index 18? (Return one letter.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AB",
+      "pos": 18
+    }
+  },
+  {
+    "id": "yoneda|tiling|s1",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 1,
+    "prompt": "A periodic strip repeats the exact block 'AB' forever: 'ABABABAB...' (0-indexed).\nWhat single letter appears at 0-based index 24? (Return one letter.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AB",
+      "pos": 24
+    }
+  },
+  {
+    "id": "yoneda|tiling|s2",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 2,
+    "prompt": "A periodic strip repeats the exact block 'AAB' forever: 'AABAABAABAAB...' (0-indexed).\nWhat single letter appears at 0-based index 23? (Return one letter.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AAB",
+      "pos": 23
+    }
+  },
+  {
+    "id": "yoneda|tiling|s3",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 3,
+    "prompt": "A periodic strip repeats the exact block 'ABC' forever: 'ABCABCABCABC...' (0-indexed).\nWhat single letter appears at 0-based index 22? (Return one letter.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "unit": "ABC",
+      "pos": 22
+    }
+  },
+  {
+    "id": "yoneda|tiling|s4",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 4,
+    "prompt": "A periodic strip repeats the exact block 'ABC' forever: 'ABCABCABCABC...' (0-indexed).\nWhat single letter appears at 0-based index 12? (Return one letter.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "unit": "ABC",
+      "pos": 12
+    }
+  },
+  {
+    "id": "yoneda|tiling|s5",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 5,
+    "prompt": "A periodic strip repeats the exact block 'AB' forever: 'ABABABAB...' (0-indexed).\nWhat single letter appears at 0-based index 15? (Return one letter.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AB",
+      "pos": 15
+    }
+  },
+  {
+    "id": "yoneda|tiling|s6",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 6,
+    "prompt": "A periodic strip repeats the exact block 'AAB' forever: 'AABAABAABAAB...' (0-indexed).\nWhat single letter appears at 0-based index 14? (Return one letter.)",
+    "answer": "B",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AAB",
+      "pos": 14
+    }
+  },
+  {
+    "id": "yoneda|tiling|s7",
+    "task": "yoneda_exec",
+    "motif_id": "tiling",
+    "seed": 7,
+    "prompt": "A periodic strip repeats the exact block 'AAB' forever: 'AABAABAABAAB...' (0-indexed).\nWhat single letter appears at 0-based index 15? (Return one letter.)",
+    "answer": "A",
+    "answer_type": "char",
+    "meta": {
+      "unit": "AAB",
+      "pos": 15
+    }
+  },
+  {
+    "id": "yoneda|hub|s0",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 0,
+    "prompt": "Undirected graph edges: [(2, 1), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7)].\nWhat is the shortest path length (number of edges) between vertex 1 and vertex 5? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "center": 2
+    }
+  },
+  {
+    "id": "yoneda|hub|s1",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 1,
+    "prompt": "Undirected graph edges: [(6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 7)].\nIf we delete vertex 6, how many edges remain in the graph? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "center": 6
+    }
+  },
+  {
+    "id": "yoneda|hub|s2",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 2,
+    "prompt": "Undirected graph edges: [(2, 1), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7)].\nWhat is the shortest path length (number of edges) between vertex 3 and vertex 7? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "center": 2
+    }
+  },
+  {
+    "id": "yoneda|hub|s3",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 3,
+    "prompt": "Undirected graph edges: [(3, 1), (3, 2), (3, 4), (3, 5), (3, 6), (3, 7)].\nIf we delete vertex 3, how many edges remain in the graph? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "center": 3
+    }
+  },
+  {
+    "id": "yoneda|hub|s4",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 4,
+    "prompt": "Undirected graph edges: [(4, 1), (4, 2), (4, 3), (4, 5), (4, 6), (4, 7)].\nWhat is the shortest path length (number of edges) between vertex 3 and vertex 1? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "center": 4
+    }
+  },
+  {
+    "id": "yoneda|hub|s5",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 5,
+    "prompt": "Undirected graph edges: [(6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 7)].\nIf we delete vertex 6, how many edges remain in the graph? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "center": 6
+    }
+  },
+  {
+    "id": "yoneda|hub|s6",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 6,
+    "prompt": "Undirected graph edges: [(6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (6, 7)].\nWhat is the shortest path length (number of edges) between vertex 7 and vertex 4? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "center": 6
+    }
+  },
+  {
+    "id": "yoneda|hub|s7",
+    "task": "yoneda_exec",
+    "motif_id": "hub",
+    "seed": 7,
+    "prompt": "Undirected graph edges: [(2, 1), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7)].\nIf we delete vertex 2, how many edges remain in the graph? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "center": 2
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s0",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 0,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1111\nRow 1: 0001\nRow 2: 1001\nRow 3: 0010\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0111",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": "0111"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s1",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 1,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1110\nRow 1: 1110\nRow 2: 1010\nRow 3: 1111\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0000",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "D": "0000"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s2",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 2,
+    "prompt": "Given four 4-bit strings:\nRow 0: 0000\nRow 1: 0010\nRow 2: 0000\nRow 3: 0111\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "1110",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "D": "1110"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s3",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 3,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1111\nRow 1: 0111\nRow 2: 1100\nRow 3: 0011\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0010",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "D": "0010"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s4",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 4,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1110\nRow 1: 1110\nRow 2: 0100\nRow 3: 0110\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0011",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": "0011"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s5",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 5,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1111\nRow 1: 0101\nRow 2: 1111\nRow 3: 1111\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0000",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "D": "0000"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s6",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 6,
+    "prompt": "Given four 4-bit strings:\nRow 0: 1110\nRow 1: 1010\nRow 2: 0100\nRow 3: 0101\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "0110",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "D": "0110"
+    }
+  },
+  {
+    "id": "yoneda|diagonalization|s7",
+    "task": "yoneda_exec",
+    "motif_id": "diagonalization",
+    "seed": 7,
+    "prompt": "Given four 4-bit strings:\nRow 0: 0110\nRow 1: 1010\nRow 2: 1111\nRow 3: 1101\nConstruct a new 4-bit string D where bit i (i=0..3) is the FLIP (0<->1) of bit i in Row i.\nWhat is the 4-bit string D? (Return exactly 4 digits of 0/1.)",
+    "answer": "1100",
+    "answer_type": "bits",
+    "meta": {
+      "rows": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "D": "1100"
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s0",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 0,
+    "prompt": "Suppose property P(n) on positive integers (1, 2, 3, ...) satisfies: whenever P(n) holds for some n, there exists a strictly smaller positive integer m < n with P(m).\nHow many positive integers can satisfy P? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 28
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s1",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 1,
+    "prompt": "Starting at positive integer 26, repeatedly subtract 2 as long as the result remains >= 1.\nWhat is the smallest positive integer reached before stopping? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 26
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s2",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 2,
+    "prompt": "Suppose property P(n) on positive integers (1, 2, 3, ...) satisfies: whenever P(n) holds for some n, there exists a strictly smaller positive integer m < n with P(m).\nHow many positive integers can satisfy P? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 29
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s3",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 3,
+    "prompt": "Starting at positive integer 29, repeatedly subtract 4 as long as the result remains >= 1.\nWhat is the smallest positive integer reached before stopping? (Return an integer.)",
+    "answer": "1",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 29
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s4",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 4,
+    "prompt": "Suppose property P(n) on positive integers (1, 2, 3, ...) satisfies: whenever P(n) holds for some n, there exists a strictly smaller positive integer m < n with P(m).\nHow many positive integers can satisfy P? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 28
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s5",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 5,
+    "prompt": "Starting at positive integer 20, repeatedly subtract 3 as long as the result remains >= 1.\nWhat is the smallest positive integer reached before stopping? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 20
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s6",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 6,
+    "prompt": "Suppose property P(n) on positive integers (1, 2, 3, ...) satisfies: whenever P(n) holds for some n, there exists a strictly smaller positive integer m < n with P(m).\nHow many positive integers can satisfy P? (Return an integer.)",
+    "answer": "0",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 29
+    }
+  },
+  {
+    "id": "yoneda|infinite_descent|s7",
+    "task": "yoneda_exec",
+    "motif_id": "infinite_descent",
+    "seed": 7,
+    "prompt": "Starting at positive integer 28, repeatedly subtract 2 as long as the result remains >= 1.\nWhat is the smallest positive integer reached before stopping? (Return an integer.)",
+    "answer": "2",
+    "answer_type": "int",
+    "meta": {
+      "n_start": 28
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s0",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 0,
+    "prompt": "There are 8 stations arranged in a ring numbered 0..7.\nA lamp starts at station 0 and repeatedly jumps forward by +3 (mod 8).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "k": 3,
+      "coprime": true
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s1",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 1,
+    "prompt": "There are 8 stations arranged in a ring numbered 0..7.\nA lamp starts at station 0 and repeatedly jumps forward by +2 (mod 8).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "4",
+    "answer_type": "int",
+    "meta": {
+      "n": 8,
+      "k": 2,
+      "coprime": false
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s2",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 2,
+    "prompt": "There are 9 stations arranged in a ring numbered 0..8.\nA lamp starts at station 0 and repeatedly jumps forward by +2 (mod 9).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "9",
+    "answer_type": "int",
+    "meta": {
+      "n": 9,
+      "k": 2,
+      "coprime": true
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s3",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 3,
+    "prompt": "There are 9 stations arranged in a ring numbered 0..8.\nA lamp starts at station 0 and repeatedly jumps forward by +3 (mod 9).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "n": 9,
+      "k": 3,
+      "coprime": false
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s4",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 4,
+    "prompt": "There are 10 stations arranged in a ring numbered 0..9.\nA lamp starts at station 0 and repeatedly jumps forward by +3 (mod 10).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "10",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "k": 3,
+      "coprime": true
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s5",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 5,
+    "prompt": "There are 10 stations arranged in a ring numbered 0..9.\nA lamp starts at station 0 and repeatedly jumps forward by +4 (mod 10).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "n": 10,
+      "k": 4,
+      "coprime": false
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s6",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 6,
+    "prompt": "There are 12 stations arranged in a ring numbered 0..11.\nA lamp starts at station 0 and repeatedly jumps forward by +5 (mod 12).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "12",
+    "answer_type": "int",
+    "meta": {
+      "n": 12,
+      "k": 5,
+      "coprime": true
+    }
+  },
+  {
+    "id": "yoneda|coprime_orbit|s7",
+    "task": "yoneda_exec",
+    "motif_id": "coprime_orbit",
+    "seed": 7,
+    "prompt": "There are 12 stations arranged in a ring numbered 0..11.\nA lamp starts at station 0 and repeatedly jumps forward by +4 (mod 12).\nHow many DISTINCT stations are visited before the lamp returns to 0? (Return an integer.)",
+    "answer": "3",
+    "answer_type": "int",
+    "meta": {
+      "n": 12,
+      "k": 4,
+      "coprime": false
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s0",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 0,
+    "prompt": "You place 8 balls into 6 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 8,
+      "slots": 6
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s1",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 1,
+    "prompt": "You place 13 balls into 11 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 13,
+      "slots": 11
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s2",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 2,
+    "prompt": "You place 12 balls into 9 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 12,
+      "slots": 9
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s3",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 3,
+    "prompt": "You place 11 balls into 12 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 11,
+      "slots": 12
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s4",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 4,
+    "prompt": "You place 9 balls into 6 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 9,
+      "slots": 6
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s5",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 5,
+    "prompt": "You place 9 balls into 7 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 9,
+      "slots": 7
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s6",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 6,
+    "prompt": "You place 9 balls into 10 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "NO",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 9,
+      "slots": 10
+    }
+  },
+  {
+    "id": "yoneda|pigeonhole|s7",
+    "task": "yoneda_exec",
+    "motif_id": "pigeonhole",
+    "seed": 7,
+    "prompt": "You place 12 balls into 10 boxes (any distribution allowed).\nIs it MATHEMATICALLY GUARANTEED that at least one box contains 2 or more balls? Answer YES or NO.",
+    "answer": "YES",
+    "answer_type": "yesno",
+    "meta": {
+      "items": 12,
+      "slots": 10
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s0",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 0,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 1 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 1
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s1",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 1,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 1 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 1
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s2",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 2,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 1 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 1
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s3",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 3,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 3 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 3
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s4",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 4,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 1 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 1
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s5",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 5,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 6 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "ORIGINAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 6
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s6",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 6,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 5 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "DUAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 5
+    }
+  },
+  {
+    "id": "yoneda|projective_duality|s7",
+    "task": "yoneda_exec",
+    "motif_id": "projective_duality",
+    "seed": 7,
+    "prompt": "Operation sigma swaps the words POINT <-> LINE everywhere in a statement.\nStarting from statement S = \"Every two distinct POINTs determine a unique LINE.\", we apply sigma exactly 4 times in a row.\nIs the resulting statement identical to ORIGINAL S or to its DUAL? Answer ORIGINAL or DUAL.",
+    "answer": "ORIGINAL",
+    "answer_type": "choice2",
+    "meta": {
+      "k": 4
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s0",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 0,
+    "prompt": "A list starts with 9 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "4",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 9,
+      "steps": 4
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s1",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 1,
+    "prompt": "A list starts with 13 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "4",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 13,
+      "steps": 4
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s2",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 2,
+    "prompt": "A list starts with 17 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 17,
+      "steps": 5
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s3",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 3,
+    "prompt": "A list starts with 25 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 25,
+      "steps": 5
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s4",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 4,
+    "prompt": "A list starts with 33 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "6",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 33,
+      "steps": 6
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s5",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 5,
+    "prompt": "A list starts with 41 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "6",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 41,
+      "steps": 6
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s6",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 6,
+    "prompt": "A list starts with 50 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "6",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 50,
+      "steps": 6
+    }
+  },
+  {
+    "id": "yoneda|contraction_fixed_point|s7",
+    "task": "yoneda_exec",
+    "motif_id": "contraction_fixed_point",
+    "seed": 7,
+    "prompt": "A list starts with 65 words. In each round, keep only the first ceil(L/2) words (e.g., 5 -> 3 -> 2 -> 1) until the length stops changing (reaches 1).\nHow many rounds does it take to reach length 1? (Return an integer.)",
+    "answer": "7",
+    "answer_type": "int",
+    "meta": {
+      "start_len": 65,
+      "steps": 7
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s0",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 0,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nWhat is the total length of the string after 5 steps? (Return an integer.)",
+    "answer": "13",
+    "answer_type": "int",
+    "meta": {
+      "steps": 5,
+      "len": 13
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s1",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 1,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nHow many 'A' characters appear after 5 steps? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "steps": 5,
+      "len": 13
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s2",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 2,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nWhat is the total length of the string after 5 steps? (Return an integer.)",
+    "answer": "13",
+    "answer_type": "int",
+    "meta": {
+      "steps": 5,
+      "len": 13
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s3",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 3,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nHow many 'A' characters appear after 4 steps? (Return an integer.)",
+    "answer": "5",
+    "answer_type": "int",
+    "meta": {
+      "steps": 4,
+      "len": 8
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s4",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 4,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nWhat is the total length of the string after 4 steps? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "steps": 4,
+      "len": 8
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s5",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 5,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nHow many 'A' characters appear after 5 steps? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "steps": 5,
+      "len": 13
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s6",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 6,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nWhat is the total length of the string after 4 steps? (Return an integer.)",
+    "answer": "8",
+    "answer_type": "int",
+    "meta": {
+      "steps": 4,
+      "len": 8
+    }
+  },
+  {
+    "id": "yoneda|aperiodic_tiling|s7",
+    "task": "yoneda_exec",
+    "motif_id": "aperiodic_tiling",
+    "seed": 7,
+    "prompt": "Start with string 'A'. In each step, simultaneously replace every 'A' with 'AB' and every 'B' with 'A'.\nHow many 'A' characters appear after 6 steps? (Return an integer.)",
+    "answer": "13",
+    "answer_type": "int",
+    "meta": {
+      "steps": 6,
+      "len": 21
+    }
+  }
+]

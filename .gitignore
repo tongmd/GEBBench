@@ -2,6 +2,11 @@
 __pycache__/
 *.pyc
 node_modules/
+.env
+.env.*
+*.lock
+arr2027/cognitive_tools/archive/
+arr2027/slides/
 *.log
 # ...except evaluation run logs, which are the provenance for every number
 # in the paper (per-task n and accuracy per model).

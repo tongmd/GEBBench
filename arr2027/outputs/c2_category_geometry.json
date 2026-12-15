@@ -1,0 +1,63 @@
+{
+  "n_models_pooled": 40,
+  "total_id_errors": 6545,
+  "spearman_neg_category_dist_vs_confusion": 0.3159,
+  "mantel_p_category_dist": 0.0001,
+  "spearman_neg_yoneda_hamming_vs_confusion": 0.1535,
+  "mantel_p_yoneda_hamming": 0.05019,
+  "error_concentration_by_category_hop": {
+    "hop_1": {
+      "errors": 1505,
+      "error_share": 0.2299,
+      "chance_share": 0.0933,
+      "enrichment": 2.464
+    },
+    "hop_2": {
+      "errors": 766,
+      "error_share": 0.117,
+      "chance_share": 0.1167,
+      "enrichment": 1.003
+    },
+    "hop_3plus": {
+      "errors": 4274,
+      "error_share": 0.653,
+      "chance_share": 0.79,
+      "enrichment": 0.827
+    }
+  },
+  "voice_1hop_enrichment": {
+    "scene2motif": {
+      "total_errors": 3082,
+      "hop1_errors": 717,
+      "hop1_share": 0.2326,
+      "chance": 0.0933,
+      "enrichment": 2.493
+    },
+    "skeleton2motif": {
+      "total_errors": 559,
+      "hop1_errors": 130,
+      "hop1_share": 0.2326,
+      "chance": 0.0933,
+      "enrichment": 2.492
+    },
+    "story2motif": {
+      "total_errors": 2625,
+      "hop1_errors": 587,
+      "hop1_share": 0.2236,
+      "chance": 0.0933,
+      "enrichment": 2.396
+    },
+    "theorem2motif": {
+      "total_errors": 279,
+      "hop1_errors": 71,
+      "hop1_share": 0.2545,
+      "chance": 0.0933,
+      "enrichment": 2.727
+    }
+  },
+  "comparison_with_formal_ged": {
+    "spearman_neg_ged_vs_confusion": 0.1528,
+    "spearman_cat_vs_ged": 0.0674,
+    "spearman_yoneda_vs_ged": 0.2444
+  }
+}

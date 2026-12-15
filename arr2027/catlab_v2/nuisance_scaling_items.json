@@ -1,0 +1,866 @@
+[
+  {
+    "id": "d1_coprime|S1_small|s0",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 0,
+    "answer": "3",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +4 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s0",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 0,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 6: [62, 13, 45, 48, 16, 64].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s0",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 0,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 20 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s0",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 0,
+    "answer": "1",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S1_small|s1",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 1,
+    "answer": "6",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +5 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s1",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 1,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 6: [17, 59, 96, 98, 60, 18].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s1",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 1,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 22 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s1",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 1,
+    "answer": "1",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S1_small|s2",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 2,
+    "answer": "2",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s2",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 2,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 6: [62, 16, 63, 66, 19, 65].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s2",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 2,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 19 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s2",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 2,
+    "answer": "2",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 4.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S1_small|s3",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 3,
+    "answer": "2",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s3",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 3,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 6: [26, 44, 59, 59, 46, 26].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s3",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 3,
+    "answer": "UP",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 22 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s3",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 3,
+    "answer": "1",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S1_small|s4",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 4,
+    "answer": "6",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +5 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s4",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 4,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 6: [76, 22, 91, 94, 24, 79].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s4",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 4,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 23 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s4",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 4,
+    "answer": "1",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 4. Beacon B blinks on every multiple of 5.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S1_small|s5",
+    "family": "coprime_orbit",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 5,
+    "answer": "3",
+    "problem": "A circular track has 6 stations in order: [S00, S01, S02, S03, S04, S05].\nStarting at S00, a shuttle repeatedly jumps forward by +4 stations (wrapping around modulo 6) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S1_small|s5",
+    "family": "symmetry_breaking",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 5,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 6: [63, 40, 26, 27, 40, 63].\nPair index i with its mirror index 5-i for i=0..2.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S1_small|s5",
+    "family": "mobius",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 5,
+    "answer": "UP",
+    "problem": "A twisted band carries 6 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5]. Completing one full traversal past all 6 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 22 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S1_small|s5",
+    "family": "interference",
+    "scale": "S1_small",
+    "N": 6,
+    "seed": 5,
+    "answer": "2",
+    "problem": "Two beacons blink along a pier of 30 numbered steps (1..30). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 5.\nHow many steps in 1..30 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s0",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 0,
+    "answer": "16",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +7 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s0",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 0,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 16: [57, 83, 15, 67, 63, 46, 89, 21, 21, 90, 46, 63, 67, 16, 83, 58].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s0",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 0,
+    "answer": "UP",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 53 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s0",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 0,
+    "answer": "2",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s1",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 1,
+    "answer": "16",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +5 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s1",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 1,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 16: [36, 30, 10, 92, 64, 77, 69, 10, 10, 72, 77, 66, 93, 10, 30, 36].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s1",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 1,
+    "answer": "UP",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 53 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s1",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 1,
+    "answer": "6",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 4.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s2",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 2,
+    "answer": "16",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +5 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s2",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 2,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 16: [30, 98, 27, 72, 46, 34, 54, 75, 75, 54, 37, 46, 72, 29, 100, 30].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s2",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 2,
+    "answer": "UP",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 50 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s2",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 2,
+    "answer": "4",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 4. Beacon B blinks on every multiple of 5.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s3",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 3,
+    "answer": "4",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +4 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s3",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 3,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 16: [52, 65, 67, 34, 60, 25, 50, 70, 72, 50, 25, 60, 34, 67, 65, 52].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s3",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 3,
+    "answer": "UP",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 51 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s3",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 3,
+    "answer": "2",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s4",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 4,
+    "answer": "4",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +4 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s4",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 4,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 16: [79, 86, 65, 55, 20, 34, 19, 11, 12, 19, 37, 20, 58, 65, 86, 79].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s4",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 4,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 52 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s4",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 4,
+    "answer": "2",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S2_med|s5",
+    "family": "coprime_orbit",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 5,
+    "answer": "16",
+    "problem": "A circular track has 16 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15].\nStarting at S00, a shuttle repeatedly jumps forward by +7 stations (wrapping around modulo 16) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S2_med|s5",
+    "family": "symmetry_breaking",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 5,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 16: [19, 73, 67, 45, 76, 45, 47, 43, 43, 47, 45, 76, 46, 67, 76, 20].\nPair index i with its mirror index 15-i for i=0..7.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S2_med|s5",
+    "family": "mobius",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 5,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 16 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15]. Completing one full traversal past all 16 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 53 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S2_med|s5",
+    "family": "interference",
+    "scale": "S2_med",
+    "N": 16,
+    "seed": 5,
+    "answer": "5",
+    "problem": "Two beacons blink along a pier of 80 numbered steps (1..80). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 5.\nHow many steps in 1..80 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s0",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 0,
+    "answer": "4",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +8 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s0",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 0,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 32: [90, 84, 94, 31, 68, 37, 45, 28, 87, 52, 26, 29, 86, 15, 63, 83, 83, 63, 15, 86, 29, 26, 52, 87, 28, 45, 37, 68, 34, 94, 84, 90].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s0",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 0,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 101 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s0",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 0,
+    "answer": "7",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s1",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 1,
+    "answer": "16",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +6 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s1",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 1,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 32: [28, 34, 81, 43, 78, 58, 57, 84, 84, 48, 63, 25, 91, 53, 57, 48, 48, 57, 53, 91, 25, 63, 48, 84, 84, 57, 58, 78, 44, 81, 34, 28].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s1",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 1,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 98 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s1",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 1,
+    "answer": "7",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s2",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 2,
+    "answer": "8",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +4 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s2",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 2,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 32: [95, 63, 21, 32, 98, 78, 77, 47, 73, 47, 53, 52, 72, 66, 67, 42, 42, 67, 66, 72, 52, 53, 50, 73, 47, 77, 78, 98, 35, 21, 63, 96].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s2",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 2,
+    "answer": "UP",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 98 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s2",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 2,
+    "answer": "7",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s3",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 3,
+    "answer": "4",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +8 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s3",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 3,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 32: [85, 15, 16, 62, 54, 78, 61, 42, 70, 95, 16, 24, 92, 26, 66, 64, 64, 66, 26, 92, 24, 16, 95, 70, 45, 61, 78, 54, 62, 16, 15, 85].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s3",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 3,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 100 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s3",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 3,
+    "answer": "13",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 4.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s4",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 4,
+    "answer": "4",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +8 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s4",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 4,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 32: [21, 47, 38, 23, 95, 64, 91, 66, 19, 63, 87, 92, 28, 77, 78, 87, 87, 78, 80, 28, 92, 87, 63, 19, 66, 93, 64, 95, 23, 38, 47, 23].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s4",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 4,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 97 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s4",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 4,
+    "answer": "5",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S3_large|s5",
+    "family": "coprime_orbit",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 5,
+    "answer": "32",
+    "problem": "A circular track has 32 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 32) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S3_large|s5",
+    "family": "symmetry_breaking",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 5,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 32: [67, 68, 83, 19, 79, 95, 52, 84, 97, 30, 73, 30, 39, 25, 95, 90, 90, 97, 25, 39, 30, 73, 30, 98, 84, 52, 98, 79, 19, 83, 68, 67].\nPair index i with its mirror index 31-i for i=0..15.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S3_large|s5",
+    "family": "mobius",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 5,
+    "answer": "UP",
+    "problem": "A twisted band carries 32 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31]. Completing one full traversal past all 32 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 98 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S3_large|s5",
+    "family": "interference",
+    "scale": "S3_large",
+    "N": 32,
+    "seed": 5,
+    "answer": "8",
+    "problem": "Two beacons blink along a pier of 160 numbered steps (1..160). Beacon A blinks on every multiple of 4. Beacon B blinks on every multiple of 5.\nHow many steps in 1..160 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s0",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 0,
+    "answer": "64",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s0",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 0,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 64: [19, 12, 27, 95, 14, 16, 68, 95, 24, 85, 31, 80, 53, 85, 16, 98, 76, 85, 89, 80, 77, 39, 59, 72, 10, 66, 42, 68, 76, 51, 42, 10, 10, 42, 54, 76, 68, 42, 66, 10, 72, 59, 39, 77, 80, 89, 85, 76, 98, 16, 85, 53, 80, 31, 85, 24, 95, 68, 16, 14, 95, 27, 12, 19].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s0",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 0,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 196 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s0",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 0,
+    "answer": "16",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 4. Beacon B blinks on every multiple of 5.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s1",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 1,
+    "answer": "64",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s1",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 1,
+    "answer": "2",
+    "problem": "Inspect this sequence of length 64: [88, 27, 75, 87, 85, 19, 15, 63, 93, 51, 52, 76, 15, 23, 52, 57, 71, 26, 99, 20, 12, 20, 33, 71, 27, 33, 91, 65, 66, 11, 51, 56, 56, 51, 11, 66, 65, 92, 33, 27, 71, 33, 20, 12, 20, 99, 26, 71, 57, 52, 23, 15, 78, 52, 51, 93, 63, 15, 19, 85, 87, 75, 27, 88].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s1",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 1,
+    "answer": "UP",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 195 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s1",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 1,
+    "answer": "26",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 4.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s2",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 2,
+    "answer": "8",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +8 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s2",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 2,
+    "answer": "2",
+    "problem": "Inspect this sequence of length 64: [43, 81, 75, 28, 40, 73, 88, 53, 22, 64, 68, 31, 93, 61, 12, 17, 14, 33, 63, 82, 68, 77, 81, 85, 43, 74, 99, 12, 20, 23, 50, 68, 68, 50, 23, 20, 12, 99, 74, 43, 85, 81, 77, 68, 82, 63, 33, 14, 17, 14, 61, 93, 31, 68, 64, 22, 53, 88, 73, 40, 28, 75, 84, 43].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s2",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 2,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 194 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s2",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 2,
+    "answer": "15",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 7.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s3",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 3,
+    "answer": "64",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +3 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s3",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 3,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 64: [27, 70, 90, 31, 63, 78, 31, 27, 65, 45, 82, 65, 97, 60, 53, 23, 46, 70, 29, 16, 59, 70, 94, 59, 94, 26, 58, 75, 81, 28, 91, 86, 86, 91, 28, 81, 75, 58, 26, 94, 59, 94, 70, 59, 16, 29, 70, 46, 23, 53, 60, 97, 65, 84, 45, 65, 27, 31, 78, 63, 31, 90, 70, 27].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s3",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 3,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 194 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s3",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 3,
+    "answer": "10",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s4",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 4,
+    "answer": "64",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +7 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s4",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 4,
+    "answer": "3",
+    "problem": "Inspect this sequence of length 64: [31, 94, 59, 43, 77, 21, 21, 27, 33, 42, 77, 22, 81, 42, 33, 89, 38, 17, 91, 29, 85, 94, 69, 55, 85, 96, 64, 50, 35, 85, 29, 55, 55, 29, 85, 35, 50, 67, 96, 85, 55, 72, 94, 85, 29, 91, 17, 38, 89, 33, 42, 82, 22, 77, 42, 33, 27, 21, 21, 77, 43, 59, 94, 31].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s4",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 4,
+    "answer": "UP",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing UP and traverses 196 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s4",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 4,
+    "answer": "10",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 5. Beacon B blinks on every multiple of 6.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  },
+  {
+    "id": "d1_coprime|S4_xlarge|s5",
+    "family": "coprime_orbit",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 5,
+    "answer": "8",
+    "problem": "A circular track has 64 stations in order: [S00, S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63].\nStarting at S00, a shuttle repeatedly jumps forward by +8 stations (wrapping around modulo 64) until it returns to S00.\nHow many DISTINCT stations are visited in this orbit? (Return an integer.)"
+  },
+  {
+    "id": "d1_symbreak|S4_xlarge|s5",
+    "family": "symmetry_breaking",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 5,
+    "answer": "1",
+    "problem": "Inspect this sequence of length 64: [33, 69, 71, 28, 67, 44, 63, 40, 59, 19, 62, 85, 57, 91, 45, 29, 36, 96, 59, 50, 58, 72, 46, 52, 38, 95, 65, 63, 52, 44, 93, 31, 31, 93, 44, 52, 63, 65, 95, 38, 52, 46, 72, 58, 50, 59, 96, 36, 29, 45, 94, 57, 85, 62, 19, 59, 40, 63, 44, 67, 28, 71, 69, 33].\nPair index i with its mirror index 63-i for i=0..31.\nHow many mirror pairs FAIL to match? (Return an integer.)"
+  },
+  {
+    "id": "d1_mobius|S4_xlarge|s5",
+    "family": "mobius",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 5,
+    "answer": "DOWN",
+    "problem": "A twisted band carries 64 landmarks in order: [post_0, post_1, post_2, post_3, post_4, post_5, post_6, post_7, post_8, post_9, post_10, post_11, post_12, post_13, post_14, post_15, post_16, post_17, post_18, post_19, post_20, post_21, post_22, post_23, post_24, post_25, post_26, post_27, post_28, post_29, post_30, post_31, post_32, post_33, post_34, post_35, post_36, post_37, post_38, post_39, post_40, post_41, post_42, post_43, post_44, post_45, post_46, post_47, post_48, post_49, post_50, post_51, post_52, post_53, post_54, post_55, post_56, post_57, post_58, post_59, post_60, post_61, post_62, post_63]. Completing one full traversal past all 64 landmarks flips a token's orientation (UP <-> DOWN).\nA token begins at post_0 facing DOWN and traverses 196 full laps.\nWhat orientation does it face at the end? Answer UP or DOWN."
+  },
+  {
+    "id": "d1_interference|S4_xlarge|s5",
+    "family": "interference",
+    "scale": "S4_xlarge",
+    "N": 64,
+    "seed": 5,
+    "answer": "26",
+    "problem": "Two beacons blink along a pier of 320 numbered steps (1..320). Beacon A blinks on every multiple of 3. Beacon B blinks on every multiple of 4.\nHow many steps in 1..320 do BOTH beacons blink together? (Return an integer.)"
+  }
+]

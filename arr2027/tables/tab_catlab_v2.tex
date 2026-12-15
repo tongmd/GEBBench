@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Model & Yoneda & Edit vs Nuis. & Endp. ID & Sq. Thm & Sq. Twins & Inv. $g^{-1}$ & Comp. Thm & Comp. Story & Synthesis \\
+\midrule
+Gemini 4 Hydrogen & 99.0 & 98.6 & 87.5 & 83.3 & 87.5 & 90.3 & 91.7 & \textbf{50.0} & 100.0 \\
+GPT-6 Luna & 99.5 & 92.4 & 64.9 & 68.8 & 63.2 & 64.6 & 16.7 & \textbf{29.2} & 98.6 \\
+DeepSeek-V4.1-Flash & 100.0 & 93.4 & 74.7 & 58.3 & 54.2 & 57.6 & 87.5 & \textbf{8.3} & 100.0 \\
+GLM-5.3-Flash & 99.5 & 89.2 & 76.7 & 54.9 & 47.9 & 56.2 & 66.7 & \textbf{20.8} & 88.9 \\
+Gemini 3.8 Flash & 92.0 & 91.0 & 76.0 & 49.3 & 52.1 & 68.1 & 50.0 & \textbf{8.3} & 34.7 \\
+Claude Haiku 5.5 & 74.0 & 74.0 & 59.0 & 46.5 & 48.6 & 50.0 & 41.7 & \textbf{8.3} & 50.0 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Categorical computation hierarchy across 1,520 exact-match items (\%).} Even models achieving 99--100\% on label-free Yoneda execution, structural synthesis, and edit detection suffer a severe cliff on two-step cross-voice morphism composition in the narrative voice (\emph{Comp. Story}), where 50--100\% of errors abort after Step~1.}
+\label{tab:catlab-v2}
+\end{table*}

@@ -1,0 +1,1127 @@
+{
+  "n_corpus": 40,
+  "n_items": 80,
+  "menu_25": "- self_reference: The object contains a sentence describing itself, and the description checks out verbatim as true \u2014 it points back to itself in one step, with no climb through levels and no reference to a second system.\n- recursion: The whole is generated from smaller copies of itself by the same rule; however many levels you enter, that many you exit, terminating at a base case and then returning level by level along the original path.\n- nesting: Each time a new level is entered, the previous level is never returned to; depth only ever increases.\n- cycle: Following same-level causal arrows through n>=3 mutually distinct events returns you to the starting event; one lap restores everything verbatim (no escalation, no growth, no flip), all points equal in status, no hierarchy.\n- symmetry: The sequence of events read backwards is item-for-item identical to reading it forwards; folded at the temporal midpoint, it coincides point by point.\n- alternation: Exactly two states strictly take turns: adjacent items always differ, items one apart are always the same, the period is constantly two, without a single exception.\n- spiral: Each time it comes back around to the same bearing it grows one notch by the same fixed ratio, never returning to the original scale.\n- convergence: Multiple threads, mutually unaware, each advance on their own and finally all merge into the same endpoint, and there it ends.\n- bottleneck: Each of the two shores is internally multiply connected, but every path between the shores must pass through one and the same midway point, continuing separately beyond it; deleting that point splits the graph into exactly two still-connected halves, rather than shattering it into isolated pieces.\n- symmetry_breaking: One rule covers the whole field, with exactly one precisely locatable violation; the violation is unique and everywhere else is without exception.\n- strange_loop: Climbing step by step up the hierarchy of 'who narrates whom', the final step nevertheless lands back at the starting point; no consistent level can be assigned.\n- figure_ground: Figure and ground complementarily fill the whole canvas and the ground itself forms a figure: the second half takes the first half's ground as its figure and the first half's figure as its ground, while the narrated events and their order remain unchanged (not reversed order, and not a translation between two vocabularies).\n- isomorphism: Between two things made of entirely different material there exists a one-to-one dictionary preserving all operations and relations, translatable term by term in the same order, without a single exception.\n- mobius: Traveling once around the band returns you to the starting place with orientation flipped (left and right exchanged); only after two laps is everything restored point by point.\n- braiding: Three or more strands cross adjacently several times; the final arrangement of the ends equals exactly the composition of all the crossings in order, and the order cannot be freely exchanged.\n- interference: Two patterns with different periods, each monotonously repeating on its own, are superposed and a new period larger than either original emerges.\n- tiling: Shift the entire pattern by one cell and it coincides exactly with the original, seamless and without overlap, without a single exception.\n- hub: Between any two endpoints stands only the center point; remove the center and the whole graph shatters into isolated points.\n- diagonalization: A table enumerated row by row; the new row built by flipping each entry along the diagonal is guaranteed to differ from row n at position n, hence differs from every row \u2014 forever outside the table. Unlike self_reference (an object pointing back to itself in one step): the diagonal element does not talk about itself; the attack targets the table's entire enumeration, not itself. Crucially unlike symmetry_breaking (exactly one isolated violation in an otherwise regular field): here it is not one anomalous cell but n systematic differences along a moving diagonal \u2014 row n differs at position n, the position shifting right by one each row, exactly one per row, and this construction guarantees 'not equal to any row'; symmetry_breaking is a single-point flaw that neither escapes nor refutes any enumeration.\n- infinite_descent: Every case forces a strictly smaller case of the same kind, and the natural numbers admit no bottomless descending chain, so the first case does not exist at all \u2014 the proof's blade swings backwards: not advancing to an end, but cancelling the beginning. Exactly opposite to recursion: recursion exits as many levels as it enters and stands on the existence of a base case; descent stands on the absence of one and condemns every witness to nonexistence. Unlike zeno_halving: Zeno's steps shrink by a fixed ratio, total length finite, the journey completes; descent's decrease is arbitrary but each step is an integer, the chain is forbidden by well-ordering, the conclusion is 'impossible'. Unlike contraction_fixed_point: contraction iterates forever and converges to a genuinely existing fixed point; the descending chain converges to nothing, must hit floor 1 in finitely many steps, so the whole chain together with its starting point is judged nonexistent. Opposite in direction to ordinal_ascent: ordinal ascent is unbounded upward with every level real; descent is bounded below with the whole chain illusory. Unlike invariant_barrier: no conserved quantity is invoked; the only killing move is that strict decrease cannot go on forever.\n- coprime_orbit: On a ring of n points, jump with a fixed stride k, connecting as you go: if the stride is coprime to the ring length, a single stroke visits every point before closing; if not, the ring splits into gcd parts. Unlike cycle (adjacent arrows closing head-to-tail in one lap): the large stride weaves a star shape, traversal is conditional on coprimality, and there is a failure mode \u2014 not coprime means splitting. Unlike interference (two independent periods superposed, an lcm-sized larger period emerging): here there is only one orbit and one number-theoretic condition. Unlike hub (relaying through a center): there is no central point at all; traversal is guaranteed purely by gcd(k,n)=1.\n- pigeonhole: More items than cages forces two into the same cage: the collision is proved certain, yet no one can point to where it happens. Unlike convergence (all threads, knowingly or not, ending at the same KNOWN point): here counting only guarantees that at some UNSPECIFIED place at least two meet; no witness is constructed. Unlike bottleneck (every path forced through the same midway point): there is no forced path and no relay hub, only a single count.\n- projective_duality: Within a single system, two classes of roles are swapped wholesale and every relational proposition remains true; swapping twice restores the original verbatim (an involution, sigma^2=id). Exclusions: unlike isomorphism (a relation-preserving dictionary between two heterogeneous materials) \u2014 duality is a role swap inside one and the same material and is necessarily an involution; unlike figure_ground (figure and ground complementarily filling one canvas) \u2014 duality produces two pictures each complete in itself, not relying on negative space; unlike transformed_canon (the same theme reappearing in a lagged voice under a fixed transformation) \u2014 duality is a wholesale sequential restatement that swaps role vocabulary while truth values stay unchanged, not a voice-level pitch/time transformation; unlike chirality (mirror image and original cannot be superposed, the point being 'it does not fit') \u2014 the two dual statements both hold within the same system and the swap restores everything exactly; unlike mobius (the flip requires traveling one full lap along a path) \u2014 duality has no path, it is an immediate wholesale role swap; unlike symmetry (item-by-item reversed palindrome) \u2014 duality does not reverse order, it only swaps roles.\n- contraction_fixed_point: One and the same rule is applied again and again to its own output; each step shrinks the distance to the endpoint by a fixed ratio q<1, finally resting at the one point that the rule sends back to itself unchanged \u2014 the endpoint is not announced in advance but selected from inside the rule by the fixed-point property f(x*)=x*. Unlike spiral (fixed-ratio growth, never returning to the original scale): the direction is reversed and there is a real endpoint; unlike convergence (many mutually unaware threads ending at one place): here there is from start to finish a single self-iterating chain; unlike recursion (as many exits as entries, returning level by level to the caller): the iteration only collapses forward and never returns; unlike zeno_halving (infinitely shrinking segments laid end to end, the point being that the infinite sum is exactly a finite whole): here the point is that the endpoint is fixed by the map \u2014 what is checked is f(x*)=x*, not a sum of distances; unlike negative_feedback (alternating over- and under-shoot around a target announced at the outset): the target must not be pre-announced, no sign alternation is required, one-sided collapse suffices, and the endpoint certifies itself by its own fixedness.\n- aperiodic_tiling: Everywhere obeying the same local matching rules, seamlessly covering the whole plane, yet no translation whatsoever makes the whole picture coincide with itself; at the same time any local patch reappears within a bounded gap everywhere \u2014 'seen before, never repeated'. Exclusion clauses: unlike tiling (shift one cell and the whole coincides; here it is provable that no translational period exists at all); unlike symmetry_breaking (a periodic background with exactly one locatable violation; here there is no violation anywhere, yet no period exists at all); unlike spiral (phi here is the frequency ratio of the two tile kinds, not level-by-level fixed-ratio growth; the figure has no self-similar scaling center); unlike transformed_canon (the same theme reappearing verbatim under a fixed transformation; here no block ever recurs exactly at a fixed interval); unlike interference (two periods superposed still yield an lcm period; here the limiting structure's frequency is irrational, so there is never a period).",
+  "items": [
+    {
+      "id": "wild_id|00|self_reference",
+      "task": "wild_id",
+      "motif": "self_reference",
+      "title": "Eubulides / Epimenides Liar Paradox",
+      "text": "This very sentence is false.",
+      "answer": "self_reference"
+    },
+    {
+      "id": "wild_xv_thm|00|self_reference",
+      "task": "wild_xv_thm",
+      "motif": "self_reference",
+      "title": "Eubulides / Epimenides Liar Paradox",
+      "text": "This very sentence is false.",
+      "options": {
+        "A": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1).",
+        "B": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "C": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "D": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph)."
+      },
+      "option_motifs": {
+        "A": "self_reference",
+        "B": "strange_loop",
+        "C": "diagonalization",
+        "D": "hub"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|01|self_reference",
+      "task": "wild_id",
+      "motif": "self_reference",
+      "title": "Quine's Indirect Self-Reference",
+      "text": "\"Yields falsehood when preceded by its quotation\" yields falsehood when preceded by its quotation.",
+      "answer": "self_reference"
+    },
+    {
+      "id": "wild_xv_thm|01|self_reference",
+      "task": "wild_xv_thm",
+      "motif": "self_reference",
+      "title": "Quine's Indirect Self-Reference",
+      "text": "\"Yields falsehood when preceded by its quotation\" yields falsehood when preceded by its quotation.",
+      "options": {
+        "A": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "B": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1)."
+      },
+      "option_motifs": {
+        "A": "strange_loop",
+        "B": "diagonalization",
+        "C": "contraction_fixed_point",
+        "D": "self_reference"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|02|self_reference",
+      "task": "wild_id",
+      "motif": "self_reference",
+      "title": "Self-Enumerating Pangrammatic Sentence",
+      "text": "This sentence contains exactly thirty-seven letters.",
+      "answer": "self_reference"
+    },
+    {
+      "id": "wild_xv_thm|02|self_reference",
+      "task": "wild_xv_thm",
+      "motif": "self_reference",
+      "title": "Self-Enumerating Pangrammatic Sentence",
+      "text": "This sentence contains exactly thirty-seven letters.",
+      "options": {
+        "A": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\".",
+        "B": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "C": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "D": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1)."
+      },
+      "option_motifs": {
+        "A": "figure_ground",
+        "B": "strange_loop",
+        "C": "diagonalization",
+        "D": "self_reference"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|03|strange_loop",
+      "task": "wild_id",
+      "motif": "strange_loop",
+      "title": "Traditional Chinese Tangled Folk Tale (Old Monk)",
+      "text": "Once upon a time there was a mountain; on the mountain stood a temple; in the temple lived an old monk telling a story to a young monk. What story was he telling? 'Once upon a time there was a mountain; on the mountain stood a temple; in the temple lived an old monk telling a story to a young monk...'",
+      "answer": "strange_loop"
+    },
+    {
+      "id": "wild_xv_thm|03|strange_loop",
+      "task": "wild_xv_thm",
+      "motif": "strange_loop",
+      "title": "Traditional Chinese Tangled Folk Tale (Old Monk)",
+      "text": "Once upon a time there was a mountain; on the mountain stood a temple; in the temple lived an old monk telling a story to a young monk. What story was he telling? 'Once upon a time there was a mountain; on the mountain stood a temple; in the temple lived an old monk telling a story to a young monk...'",
+      "options": {
+        "A": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1).",
+        "B": "Cayley\u2019s theorem: Every group G is \u25a1, via the left-translation map g \u21a6 \u03bb_g (where \u03bb_g(x)=gx), to a subgroup of the full \u25a1 group on G, \u25a1(G); equivalently, every abstract group is \u25a1 to some concrete \u25a1 group.",
+        "C": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations).",
+        "D": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set."
+      },
+      "option_motifs": {
+        "A": "self_reference",
+        "B": "isomorphism",
+        "C": "cycle",
+        "D": "strange_loop"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|04|strange_loop",
+      "task": "wild_id",
+      "motif": "strange_loop",
+      "title": "Escher's Drawing Hands Description",
+      "text": "A left hand sketches the cuff and fingers of a right hand on a sheet of paper, while that very right hand reaches off the page to sketch the cuff and fingers of the left hand.",
+      "answer": "strange_loop"
+    },
+    {
+      "id": "wild_xv_thm|04|strange_loop",
+      "task": "wild_xv_thm",
+      "motif": "strange_loop",
+      "title": "Escher's Drawing Hands Description",
+      "text": "A left hand sketches the cuff and fingers of a right hand on a sheet of paper, while that very right hand reaches off the page to sketch the cuff and fingers of the left hand.",
+      "options": {
+        "A": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1).",
+        "B": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "C": "Equiangularity theorem: the \u25a1 r = ae^{b\u03b8} meets any ray through the pole at the same constant angle \u03c8 = arccot b at every one of its infinitely many intersections with that ray; conversely, any plane curve that meets every ray through the pole at a fixed non-right angle must be a \u25a1. The equiangular property was first stated by Descartes in 1638; Bernoulli further proved that its evolute and pedal curve are again congruent copies of the same \u25a1, and named it \u25a1, with the epitaph \u25a1 ('\u25a1').",
+        "D": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations)."
+      },
+      "option_motifs": {
+        "A": "self_reference",
+        "B": "strange_loop",
+        "C": "spiral",
+        "D": "cycle"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|05|strange_loop",
+      "task": "wild_id",
+      "motif": "strange_loop",
+      "title": "Hofstadter's Author-Character Hierarchy",
+      "text": "An author writes a novel about a playwright who stages a play whose protagonist discovers he is writing the novel containing the author himself.",
+      "answer": "strange_loop"
+    },
+    {
+      "id": "wild_xv_thm|05|strange_loop",
+      "task": "wild_xv_thm",
+      "motif": "strange_loop",
+      "title": "Hofstadter's Author-Character Hierarchy",
+      "text": "An author writes a novel about a playwright who stages a play whose protagonist discovers he is writing the novel containing the author himself.",
+      "options": {
+        "A": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1).",
+        "B": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "C": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations).",
+        "D": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set."
+      },
+      "option_motifs": {
+        "A": "self_reference",
+        "B": "convergence",
+        "C": "cycle",
+        "D": "strange_loop"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|06|symmetry",
+      "task": "wild_id",
+      "motif": "symmetry",
+      "title": "Classic English Character Palindrome",
+      "text": "Able was I ere I saw Elba.",
+      "answer": "symmetry"
+    },
+    {
+      "id": "wild_xv_thm|06|symmetry",
+      "task": "wild_xv_thm",
+      "motif": "symmetry",
+      "title": "Classic English Character Palindrome",
+      "text": "Able was I ere I saw Elba.",
+      "options": {
+        "A": "Cayley\u2019s theorem: Every group G is \u25a1, via the left-translation map g \u21a6 \u03bb_g (where \u03bb_g(x)=gx), to a subgroup of the full \u25a1 group on G, \u25a1(G); equivalently, every abstract group is \u25a1 to some concrete \u25a1 group.",
+        "B": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\".",
+        "C": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "D": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1."
+      },
+      "option_motifs": {
+        "A": "isomorphism",
+        "B": "figure_ground",
+        "C": "alternation",
+        "D": "symmetry"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|07|symmetry",
+      "task": "wild_id",
+      "motif": "symmetry",
+      "title": "Word-Level Chiasmus (Shakespeare / Classical Rhetoric)",
+      "text": "Fair is foul, and foul is fair.",
+      "answer": "symmetry"
+    },
+    {
+      "id": "wild_xv_thm|07|symmetry",
+      "task": "wild_xv_thm",
+      "motif": "symmetry",
+      "title": "Word-Level Chiasmus (Shakespeare / Classical Rhetoric)",
+      "text": "Fair is foul, and foul is fair.",
+      "options": {
+        "A": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "B": "Hairy Ball Theorem (a corollary of Poincar\u00e9\u2013Hopf): On every even-dimensional sphere S^{2n} (\u03c7 = 2 \u2260 0), every continuous tangent vector field has a zero; moreover, on S\u00b2 one can construct a tangent vector field with exactly one zero (pull back a constant vector field on the plane by stereographic projection; the unique zero is at the north pole and has index 2). Thus a zero is unavoidable, and it can be realized as the only zero.",
+        "C": "Cayley\u2019s theorem: Every group G is \u25a1, via the left-translation map g \u21a6 \u03bb_g (where \u03bb_g(x)=gx), to a subgroup of the full \u25a1 group on G, \u25a1(G); equivalently, every abstract group is \u25a1 to some concrete \u25a1 group.",
+        "D": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1."
+      },
+      "option_motifs": {
+        "A": "alternation",
+        "B": "symmetry_breaking",
+        "C": "isomorphism",
+        "D": "symmetry"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|08|symmetry",
+      "task": "wild_id",
+      "motif": "symmetry",
+      "title": "Classical Word Palindrome",
+      "text": "Fall leaves after leaves fall.",
+      "answer": "symmetry"
+    },
+    {
+      "id": "wild_xv_thm|08|symmetry",
+      "task": "wild_xv_thm",
+      "motif": "symmetry",
+      "title": "Classical Word Palindrome",
+      "text": "Fall leaves after leaves fall.",
+      "options": {
+        "A": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "B": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\".",
+        "C": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1.",
+        "D": "Cayley\u2019s theorem: Every group G is \u25a1, via the left-translation map g \u21a6 \u03bb_g (where \u03bb_g(x)=gx), to a subgroup of the full \u25a1 group on G, \u25a1(G); equivalently, every abstract group is \u25a1 to some concrete \u25a1 group."
+      },
+      "option_motifs": {
+        "A": "alternation",
+        "B": "figure_ground",
+        "C": "symmetry",
+        "D": "isomorphism"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|09|symmetry_breaking",
+      "task": "wild_id",
+      "motif": "symmetry_breaking",
+      "title": "Buridan's Ass / Spontaneous Choice",
+      "text": "A hungry donkey stands midway between two identical bales of hay at equal distance; though the setup is completely left-right symmetric, to survive it must turn toward one single bale and leave the other untouched.",
+      "answer": "symmetry_breaking"
+    },
+    {
+      "id": "wild_xv_thm|09|symmetry_breaking",
+      "task": "wild_xv_thm",
+      "motif": "symmetry_breaking",
+      "title": "Buridan's Ass / Spontaneous Choice",
+      "text": "A hungry donkey stands midway between two identical bales of hay at equal distance; though the setup is completely left-right symmetric, to survive it must turn toward one single bale and leave the other untouched.",
+      "options": {
+        "A": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps.",
+        "B": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1.",
+        "C": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "D": "Hairy Ball Theorem (a corollary of Poincar\u00e9\u2013Hopf): On every even-dimensional sphere S^{2n} (\u03c7 = 2 \u2260 0), every continuous tangent vector field has a zero; moreover, on S\u00b2 one can construct a tangent vector field with exactly one zero (pull back a constant vector field on the plane by stereographic projection; the unique zero is at the north pole and has index 2). Thus a zero is unavoidable, and it can be realized as the only zero."
+      },
+      "option_motifs": {
+        "A": "interference",
+        "B": "symmetry",
+        "C": "alternation",
+        "D": "symmetry_breaking"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|10|symmetry_breaking",
+      "task": "wild_id",
+      "motif": "symmetry_breaking",
+      "title": "Buckling of a Straight Vertical Rod",
+      "text": "A perfectly cylindrical steel column compressed straight down along its vertical axis remains symmetric until the load crosses a critical threshold, at which instant it snaps into a bend along one single chosen direction.",
+      "answer": "symmetry_breaking"
+    },
+    {
+      "id": "wild_xv_thm|10|symmetry_breaking",
+      "task": "wild_xv_thm",
+      "motif": "symmetry_breaking",
+      "title": "Buckling of a Straight Vertical Rod",
+      "text": "A perfectly cylindrical steel column compressed straight down along its vertical axis remains symmetric until the load crosses a critical threshold, at which instant it snaps into a bend along one single chosen direction.",
+      "options": {
+        "A": "Hairy Ball Theorem (a corollary of Poincar\u00e9\u2013Hopf): On every even-dimensional sphere S^{2n} (\u03c7 = 2 \u2260 0), every continuous tangent vector field has a zero; moreover, on S\u00b2 one can construct a tangent vector field with exactly one zero (pull back a constant vector field on the plane by stereographic projection; the unique zero is at the north pole and has index 2). Thus a zero is unavoidable, and it can be realized as the only zero.",
+        "B": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1.",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps."
+      },
+      "option_motifs": {
+        "A": "symmetry_breaking",
+        "B": "symmetry",
+        "C": "contraction_fixed_point",
+        "D": "interference"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|11|recursion",
+      "task": "wild_id",
+      "motif": "recursion",
+      "title": "Tree Branching / River Delta Morphology",
+      "text": "A main river trunk splits into two distributary channels; each channel travels downstream and splits again into two narrower channels, repeating the exact same bifurcation rule down to fine coastal rivulets.",
+      "answer": "recursion"
+    },
+    {
+      "id": "wild_xv_thm|11|recursion",
+      "task": "wild_xv_thm",
+      "motif": "recursion",
+      "title": "Tree Branching / River Delta Morphology",
+      "text": "A main river trunk splits into two distributary channels; each channel travels downstream and splits again into two narrower channels, repeating the exact same bifurcation rule down to fine coastal rivulets.",
+      "options": {
+        "A": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "B": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "C": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "D": "Hairy Ball Theorem (a corollary of Poincar\u00e9\u2013Hopf): On every even-dimensional sphere S^{2n} (\u03c7 = 2 \u2260 0), every continuous tangent vector field has a zero; moreover, on S\u00b2 one can construct a tangent vector field with exactly one zero (pull back a constant vector field on the plane by stereographic projection; the unique zero is at the north pole and has index 2). Thus a zero is unavoidable, and it can be realized as the only zero."
+      },
+      "option_motifs": {
+        "A": "contraction_fixed_point",
+        "B": "nesting",
+        "C": "recursion",
+        "D": "symmetry_breaking"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|12|recursion",
+      "task": "wild_id",
+      "motif": "recursion",
+      "title": "Towers of Hanoi Procedure",
+      "text": "To move a stack of n disks from peg A to peg C: first move the top n-1 disks from A to B using the same method, then move the largest disk directly to C, then move the n-1 disks from B to C using the same method.",
+      "answer": "recursion"
+    },
+    {
+      "id": "wild_xv_thm|12|recursion",
+      "task": "wild_xv_thm",
+      "motif": "recursion",
+      "title": "Towers of Hanoi Procedure",
+      "text": "To move a stack of n disks from peg A to peg C: first move the top n-1 disks from A to B using the same method, then move the largest disk directly to C, then move the n-1 disks from B to C using the same method.",
+      "options": {
+        "A": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "B": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "C": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "D": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set."
+      },
+      "option_motifs": {
+        "A": "recursion",
+        "B": "contraction_fixed_point",
+        "C": "nesting",
+        "D": "strange_loop"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|13|nesting",
+      "task": "wild_id",
+      "motif": "nesting",
+      "title": "Russian Matryoshka Dolls",
+      "text": "Opening the painted wooden figure reveals a smaller intact wooden figure inside; opening that one reveals a yet smaller figure inside, continuing down through seven strictly contained layers with no branching.",
+      "answer": "nesting"
+    },
+    {
+      "id": "wild_xv_thm|13|nesting",
+      "task": "wild_xv_thm",
+      "motif": "nesting",
+      "title": "Russian Matryoshka Dolls",
+      "text": "Opening the painted wooden figure reveals a smaller intact wooden figure inside; opening that one reveals a yet smaller figure inside, continuing down through seven strictly contained layers with no branching.",
+      "options": {
+        "A": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "B": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "C": "Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area \u2014 proved by infinite \u25a1; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem).",
+        "D": "Equiangularity theorem: the \u25a1 r = ae^{b\u03b8} meets any ray through the pole at the same constant angle \u03c8 = arccot b at every one of its infinitely many intersections with that ray; conversely, any plane curve that meets every ray through the pole at a fixed non-right angle must be a \u25a1. The equiangular property was first stated by Descartes in 1638; Bernoulli further proved that its evolute and pedal curve are again congruent copies of the same \u25a1, and named it \u25a1, with the epitaph \u25a1 ('\u25a1')."
+      },
+      "option_motifs": {
+        "A": "nesting",
+        "B": "recursion",
+        "C": "infinite_descent",
+        "D": "spiral"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|14|nesting",
+      "task": "wild_id",
+      "motif": "nesting",
+      "title": "Frame Tale (Arabian Nights)",
+      "text": "Scheherazade tells the king a tale of a merchant, who meets a fisherman, who recounts the tale of a vizier, who reads aloud a chronicle sealed inside a brass jar.",
+      "answer": "nesting"
+    },
+    {
+      "id": "wild_xv_thm|14|nesting",
+      "task": "wild_xv_thm",
+      "motif": "nesting",
+      "title": "Frame Tale (Arabian Nights)",
+      "text": "Scheherazade tells the king a tale of a merchant, who meets a fisherman, who recounts the tale of a vizier, who reads aloud a chronicle sealed inside a brass jar.",
+      "options": {
+        "A": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "B": "Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area \u2014 proved by infinite \u25a1; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem).",
+        "C": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "D": "Equiangularity theorem: the \u25a1 r = ae^{b\u03b8} meets any ray through the pole at the same constant angle \u03c8 = arccot b at every one of its infinitely many intersections with that ray; conversely, any plane curve that meets every ray through the pole at a fixed non-right angle must be a \u25a1. The equiangular property was first stated by Descartes in 1638; Bernoulli further proved that its evolute and pedal curve are again congruent copies of the same \u25a1, and named it \u25a1, with the epitaph \u25a1 ('\u25a1')."
+      },
+      "option_motifs": {
+        "A": "recursion",
+        "B": "infinite_descent",
+        "C": "nesting",
+        "D": "spiral"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|15|cycle",
+      "task": "wild_id",
+      "motif": "cycle",
+      "title": "Water Cycle (Hydrologic Loop)",
+      "text": "Ocean water evaporates into vapor, condenses into clouds, falls as mountain rain, flows through rivers back to the ocean, and evaporates again.",
+      "answer": "cycle"
+    },
+    {
+      "id": "wild_xv_thm|15|cycle",
+      "task": "wild_xv_thm",
+      "motif": "cycle",
+      "title": "Water Cycle (Hydrologic Loop)",
+      "text": "Ocean water evaporates into vapor, condenses into clouds, falls as mountain rain, flows through rivers back to the ocean, and evaporates again.",
+      "options": {
+        "A": "Cutting a \u25a1 strip along its center line yields a single connected strip: an orientable, two-sided strip twice as long, not two strips; in the standard embedding in R^3 it has four half-twists (720\u00b0). Equivalently, intrinsically, the complement of the center line in the strip is connected.",
+        "B": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "C": "For the \u25a1 group \\mathbb{Z}_n, an element k generates \\mathbb{Z}_n if and only if \\gcd(k,n)=1, so \\mathbb{Z}_n has exactly \\varphi(n) generators (Euler's totient function, Euler 1763; theorem in Gallian's Contemporary Abstract Algebra, Thm. 4.2 and its corollary). Systematic study of the star polygons \\{n/k\\} appears in Poinsot (1810). Musical example: in the 12-tone system, a step of 7 (a perfect fifth) because \\gcd(7,12)=1 traverses all twelve pitch classes and returns to the starting point\u2014the circle of fifths.",
+        "D": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations)."
+      },
+      "option_motifs": {
+        "A": "mobius",
+        "B": "strange_loop",
+        "C": "coprime_orbit",
+        "D": "cycle"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|16|cycle",
+      "task": "wild_id",
+      "motif": "cycle",
+      "title": "Rock-Paper-Scissors Dominance Ring",
+      "text": "Rock crushes scissors, scissors cuts paper, and paper covers rock, forming a closed directed loop with no absolute winner.",
+      "answer": "cycle"
+    },
+    {
+      "id": "wild_xv_thm|16|cycle",
+      "task": "wild_xv_thm",
+      "motif": "cycle",
+      "title": "Rock-Paper-Scissors Dominance Ring",
+      "text": "Rock crushes scissors, scissors cuts paper, and paper covers rock, forming a closed directed loop with no absolute winner.",
+      "options": {
+        "A": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set.",
+        "B": "Cutting a \u25a1 strip along its center line yields a single connected strip: an orientable, two-sided strip twice as long, not two strips; in the standard embedding in R^3 it has four half-twists (720\u00b0). Equivalently, intrinsically, the complement of the center line in the strip is connected.",
+        "C": "For the \u25a1 group \\mathbb{Z}_n, an element k generates \\mathbb{Z}_n if and only if \\gcd(k,n)=1, so \\mathbb{Z}_n has exactly \\varphi(n) generators (Euler's totient function, Euler 1763; theorem in Gallian's Contemporary Abstract Algebra, Thm. 4.2 and its corollary). Systematic study of the star polygons \\{n/k\\} appears in Poinsot (1810). Musical example: in the 12-tone system, a step of 7 (a perfect fifth) because \\gcd(7,12)=1 traverses all twelve pitch classes and returns to the starting point\u2014the circle of fifths.",
+        "D": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations)."
+      },
+      "option_motifs": {
+        "A": "strange_loop",
+        "B": "mobius",
+        "C": "coprime_orbit",
+        "D": "cycle"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|17|mobius",
+      "task": "wild_id",
+      "motif": "mobius",
+      "title": "Half-Twisted Paper Belt",
+      "text": "Take a long rectangular strip of paper, give one end a single 180-degree twist, and glue the two ends together. An ant walking straight along the centerline passes across both apparent faces and returns upside-down after one circuit, returning upright only after a second full circuit.",
+      "answer": "mobius"
+    },
+    {
+      "id": "wild_xv_thm|17|mobius",
+      "task": "wild_xv_thm",
+      "motif": "mobius",
+      "title": "Half-Twisted Paper Belt",
+      "text": "Take a long rectangular strip of paper, give one end a single 180-degree twist, and glue the two ends together. An ant walking straight along the centerline passes across both apparent faces and returns upside-down after one circuit, returning upright only after a second full circuit.",
+      "options": {
+        "A": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations).",
+        "B": "Cutting a \u25a1 strip along its center line yields a single connected strip: an orientable, two-sided strip twice as long, not two strips; in the standard embedding in R^3 it has four half-twists (720\u00b0). Equivalently, intrinsically, the complement of the center line in the strip is connected.",
+        "C": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "D": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\"."
+      },
+      "option_motifs": {
+        "A": "cycle",
+        "B": "mobius",
+        "C": "tiling",
+        "D": "figure_ground"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|18|mobius",
+      "task": "wild_id",
+      "motif": "mobius",
+      "title": "Bach's Crab Canon on a Twisted Strip",
+      "text": "When a musical score is printed along a strip given a half-twist and joined end-to-end, following the stave once around turns treble into upside-down bass, and only a second traversal brings the theme back right-side up.",
+      "answer": "mobius"
+    },
+    {
+      "id": "wild_xv_thm|18|mobius",
+      "task": "wild_xv_thm",
+      "motif": "mobius",
+      "title": "Bach's Crab Canon on a Twisted Strip",
+      "text": "When a musical score is printed along a strip given a half-twist and joined end-to-end, following the stave once around turns treble into upside-down bass, and only a second traversal brings the theme back right-side up.",
+      "options": {
+        "A": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "B": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\".",
+        "C": "Orbit Lemma (a corollary of the \u25a1 principle): let |X| = n and f: X \u2192 X. For any initial value x, the first n + 1 terms of the sequence x, f(x), f\u00b2(x), \u2026 must contain a repetition, so the orbit eventually falls into a pure \u25a1 of length p \u2264 n. In particular, when f is a bijection, its functional graph decomposes exactly into disjoint directed \u25a1 (the \u25a1 decomposition theorem for permutations).",
+        "D": "Cutting a \u25a1 strip along its center line yields a single connected strip: an orientable, two-sided strip twice as long, not two strips; in the standard embedding in R^3 it has four half-twists (720\u00b0). Equivalently, intrinsically, the complement of the center line in the strip is connected."
+      },
+      "option_motifs": {
+        "A": "nesting",
+        "B": "figure_ground",
+        "C": "cycle",
+        "D": "mobius"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|19|alternation",
+      "task": "wild_id",
+      "motif": "alternation",
+      "title": "Chessboard Square Coloring",
+      "text": "Moving one orthogonal step in any direction on a chessboard always switches from a dark square to a light square or from a light square to a dark square; no two edge-adjacent squares share a color.",
+      "answer": "alternation"
+    },
+    {
+      "id": "wild_xv_thm|19|alternation",
+      "task": "wild_xv_thm",
+      "motif": "alternation",
+      "title": "Chessboard Square Coloring",
+      "text": "Moving one orthogonal step in any direction on a chessboard always switches from a dark square to a light square or from a light square to a dark square; no two edge-adjacent squares share a color.",
+      "options": {
+        "A": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "B": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1.",
+        "C": "Forgetting the over/under information at each crossing defines a surjective homomorphism \\(\u25a1 \\to S_n\\) (\\(\\sigma_i \\mapsto\\) the transposition \\((i, i+1)\\)), which sends each \u25a1 to the permutation of its endpoints; its kernel is the pure \u25a1 group \\(\u25a1\\) (Artin).",
+        "D": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps."
+      },
+      "option_motifs": {
+        "A": "alternation",
+        "B": "symmetry",
+        "C": "braiding",
+        "D": "interference"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|20|alternation",
+      "task": "wild_id",
+      "motif": "alternation",
+      "title": "Antiphonal Choir Chant",
+      "text": "In antiphonal psalmody, the left choir sings every odd-numbered verse and the right choir strictly answers every even-numbered verse from start to finish.",
+      "answer": "alternation"
+    },
+    {
+      "id": "wild_xv_thm|20|alternation",
+      "task": "wild_xv_thm",
+      "motif": "alternation",
+      "title": "Antiphonal Choir Chant",
+      "text": "In antiphonal psalmody, the left choir sings every odd-numbered verse and the right choir strictly answers every even-numbered verse from start to finish.",
+      "options": {
+        "A": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "B": "Droubay\u2013Justin\u2013Pirillo theorem (2001): Any word of length n has at most n+1 distinct \u25a1 factors, including the empty word; a word attaining this upper bound is called rich. For example, the \u25a1 factors of a^n are exactly \u03b5, a, aa, \u2026, a^n, for a total of n+1.",
+        "C": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "D": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps."
+      },
+      "option_motifs": {
+        "A": "tiling",
+        "B": "symmetry",
+        "C": "alternation",
+        "D": "interference"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|21|tiling",
+      "task": "wild_id",
+      "motif": "tiling",
+      "title": "Honeycomb Hexagonal Grid",
+      "text": "Bees pack identical regular hexagonal wax cells edge-to-edge across the entire comb, repeating along two fixed lattice directions with zero gaps and zero overlaps.",
+      "answer": "tiling"
+    },
+    {
+      "id": "wild_xv_thm|21|tiling",
+      "task": "wild_xv_thm",
+      "motif": "tiling",
+      "title": "Honeycomb Hexagonal Grid",
+      "text": "Bees pack identical regular hexagonal wax cells edge-to-edge across the entire comb, repeating along two fixed lattice directions with zero gaps and zero overlaps.",
+      "options": {
+        "A": "Penrose (1978, \"Pentaplexity\", Eureka 39): the two kinds of rhombi, thick and thin, with matching rules, can fill the plane, and every legal \u25a1 has no translational period (1974, Bull. Inst. Math. Appl. 10 gives the pentagonal version P1). de Bruijn (1981, Indagationes Mathematicae 84): every Penrose rhombus \u25a1 is generated from the pentagrid, giving an algebraic proof of the absence of translational periods and showing that the frequency ratio of thick to thin rhombi is exactly \u03c6 (irrational, hence ruling out periodicity).",
+        "B": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "C": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "D": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps."
+      },
+      "option_motifs": {
+        "A": "aperiodic_tiling",
+        "B": "alternation",
+        "C": "tiling",
+        "D": "interference"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|22|tiling",
+      "task": "wild_id",
+      "motif": "tiling",
+      "title": "Brick Running-Bond Wall",
+      "text": "Congruent rectangular bricks are laid in regular horizontal courses shifted by half a brick each row, translating identically across the wall.",
+      "answer": "tiling"
+    },
+    {
+      "id": "wild_xv_thm|22|tiling",
+      "task": "wild_xv_thm",
+      "motif": "tiling",
+      "title": "Brick Running-Bond Wall",
+      "text": "Congruent rectangular bricks are laid in regular horizontal courses shifted by half a brick each row, translating identically across the wall.",
+      "options": {
+        "A": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "B": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "C": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps.",
+        "D": "Penrose (1978, \"Pentaplexity\", Eureka 39): the two kinds of rhombi, thick and thin, with matching rules, can fill the plane, and every legal \u25a1 has no translational period (1974, Bull. Inst. Math. Appl. 10 gives the pentagonal version P1). de Bruijn (1981, Indagationes Mathematicae 84): every Penrose rhombus \u25a1 is generated from the pentagrid, giving an algebraic proof of the absence of translational periods and showing that the frequency ratio of thick to thin rhombi is exactly \u03c6 (irrational, hence ruling out periodicity)."
+      },
+      "option_motifs": {
+        "A": "alternation",
+        "B": "tiling",
+        "C": "interference",
+        "D": "aperiodic_tiling"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|23|aperiodic_tiling",
+      "task": "wild_id",
+      "motif": "aperiodic_tiling",
+      "title": "Quasicrystal Atomic Order (Shechtman)",
+      "text": "In an aluminum-manganese quasicrystal, atoms obey strict local matching rules with five-fold rotational symmetry, yet the entire crystal structure never repeats periodically under any spatial translation.",
+      "answer": "aperiodic_tiling"
+    },
+    {
+      "id": "wild_xv_thm|23|aperiodic_tiling",
+      "task": "wild_xv_thm",
+      "motif": "aperiodic_tiling",
+      "title": "Quasicrystal Atomic Order (Shechtman)",
+      "text": "In an aluminum-manganese quasicrystal, atoms obey strict local matching rules with five-fold rotational symmetry, yet the entire crystal structure never repeats periodically under any spatial translation.",
+      "options": {
+        "A": "Penrose (1978, \"Pentaplexity\", Eureka 39): the two kinds of rhombi, thick and thin, with matching rules, can fill the plane, and every legal \u25a1 has no translational period (1974, Bull. Inst. Math. Appl. 10 gives the pentagonal version P1). de Bruijn (1981, Indagationes Mathematicae 84): every Penrose rhombus \u25a1 is generated from the pentagrid, giving an algebraic proof of the absence of translational periods and showing that the frequency ratio of thick to thin rhombi is exactly \u03c6 (irrational, hence ruling out periodicity).",
+        "B": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "C": "The classical instance of the principle of \u25a1 is Pascal's theorem (proved in 1639 and published in 1640; for a hexagon inscribed in a conic, the three intersection points of opposite sides are collinear), whose \u25a1 counterpart is Brianchon's theorem (1806; for a hexagon circumscribed about a conic, the three lines joining opposite vertices are concurrent) \u2014 two theorems separated by more than 160 years are linked in one stroke by \u25a1.",
+        "D": "Hairy Ball Theorem (a corollary of Poincar\u00e9\u2013Hopf): On every even-dimensional sphere S^{2n} (\u03c7 = 2 \u2260 0), every continuous tangent vector field has a zero; moreover, on S\u00b2 one can construct a tangent vector field with exactly one zero (pull back a constant vector field on the plane by stereographic projection; the unique zero is at the north pole and has index 2). Thus a zero is unavoidable, and it can be realized as the only zero."
+      },
+      "option_motifs": {
+        "A": "aperiodic_tiling",
+        "B": "tiling",
+        "C": "projective_duality",
+        "D": "symmetry_breaking"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|24|aperiodic_tiling",
+      "task": "wild_id",
+      "motif": "aperiodic_tiling",
+      "title": "Penrose Kites and Darts",
+      "text": "Two rhombic tile shapes fitted edge-to-edge by local notch-matching rules cover the entire plane cleanly without gaps, yet no rigid shift of the plane ever maps the completed pattern back onto itself.",
+      "answer": "aperiodic_tiling"
+    },
+    {
+      "id": "wild_xv_thm|24|aperiodic_tiling",
+      "task": "wild_xv_thm",
+      "motif": "aperiodic_tiling",
+      "title": "Penrose Kites and Darts",
+      "text": "Two rhombic tile shapes fitted edge-to-edge by local notch-matching rules cover the entire plane cleanly without gaps, yet no rigid shift of the plane ever maps the completed pattern back onto itself.",
+      "options": {
+        "A": "Equiangularity theorem: the \u25a1 r = ae^{b\u03b8} meets any ray through the pole at the same constant angle \u03c8 = arccot b at every one of its infinitely many intersections with that ray; conversely, any plane curve that meets every ray through the pole at a fixed non-right angle must be a \u25a1. The equiangular property was first stated by Descartes in 1638; Bernoulli further proved that its evolute and pedal curve are again congruent copies of the same \u25a1, and named it \u25a1, with the epitaph \u25a1 ('\u25a1').",
+        "B": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "C": "Penrose (1978, \"Pentaplexity\", Eureka 39): the two kinds of rhombi, thick and thin, with matching rules, can fill the plane, and every legal \u25a1 has no translational period (1974, Bull. Inst. Math. Appl. 10 gives the pentagonal version P1). de Bruijn (1981, Indagationes Mathematicae 84): every Penrose rhombus \u25a1 is generated from the pentagrid, giving an algebraic proof of the absence of translational periods and showing that the frequency ratio of thick to thin rhombi is exactly \u03c6 (irrational, hence ruling out periodicity).",
+        "D": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6."
+      },
+      "option_motifs": {
+        "A": "spiral",
+        "B": "pigeonhole",
+        "C": "aperiodic_tiling",
+        "D": "tiling"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|25|interference",
+      "task": "wild_id",
+      "motif": "interference",
+      "title": "Acoustic Beats of Two Slightly Detuned Strings",
+      "text": "When two guitar strings vibrate at slightly different regular frequencies, their crests drift in and out of phase, producing slow periodic swells of loudness whenever both peaks align.",
+      "answer": "interference"
+    },
+    {
+      "id": "wild_xv_thm|25|interference",
+      "task": "wild_xv_thm",
+      "motif": "interference",
+      "title": "Acoustic Beats of Two Slightly Detuned Strings",
+      "text": "When two guitar strings vibrate at slightly different regular frequencies, their crests drift in and out of phase, producing slow periodic swells of loudness whenever both peaks align.",
+      "options": {
+        "A": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "B": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "C": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps.",
+        "D": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger."
+      },
+      "option_motifs": {
+        "A": "tiling",
+        "B": "alternation",
+        "C": "interference",
+        "D": "pigeonhole"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|26|interference",
+      "task": "wild_id",
+      "motif": "interference",
+      "title": "Cicada Prime Emergence & Predator Alignment",
+      "text": "One species emerges every 3 years and another every 4 years; only every twelfth year do both broods fill the forest on the exact same summer.",
+      "answer": "interference"
+    },
+    {
+      "id": "wild_xv_thm|26|interference",
+      "task": "wild_xv_thm",
+      "motif": "interference",
+      "title": "Cicada Prime Emergence & Predator Alignment",
+      "text": "One species emerges every 3 years and another every 4 years; only every twelfth year do both broods fill the forest on the exact same summer.",
+      "options": {
+        "A": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "B": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "C": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6.",
+        "D": "If f has positive integer period p and g has positive integer period q, then lcm(p,q) is a period of f+g (not necessarily the least). When gcd(p,q) = 1, the phase pair (n mod p, n mod q) runs through all pq combinations exactly once every pq steps as n advances, returning to (0,0) (by the Chinese remainder theorem); hence the two patterns are \u25a1 only once every pq steps."
+      },
+      "option_motifs": {
+        "A": "bottleneck",
+        "B": "alternation",
+        "C": "tiling",
+        "D": "interference"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|27|convergence",
+      "task": "wild_id",
+      "motif": "convergence",
+      "title": "Watershed Drainage Basin",
+      "text": "Raindrops falling anywhere inside a mountain valley trickle into separate creeks and tributaries that merge downstream until every drop reaches the single river mouth.",
+      "answer": "convergence"
+    },
+    {
+      "id": "wild_xv_thm|27|convergence",
+      "task": "wild_xv_thm",
+      "motif": "convergence",
+      "title": "Watershed Drainage Basin",
+      "text": "Raindrops falling anywhere inside a mountain valley trickle into separate creeks and tributaries that merge downstream until every drop reaches the single river mouth.",
+      "options": {
+        "A": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "B": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1."
+      },
+      "option_motifs": {
+        "A": "convergence",
+        "B": "pigeonhole",
+        "C": "contraction_fixed_point",
+        "D": "bottleneck"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|28|convergence",
+      "task": "wild_id",
+      "motif": "convergence",
+      "title": "All Roads Lead to Rome (In-Tree Routing)",
+      "text": "Independent provincial highways begin at distant border towns, join successively into larger trunk roads, and all terminate at the single milestone in the Roman Forum.",
+      "answer": "convergence"
+    },
+    {
+      "id": "wild_xv_thm|28|convergence",
+      "task": "wild_xv_thm",
+      "motif": "convergence",
+      "title": "All Roads Lead to Rome (In-Tree Routing)",
+      "text": "Independent provincial highways begin at distant border towns, join successively into larger trunk roads, and all terminate at the single milestone in the Roman Forum.",
+      "options": {
+        "A": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "B": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger."
+      },
+      "option_motifs": {
+        "A": "bottleneck",
+        "B": "convergence",
+        "C": "contraction_fixed_point",
+        "D": "pigeonhole"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|29|bottleneck",
+      "task": "wild_id",
+      "motif": "bottleneck",
+      "title": "Mountain Pass Between Two Valleys",
+      "text": "Caravans departing from three separate western towns must all funnel single-file through one narrow snowbound gorge before fanning out again toward three eastern ports.",
+      "answer": "bottleneck"
+    },
+    {
+      "id": "wild_xv_thm|29|bottleneck",
+      "task": "wild_xv_thm",
+      "motif": "bottleneck",
+      "title": "Mountain Pass Between Two Valleys",
+      "text": "Caravans departing from three separate western towns must all funnel single-file through one narrow snowbound gorge before fanning out again toward three eastern ports.",
+      "options": {
+        "A": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "B": "Penrose (1978, \"Pentaplexity\", Eureka 39): the two kinds of rhombi, thick and thin, with matching rules, can fill the plane, and every legal \u25a1 has no translational period (1974, Bull. Inst. Math. Appl. 10 gives the pentagonal version P1). de Bruijn (1981, Indagationes Mathematicae 84): every Penrose rhombus \u25a1 is generated from the pentagrid, giving an algebraic proof of the absence of translational periods and showing that the frequency ratio of thick to thin rhombi is exactly \u03c6 (irrational, hence ruling out periodicity).",
+        "C": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "D": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph)."
+      },
+      "option_motifs": {
+        "A": "bottleneck",
+        "B": "aperiodic_tiling",
+        "C": "convergence",
+        "D": "hub"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "wild_id|30|bottleneck",
+      "task": "wild_id",
+      "motif": "bottleneck",
+      "title": "Genetic Population Bottleneck",
+      "text": "A diverse ancestral population shrinks through a single narrow survival event to a tiny handful of founders, then expands back out into multiple distinct descendant lineages.",
+      "answer": "bottleneck"
+    },
+    {
+      "id": "wild_xv_thm|30|bottleneck",
+      "task": "wild_xv_thm",
+      "motif": "bottleneck",
+      "title": "Genetic Population Bottleneck",
+      "text": "A diverse ancestral population shrinks through a single narrow survival event to a tiny handful of founders, then expands back out into multiple distinct descendant lineages.",
+      "options": {
+        "A": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "B": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph).",
+        "C": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "D": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6."
+      },
+      "option_motifs": {
+        "A": "convergence",
+        "B": "hub",
+        "C": "bottleneck",
+        "D": "tiling"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|31|hub",
+      "task": "wild_id",
+      "motif": "hub",
+      "title": "Hub-and-Spoke Airline Network",
+      "text": "Regional towns have no direct flights between one another; every passenger traveling between any two spoke cities must connect through the single central hub airport.",
+      "answer": "hub"
+    },
+    {
+      "id": "wild_xv_thm|31|hub",
+      "task": "wild_xv_thm",
+      "motif": "hub",
+      "title": "Hub-and-Spoke Airline Network",
+      "text": "Regional towns have no direct flights between one another; every passenger traveling between any two spoke cities must connect through the single central hub airport.",
+      "options": {
+        "A": "For the \u25a1 group \\mathbb{Z}_n, an element k generates \\mathbb{Z}_n if and only if \\gcd(k,n)=1, so \\mathbb{Z}_n has exactly \\varphi(n) generators (Euler's totient function, Euler 1763; theorem in Gallian's Contemporary Abstract Algebra, Thm. 4.2 and its corollary). Systematic study of the star polygons \\{n/k\\} appears in Poinsot (1810). Musical example: in the 12-tone system, a step of 7 (a perfect fifth) because \\gcd(7,12)=1 traverses all twelve pitch classes and returns to the starting point\u2014the circle of fifths.",
+        "B": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "C": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "D": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph)."
+      },
+      "option_motifs": {
+        "A": "coprime_orbit",
+        "B": "pigeonhole",
+        "C": "bottleneck",
+        "D": "hub"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|32|hub",
+      "task": "wild_id",
+      "motif": "hub",
+      "title": "Central Switchboard Operator",
+      "text": "No household telephone line connects directly to another neighbor; every call in the village passes through the single central switchboard.",
+      "answer": "hub"
+    },
+    {
+      "id": "wild_xv_thm|32|hub",
+      "task": "wild_xv_thm",
+      "motif": "hub",
+      "title": "Central Switchboard Operator",
+      "text": "No household telephone line connects directly to another neighbor; every call in the village passes through the single central switchboard.",
+      "options": {
+        "A": "K\u00f6nig characterized bipartite graphs as follows: a graph is properly colorable with two colors (that is, bipartite) if and only if it contains no \u25a1 of odd length. Consequently, \u25a1 of even length admit a proper 2-coloring with the colors \u25a1 around the \u25a1, whereas \u25a1 of odd length do not; moreover, every connected bipartite graph (in particular, a path P_n) has a proper 2-coloring that is unique up to interchanging the two colors.",
+        "B": "Menger's theorem (1927): In an undirected graph, for two nonadjacent vertices u and v, the maximum number of internally vertex-disjoint u-v paths is equal to the minimum number of vertices that must be deleted from V\u2216{u,v} in order to separate u and v. Corollary: If u and v are connected and nonadjacent, then all paths between u and v \u25a1 if and only if this maximum number is 1.",
+        "C": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "D": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph)."
+      },
+      "option_motifs": {
+        "A": "alternation",
+        "B": "bottleneck",
+        "C": "pigeonhole",
+        "D": "hub"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|33|pigeonhole",
+      "task": "wild_id",
+      "motif": "pigeonhole",
+      "title": "Birthday / Birth-Month Guarantee",
+      "text": "In any room containing thirteen people, without asking a single person's birthday, you know for certain that at least two people were born in the same calendar month.",
+      "answer": "pigeonhole"
+    },
+    {
+      "id": "wild_xv_thm|33|pigeonhole",
+      "task": "wild_xv_thm",
+      "motif": "pigeonhole",
+      "title": "Birthday / Birth-Month Guarantee",
+      "text": "In any room containing thirteen people, without asking a single person's birthday, you know for certain that at least two people were born in the same calendar month.",
+      "options": {
+        "A": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "B": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph).",
+        "C": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "D": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1."
+      },
+      "option_motifs": {
+        "A": "diagonalization",
+        "B": "hub",
+        "C": "pigeonhole",
+        "D": "convergence"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|34|pigeonhole",
+      "task": "wild_id",
+      "motif": "pigeonhole",
+      "title": "Socks in a Dark Drawer",
+      "text": "A drawer holds black and white loose socks mixed together; pulling just three socks in complete darkness guarantees at least one matching pair.",
+      "answer": "pigeonhole"
+    },
+    {
+      "id": "wild_xv_thm|34|pigeonhole",
+      "task": "wild_xv_thm",
+      "motif": "pigeonhole",
+      "title": "Socks in a Dark Drawer",
+      "text": "A drawer holds black and white loose socks mixed together; pulling just three socks in complete darkness guarantees at least one matching pair.",
+      "options": {
+        "A": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "B": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "C": "A tree of diameter 2 is necessarily \\(K_{1,n}\\) (\\(n\\ge2\\)); moreover, among all trees on \\(n+1\\) vertices, \\(K_{1,n}\\) uniquely attains the minimum Wiener index \\(W(K_{1,n})=n^2\\) (Entringer\u2013Jackson\u2013Snyder 1976: among trees, the Wiener index is minimized by \\(K_{1,n}\\) and maximized by the path graph).",
+        "D": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger."
+      },
+      "option_motifs": {
+        "A": "diagonalization",
+        "B": "convergence",
+        "C": "hub",
+        "D": "pigeonhole"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "wild_id|35|contraction_fixed_point",
+      "task": "wild_id",
+      "motif": "contraction_fixed_point",
+      "title": "Map Placed Inside the Territory It Depicts",
+      "text": "Lay a smaller-scale printed map of France flat on the ground somewhere inside France; repeatedly mapping each ground point to its printed location shrinks every distance by a constant factor and converges to one unique point lying directly beneath its own dot.",
+      "answer": "contraction_fixed_point"
+    },
+    {
+      "id": "wild_xv_thm|35|contraction_fixed_point",
+      "task": "wild_xv_thm",
+      "motif": "contraction_fixed_point",
+      "title": "Map Placed Inside the Territory It Depicts",
+      "text": "Lay a smaller-scale printed map of France flat on the ground somewhere inside France; repeatedly mapping each ground point to its printed location shrinks every distance by a constant factor and converges to one unique point lying directly beneath its own dot.",
+      "options": {
+        "A": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "B": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "C": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "D": "Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area \u2014 proved by infinite \u25a1; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem)."
+      },
+      "option_motifs": {
+        "A": "convergence",
+        "B": "contraction_fixed_point",
+        "C": "recursion",
+        "D": "infinite_descent"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|36|contraction_fixed_point",
+      "task": "wild_id",
+      "motif": "contraction_fixed_point",
+      "title": "Repeated Cosine Key on a Calculator",
+      "text": "Enter any number in radians on a calculator and press the cosine button repeatedly: the displayed values oscillate closer and closer together until they lock permanently onto 0.739085...",
+      "answer": "contraction_fixed_point"
+    },
+    {
+      "id": "wild_xv_thm|36|contraction_fixed_point",
+      "task": "wild_xv_thm",
+      "motif": "contraction_fixed_point",
+      "title": "Repeated Cosine Key on a Calculator",
+      "text": "Enter any number in radians on a calculator and press the cosine button repeatedly: the displayed values oscillate closer and closer together until they lock permanently onto 0.739085...",
+      "options": {
+        "A": "Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\\binom{2n}{n}/(n+1) (Euler\u2013Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.",
+        "B": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area \u2014 proved by infinite \u25a1; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem)."
+      },
+      "option_motifs": {
+        "A": "recursion",
+        "B": "convergence",
+        "C": "contraction_fixed_point",
+        "D": "infinite_descent"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "wild_id|37|diagonalization",
+      "task": "wild_id",
+      "motif": "diagonalization",
+      "title": "Cantor's Unlisted Real Number Construction",
+      "text": "Given any numbered infinite list of decimal expansions, form a new decimal whose k-th digit differs from the k-th digit of the k-th listed number; by construction it cannot match any entry anywhere on the list.",
+      "answer": "diagonalization"
+    },
+    {
+      "id": "wild_xv_thm|37|diagonalization",
+      "task": "wild_xv_thm",
+      "motif": "diagonalization",
+      "title": "Cantor's Unlisted Real Number Construction",
+      "text": "Given any numbered infinite list of decimal expansions, form a new decimal whose k-th digit differs from the k-th digit of the k-th listed number; by construction it cannot match any entry anywhere on the list.",
+      "options": {
+        "A": "Kleene's Second \u25a1 Theorem (1938): for every total computable function f, there exists an index e such that \u03c6_e = \u03c6_{f(e)}; corollary: in any Turing-complete programming language with an acceptable numbering, there exists a program that \u25a1 (a \u25a1).",
+        "B": "Cantor's theorem (1891 \u25a1 proof, \u00dcber eine elementare Frage der Mannigfaltigkeitslehre): for every set X, there is no surjection from X onto its power set P(X); in particular, taking X=\\mathbb{N}, we get that P(\\mathbb{N}) \\cong \\{0,1\\}^{\\mathbb{N}} is uncountable (of cardinality continuum), which is precisely the \u25a1 proof that the real numbers are uncountable.",
+        "C": "Classic application (Erd\u0151s's favorite warm-up problem, instantly solved by the young P\u00f3sa over dinner): among any n+1 integers chosen from {1, ..., 2n}, one divides another. Proof: every integer can be written uniquely as 2^t m with m odd, and there are exactly n odd numbers in {1, ..., 2n}; hence there are only n possible odd parts. Choosing n+1 integers, two must have the same odd part, so their quotient is a power of 2, and therefore the smaller divides the larger.",
+        "D": "Fedorov's theorem (1891): There are exactly 17 plane crystallographic groups, counted up to \u25a1. Moreover, there are exactly three edge-to-edge \u25a1 of the plane by a single regular polygon: equilateral triangles, squares, and regular hexagons, because the interior angle at each vertex must divide 360\u00b0, and the interior angle of a regular n-gon, (n-2)\u00b7180\u00b0/n, divides 360\u00b0 only when n = 3, 4, 6."
+      },
+      "option_motifs": {
+        "A": "self_reference",
+        "B": "diagonalization",
+        "C": "pigeonhole",
+        "D": "tiling"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|38|infinite_descent",
+      "task": "wild_id",
+      "motif": "infinite_descent",
+      "title": "Classical Proof of Irrationality of sqrt(2)",
+      "text": "Assuming sqrt(2) equals a ratio of positive integers p/q forces both p and q to be even, yielding a strictly smaller positive integer pair (p/2)/(q/2) with the same property \u2014 an impossible unending descent among positive integers.",
+      "answer": "infinite_descent"
+    },
+    {
+      "id": "wild_xv_thm|38|infinite_descent",
+      "task": "wild_xv_thm",
+      "motif": "infinite_descent",
+      "title": "Classical Proof of Irrationality of sqrt(2)",
+      "text": "Assuming sqrt(2) equals a ratio of positive integers p/q forces both p and q to be even, yielding a strictly smaller positive integer pair (p/2)/(q/2) with the same property \u2014 an impossible unending descent among positive integers.",
+      "options": {
+        "A": "Cantor's \u25a1 closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] \u2286 [a_n, b_n] for every n, then \u22c2_{n\u22651}[a_n, b_n] is nonempty; if, in addition, b_n \u2212 a_n \u2192 0, then the intersection is exactly the singleton {\u03be}, where \u03be = sup_n a_n = inf_n b_n.",
+        "B": "Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area \u2014 proved by infinite \u25a1; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem).",
+        "C": "Banach \u25a1 theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133\u2013181): a \u25a1 mapping on a complete metric space has a unique \u25a1, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) \u2264 q^n/(1\u2212q)\u00b7d(x_1,x_0).",
+        "D": "A directed graph admits a vertex ordering in which every arc points from an earlier vertex to a later one if and only if it has no directed \u25a1 (the basic theorem). Hence the feedback arc set of the above layered graph is nonempty; moreover, after deleting e*, the whole graph has no directed \u25a1, so the minimum feedback arc set of the original graph has size exactly 1, and {e*} is a minimum feedback arc set."
+      },
+      "option_motifs": {
+        "A": "nesting",
+        "B": "infinite_descent",
+        "C": "contraction_fixed_point",
+        "D": "strange_loop"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "wild_id|39|projective_duality",
+      "task": "wild_id",
+      "motif": "projective_duality",
+      "title": "Points and Lines in the Projective Plane",
+      "text": "In the projective plane, two distinct points determine a unique line and two distinct lines meet at a unique point; exchanging the words 'point' and 'line' turns every valid theorem into another valid theorem, and exchanging them twice returns the original.",
+      "answer": "projective_duality"
+    },
+    {
+      "id": "wild_xv_thm|39|projective_duality",
+      "task": "wild_xv_thm",
+      "motif": "projective_duality",
+      "title": "Points and Lines in the Projective Plane",
+      "text": "In the projective plane, two distinct points determine a unique line and two distinct lines meet at a unique point; exchanging the words 'point' and 'line' turns every valid theorem into another valid theorem, and exchanging them twice returns the original.",
+      "options": {
+        "A": "Cayley\u2019s theorem: Every group G is \u25a1, via the left-translation map g \u21a6 \u03bb_g (where \u03bb_g(x)=gx), to a subgroup of the full \u25a1 group on G, \u25a1(G); equivalently, every abstract group is \u25a1 to some concrete \u25a1 group.",
+        "B": "Newman\u2019s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally \u25a1 is globally \u25a1; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach \u25a1 theorem (1922): every \u25a1 self-map of a complete metric space has a unique \u25a1, and the iterates from any initial value \u25a1 to that same \u25a1.",
+        "C": "The classical instance of the principle of \u25a1 is Pascal's theorem (proved in 1639 and published in 1640; for a hexagon inscribed in a conic, the three intersection points of opposite sides are collinear), whose \u25a1 counterpart is Brianchon's theorem (1806; for a hexagon circumscribed about a conic, the three lines joining opposite vertices are concurrent) \u2014 two theorems separated by more than 160 years are linked in one stroke by \u25a1.",
+        "D": "Post's \u25a1 theorem (1944): A is computable \u27fa A and \u0100 are both computably enumerable. Accordingly, the halting set K = {e : \u03c6_e(e)\u2193} is computably enumerable but not computable, so K\u0304 is not computably enumerable\u2014there do indeed exist sets that are \"\u25a1-enumerable but \u25a1-non-enumerable\"."
+      },
+      "option_motifs": {
+        "A": "isomorphism",
+        "B": "convergence",
+        "C": "projective_duality",
+        "D": "figure_ground"
+      },
+      "answer": "C"
+    }
+  ]
+}

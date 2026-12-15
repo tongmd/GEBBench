@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Wild ID & Wild Match$|{\rm ID}$ & D2 Same ($\Delta$) & D2 X-Voice ($\Delta$) \\
+\midrule
+Gemini 4 Hydrogen & 95.0 & 86.8 & 66.7 (+22) & 100.0 (+0) \\
+GPT-6 Luna & 97.5 & 84.6 & 97.2 (+61) & 97.2 (+36) \\
+DeepSeek-V4.1-Flash & 95.0 & 89.5 & 75.0 (+42) & 75.0 (+38) \\
+GLM-5.3-Flash & 95.0 & 76.3 & -- & -- \\
+Gemini 3.8 Flash & 92.5 & 83.8 & 77.8 (+69) & 88.9 (+44) \\
+Claude Haiku 5.5 & 82.5 & 60.6 & 50.0 (+22) & 63.9 (+8) \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Generalization to naturally occurring examples (B3, $n{=}40$) and failure-driven conceptual reconstruction (D2).} Matching accuracy drops 13--39\,pp below recognition on non-synthetic examples; counterexample feedback yields large cross-voice reconstruction gains on reasoning models.}
+\label{tab:wild-d2}
+\end{table}

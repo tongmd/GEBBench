@@ -8,6 +8,8 @@ authors:
     given-names: Tong
   - family-names: Shi
     given-names: Zhiyuan
+  - family-names: Hu
+    given-names: Junhao
   - family-names: Peng
     given-names: Yun
   - family-names: Xie
@@ -20,6 +22,8 @@ preferred-citation:
       given-names: Tong
     - family-names: Shi
       given-names: Zhiyuan
+    - family-names: Hu
+      given-names: Junhao
     - family-names: Peng
       given-names: Yun
     - family-names: Xie

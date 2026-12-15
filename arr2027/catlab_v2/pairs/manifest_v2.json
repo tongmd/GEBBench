@@ -1,0 +1,4568 @@
+{
+  "n_edges": 12,
+  "n_seeds": 12,
+  "pairs": [
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 0,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s0_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 1,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s1_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 2,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s2_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 3,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s3_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 6,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 4,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s4_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 7,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 5,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s5_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 8,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 6,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s6_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 7,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s7_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 8,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s8_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 9,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 9,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s9_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 10,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 10,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s10_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "sym_to_symbreak",
+      "seed": 11,
+      "src_motif": "symmetry",
+      "dst_motif": "symmetry_breaking",
+      "change": "exactly one of the mirrored correspondences is destroyed",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/sym_to_symbreak_s11_nuis.png",
+      "facts_base": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 0
+      },
+      "facts_img": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 1
+      },
+      "facts_twin": {
+        "n_nodes_per_side": 11,
+        "n_asymmetric_nodes": 0
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 0,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s0_nuis.png",
+      "facts_base": {
+        "n_nodes": 6,
+        "n_edges": 6,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 6,
+        "n_edges": 6,
+        "n_levels": 6,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 6,
+        "n_edges": 6,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 1,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s1_nuis.png",
+      "facts_base": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 7,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 2,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s2_nuis.png",
+      "facts_base": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 8,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 3,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s3_nuis.png",
+      "facts_base": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 9,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 4,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s4_nuis.png",
+      "facts_base": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 7,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 7,
+        "n_edges": 7,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 5,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s5_nuis.png",
+      "facts_base": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 8,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 8,
+        "n_edges": 8,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 6,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s6_nuis.png",
+      "facts_base": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 10,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 7,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s7_nuis.png",
+      "facts_base": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 11,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 8,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s8_nuis.png",
+      "facts_base": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 9,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 9,
+        "n_edges": 9,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 9,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s9_nuis.png",
+      "facts_base": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 10,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 10,
+        "n_edges": 10,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 10,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s10_nuis.png",
+      "facts_base": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 11,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 11,
+        "n_edges": 11,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "cycle_to_strangeloop",
+      "seed": 11,
+      "src_motif": "cycle",
+      "dst_motif": "strange_loop",
+      "change": "the flat ring is re-laid across levels, so following the arrows climbs a hierarchy and still returns to the start",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_strangeloop_s11_nuis.png",
+      "facts_base": {
+        "n_nodes": 12,
+        "n_edges": 12,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      },
+      "facts_img": {
+        "n_nodes": 12,
+        "n_edges": 12,
+        "n_levels": 12,
+        "consistent_level_assignment": false
+      },
+      "facts_twin": {
+        "n_nodes": 12,
+        "n_edges": 12,
+        "n_levels": 1,
+        "consistent_level_assignment": true
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 0,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s0_nuis.png",
+      "facts_base": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 3,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 1,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s1_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 2,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s2_nuis.png",
+      "facts_base": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 3,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 3,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s3_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 4,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s4_nuis.png",
+      "facts_base": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 3,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 5,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s5_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 6,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s6_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 7,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s7_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 8,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s8_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 9,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s9_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 10,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s10_nuis.png",
+      "facts_base": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 3,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 3,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "nesting_to_recursion",
+      "seed": 11,
+      "src_motif": "nesting",
+      "dst_motif": "recursion",
+      "change": "containment becomes generation: each part is replaced by smaller copies of the whole under one rule",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/nesting_to_recursion_s11_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 2,
+        "self_similar_rule": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 1,
+        "self_similar_rule": false
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 0,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s0_nuis.png",
+      "facts_base": {
+        "sequence": "SLSLSLSLSLSL",
+        "n_tiles": 12,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLL",
+        "n_tiles": 12,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSL",
+        "n_tiles": 12,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 1,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s1_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSL",
+        "n_tiles": 13,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLS",
+        "n_tiles": 13,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSL",
+        "n_tiles": 13,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 2,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s2_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLS",
+        "n_tiles": 14,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSL",
+        "n_tiles": 14,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSLS",
+        "n_tiles": 14,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 3,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s3_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSL",
+        "n_tiles": 15,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLS",
+        "n_tiles": 15,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSLSLS",
+        "n_tiles": 15,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 4,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s4_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 20,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLS",
+        "n_tiles": 20,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 20,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 5,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s5_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 21,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSL",
+        "n_tiles": 21,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 21,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 6,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s6_nuis.png",
+      "facts_base": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 22,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLL",
+        "n_tiles": 22,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 22,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 7,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s7_nuis.png",
+      "facts_base": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 23,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLLS",
+        "n_tiles": 23,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 23,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 8,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s8_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 24,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLLSL",
+        "n_tiles": 24,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 24,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 9,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s9_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 25,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLLSLL",
+        "n_tiles": 25,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 25,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 10,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s10_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 33,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLLSLLSLSLLSLL",
+        "n_tiles": 33,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 33,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "tiling_to_aperiodic",
+      "seed": 11,
+      "src_motif": "tiling",
+      "dst_motif": "aperiodic_tiling",
+      "change": "the same two tiles obey the same local rule but the translation period is destroyed",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/tiling_to_aperiodic_s11_nuis.png",
+      "facts_base": {
+        "sequence": "LSLSLSLSLSLSLSLSLSLSLSLSLSLSLSLSLS",
+        "n_tiles": 34,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_img": {
+        "sequence": "LSLLSLSLLSLLSLSLLSLSLLSLLSLSLLSLLS",
+        "n_tiles": 34,
+        "translation_period": null,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      },
+      "facts_twin": {
+        "sequence": "SLSLSLSLSLSLSLSLSLSLSLSLSLSLSLSLSL",
+        "n_tiles": 34,
+        "translation_period": 2,
+        "tile_alphabet": [
+          "L",
+          "S"
+        ]
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 0,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s0_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 4,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 4,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 4,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 1,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s1_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 5,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 5,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 5,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 2,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s2_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 6,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 6,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 6,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 3,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s3_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 4,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 4,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 4,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 4,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s4_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 5,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 5,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 5,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 5,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s5_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 6,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 6,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 6,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 6,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s6_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 7,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 7,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 7,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 7,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s7_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 8,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 8,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 8,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 8,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s8_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 7,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 7,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 7,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 9,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s9_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 8,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 8,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 8,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 10,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s10_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 9,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 9,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 9,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "iso_to_duality",
+      "seed": 11,
+      "src_motif": "isomorphism",
+      "dst_motif": "projective_duality",
+      "change": "a dictionary between two separate systems becomes an involutive role swap inside one system",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/iso_to_duality_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/iso_to_duality_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/iso_to_duality_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/iso_to_duality_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/iso_to_duality_s11_nuis.png",
+      "facts_base": {
+        "n_elements_per_class": 9,
+        "n_systems": 2,
+        "swap_is_involution": false
+      },
+      "facts_img": {
+        "n_elements_per_class": 9,
+        "n_systems": 1,
+        "swap_is_involution": true
+      },
+      "facts_twin": {
+        "n_elements_per_class": 9,
+        "n_systems": 2,
+        "swap_is_involution": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 0,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s0_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.66,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 1,
+        "shrink_ratio": 0.66,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.658,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 1,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s1_nuis.png",
+      "facts_base": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.634,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 6,
+        "branching_factor": 1,
+        "shrink_ratio": 0.634,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.638,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 2,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s2_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.664,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 1,
+        "shrink_ratio": 0.664,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.677,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 3,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s3_nuis.png",
+      "facts_base": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.638,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 6,
+        "branching_factor": 1,
+        "shrink_ratio": 0.638,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.651,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 4,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s4_nuis.png",
+      "facts_base": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.655,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 5,
+        "branching_factor": 1,
+        "shrink_ratio": 0.655,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 5,
+        "branching_factor": 2,
+        "shrink_ratio": 0.662,
+        "n_endpoints": 32,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 5,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s5_nuis.png",
+      "facts_base": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.61,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 6,
+        "branching_factor": 1,
+        "shrink_ratio": 0.61,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.635,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 6,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s6_nuis.png",
+      "facts_base": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.627,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 7,
+        "branching_factor": 1,
+        "shrink_ratio": 0.627,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.643,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 7,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s7_nuis.png",
+      "facts_base": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.652,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 7,
+        "branching_factor": 1,
+        "shrink_ratio": 0.652,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.675,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 8,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s8_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 2,
+        "shrink_ratio": 0.67,
+        "n_endpoints": 16,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 1,
+        "shrink_ratio": 0.67,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 2,
+        "shrink_ratio": 0.604,
+        "n_endpoints": 16,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 9,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s9_nuis.png",
+      "facts_base": {
+        "depth": 4,
+        "branching_factor": 2,
+        "shrink_ratio": 0.634,
+        "n_endpoints": 16,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 4,
+        "branching_factor": 1,
+        "shrink_ratio": 0.634,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 4,
+        "branching_factor": 2,
+        "shrink_ratio": 0.646,
+        "n_endpoints": 16,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 10,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s10_nuis.png",
+      "facts_base": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.641,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 7,
+        "branching_factor": 1,
+        "shrink_ratio": 0.641,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 7,
+        "branching_factor": 2,
+        "shrink_ratio": 0.619,
+        "n_endpoints": 128,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "recursion_to_contraction",
+      "seed": 11,
+      "src_motif": "recursion",
+      "dst_motif": "contraction_fixed_point",
+      "change": "branching stops: one rule is applied to its own output and the orbit selects a unique fixed point",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/recursion_to_contraction_s11_nuis.png",
+      "facts_base": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.67,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      },
+      "facts_img": {
+        "depth": 6,
+        "branching_factor": 1,
+        "shrink_ratio": 0.67,
+        "n_endpoints": 1,
+        "has_marked_fixed_point": true
+      },
+      "facts_twin": {
+        "depth": 6,
+        "branching_factor": 2,
+        "shrink_ratio": 0.615,
+        "n_endpoints": 64,
+        "has_marked_fixed_point": false
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 0,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s0_nuis.png",
+      "facts_base": {
+        "n_markers": 6,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 6,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 6,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 1,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s1_nuis.png",
+      "facts_base": {
+        "n_markers": 7,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 7,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 7,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 2,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s2_nuis.png",
+      "facts_base": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 8,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 3,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s3_nuis.png",
+      "facts_base": {
+        "n_markers": 9,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 9,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 9,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 4,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s4_nuis.png",
+      "facts_base": {
+        "n_markers": 6,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 6,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 6,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 5,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s5_nuis.png",
+      "facts_base": {
+        "n_markers": 7,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 7,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 7,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 6,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s6_nuis.png",
+      "facts_base": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 8,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 7,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s7_nuis.png",
+      "facts_base": {
+        "n_markers": 9,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 9,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 9,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 8,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s8_nuis.png",
+      "facts_base": {
+        "n_markers": 10,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 10,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 10,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 9,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s9_nuis.png",
+      "facts_base": {
+        "n_markers": 10,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 10,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 10,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 10,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s10_nuis.png",
+      "facts_base": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 8,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 8,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_mobius",
+      "seed": 11,
+      "src_motif": "cycle",
+      "dst_motif": "mobius",
+      "change": "a half-twist is introduced into the closed band so one lap flips orientation and two laps restore it",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_mobius_s11_nuis.png",
+      "facts_base": {
+        "n_markers": 12,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      },
+      "facts_img": {
+        "n_markers": 12,
+        "half_twists": 1,
+        "orientation_flips_per_lap": 1
+      },
+      "facts_twin": {
+        "n_markers": 12,
+        "half_twists": 0,
+        "orientation_flips_per_lap": 0
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 0,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s0_nuis.png",
+      "facts_base": {
+        "n_nodes": 7,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 7,
+        "stride": 2,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 7,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 1,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s1_nuis.png",
+      "facts_base": {
+        "n_nodes": 7,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 7,
+        "stride": 3,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 7,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 2,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s2_nuis.png",
+      "facts_base": {
+        "n_nodes": 8,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 8,
+        "stride": 3,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 8,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 3,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s3_nuis.png",
+      "facts_base": {
+        "n_nodes": 9,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 9,
+        "stride": 2,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 9,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 4,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s4_nuis.png",
+      "facts_base": {
+        "n_nodes": 9,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 9,
+        "stride": 4,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 9,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 5,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s5_nuis.png",
+      "facts_base": {
+        "n_nodes": 10,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 10,
+        "stride": 3,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 10,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 6,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s6_nuis.png",
+      "facts_base": {
+        "n_nodes": 11,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 11,
+        "stride": 3,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 11,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 7,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s7_nuis.png",
+      "facts_base": {
+        "n_nodes": 11,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 11,
+        "stride": 4,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 11,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 8,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s8_nuis.png",
+      "facts_base": {
+        "n_nodes": 12,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 12,
+        "stride": 5,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 12,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 9,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s9_nuis.png",
+      "facts_base": {
+        "n_nodes": 13,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 13,
+        "stride": 4,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 13,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 10,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s10_nuis.png",
+      "facts_base": {
+        "n_nodes": 13,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 13,
+        "stride": 5,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 13,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "cycle_to_coprime",
+      "seed": 11,
+      "src_motif": "cycle",
+      "dst_motif": "coprime_orbit",
+      "change": "the ring step stride changes from 1 to a coprime stride k > 1, turning the perimeter ring into a full-orbit star polygon",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/cycle_to_coprime_s11_nuis.png",
+      "facts_base": {
+        "n_nodes": 14,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_img": {
+        "n_nodes": 14,
+        "stride": 5,
+        "gcd": 1,
+        "full_orbit": true
+      },
+      "facts_twin": {
+        "n_nodes": 14,
+        "stride": 1,
+        "gcd": 1,
+        "full_orbit": true
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 0,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s0_nuis.png",
+      "facts_base": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 3,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 3
+      },
+      "facts_twin": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 1,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s1_nuis.png",
+      "facts_base": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 4,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 4
+      },
+      "facts_twin": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 2,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s2_nuis.png",
+      "facts_base": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 5,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 5
+      },
+      "facts_twin": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 3,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s3_nuis.png",
+      "facts_base": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 3,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 3
+      },
+      "facts_twin": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 4,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s4_nuis.png",
+      "facts_base": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 4,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 4
+      },
+      "facts_twin": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 5,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s5_nuis.png",
+      "facts_base": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 5,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 5
+      },
+      "facts_twin": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 6,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s6_nuis.png",
+      "facts_base": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 4,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 4
+      },
+      "facts_twin": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 7,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s7_nuis.png",
+      "facts_base": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 5,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 5
+      },
+      "facts_twin": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 8,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s8_nuis.png",
+      "facts_base": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 3,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 3
+      },
+      "facts_twin": {
+        "n_streams": 3,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 9,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s9_nuis.png",
+      "facts_base": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 4,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 4
+      },
+      "facts_twin": {
+        "n_streams": 4,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 10,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s10_nuis.png",
+      "facts_base": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 5,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 5
+      },
+      "facts_twin": {
+        "n_streams": 5,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "conv_to_bottleneck",
+      "seed": 11,
+      "src_motif": "convergence",
+      "dst_motif": "bottleneck",
+      "change": "instead of terminating at the single merge point, the streams pass through that single choke vertex and fan out again",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/conv_to_bottleneck_s11_nuis.png",
+      "facts_base": {
+        "n_streams": 6,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      },
+      "facts_img": {
+        "n_streams": 6,
+        "has_post_choke_fanout": true,
+        "choke_out_degree": 6
+      },
+      "facts_twin": {
+        "n_streams": 6,
+        "has_post_choke_fanout": false,
+        "choke_out_degree": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 0,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s0_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 3,
+        "is_star": false,
+        "intra_cluster_edges": 6
+      },
+      "facts_twin": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 1,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s1_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 4,
+        "is_star": false,
+        "intra_cluster_edges": 12
+      },
+      "facts_twin": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 2,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s2_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 5,
+        "is_star": false,
+        "intra_cluster_edges": 20
+      },
+      "facts_twin": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 3,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s3_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 3,
+        "is_star": false,
+        "intra_cluster_edges": 6
+      },
+      "facts_twin": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 4,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s4_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 4,
+        "is_star": false,
+        "intra_cluster_edges": 12
+      },
+      "facts_twin": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 5,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s5_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 5,
+        "is_star": false,
+        "intra_cluster_edges": 20
+      },
+      "facts_twin": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 6,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s6_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 6,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 6,
+        "is_star": false,
+        "intra_cluster_edges": 30
+      },
+      "facts_twin": {
+        "nodes_per_side": 6,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 7,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s7_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 4,
+        "is_star": false,
+        "intra_cluster_edges": 12
+      },
+      "facts_twin": {
+        "nodes_per_side": 4,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 8,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s8_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 5,
+        "is_star": false,
+        "intra_cluster_edges": 20
+      },
+      "facts_twin": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 9,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s9_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 6,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 6,
+        "is_star": false,
+        "intra_cluster_edges": 30
+      },
+      "facts_twin": {
+        "nodes_per_side": 6,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 10,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s10_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 3,
+        "is_star": false,
+        "intra_cluster_edges": 6
+      },
+      "facts_twin": {
+        "nodes_per_side": 3,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "hub_to_bottleneck",
+      "seed": 11,
+      "src_motif": "hub",
+      "dst_motif": "bottleneck",
+      "change": "the central star reorganizes into two internally connected clusters separated solely by one central cut vertex",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/hub_to_bottleneck_s11_nuis.png",
+      "facts_base": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      },
+      "facts_img": {
+        "nodes_per_side": 5,
+        "is_star": false,
+        "intra_cluster_edges": 20
+      },
+      "facts_twin": {
+        "nodes_per_side": 5,
+        "is_star": true,
+        "intra_cluster_edges": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 0,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s0_nuis.png",
+      "facts_base": {
+        "length": 18,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 18,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 3,
+        "n_beats": 3
+      },
+      "facts_twin": {
+        "length": 18,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 1,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s1_nuis.png",
+      "facts_base": {
+        "length": 24,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 24,
+        "n_waves": 2,
+        "p1": 3,
+        "p2": 4,
+        "n_beats": 2
+      },
+      "facts_twin": {
+        "length": 24,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 2,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s2_nuis.png",
+      "facts_base": {
+        "length": 20,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 20,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 5,
+        "n_beats": 2
+      },
+      "facts_twin": {
+        "length": 20,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 3,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s3_nuis.png",
+      "facts_base": {
+        "length": 30,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 30,
+        "n_waves": 2,
+        "p1": 3,
+        "p2": 5,
+        "n_beats": 2
+      },
+      "facts_twin": {
+        "length": 30,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 4,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s4_nuis.png",
+      "facts_base": {
+        "length": 24,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 24,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 3,
+        "n_beats": 4
+      },
+      "facts_twin": {
+        "length": 24,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 5,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s5_nuis.png",
+      "facts_base": {
+        "length": 36,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 36,
+        "n_waves": 2,
+        "p1": 3,
+        "p2": 4,
+        "n_beats": 3
+      },
+      "facts_twin": {
+        "length": 36,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 6,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s6_nuis.png",
+      "facts_base": {
+        "length": 30,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 30,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 5,
+        "n_beats": 3
+      },
+      "facts_twin": {
+        "length": 30,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 7,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s7_nuis.png",
+      "facts_base": {
+        "length": 15,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 15,
+        "n_waves": 2,
+        "p1": 3,
+        "p2": 5,
+        "n_beats": 1
+      },
+      "facts_twin": {
+        "length": 15,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 8,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s8_nuis.png",
+      "facts_base": {
+        "length": 20,
+        "n_waves": 1,
+        "p1": 4,
+        "p2": 4,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 20,
+        "n_waves": 2,
+        "p1": 4,
+        "p2": 5,
+        "n_beats": 1
+      },
+      "facts_twin": {
+        "length": 20,
+        "n_waves": 1,
+        "p1": 4,
+        "p2": 4,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 9,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s9_nuis.png",
+      "facts_base": {
+        "length": 14,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 14,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 7,
+        "n_beats": 1
+      },
+      "facts_twin": {
+        "length": 14,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 10,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s10_nuis.png",
+      "facts_base": {
+        "length": 21,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 21,
+        "n_waves": 2,
+        "p1": 3,
+        "p2": 7,
+        "n_beats": 1
+      },
+      "facts_twin": {
+        "length": 21,
+        "n_waves": 1,
+        "p1": 3,
+        "p2": 3,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "alt_to_interference",
+      "seed": 11,
+      "src_motif": "alternation",
+      "dst_motif": "interference",
+      "change": "a second periodic wave of coprime period is superposed, producing sparse coincidence beats at their least common multiple",
+      "reversible": true,
+      "base_png": "arr2027/catlab_v2/pairs/alt_to_interference_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/alt_to_interference_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/alt_to_interference_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/alt_to_interference_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/alt_to_interference_s11_nuis.png",
+      "facts_base": {
+        "length": 12,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      },
+      "facts_img": {
+        "length": 12,
+        "n_waves": 2,
+        "p1": 2,
+        "p2": 3,
+        "n_beats": 2
+      },
+      "facts_twin": {
+        "length": 12,
+        "n_waves": 1,
+        "p1": 2,
+        "p2": 2,
+        "n_beats": 0
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 0,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s0_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s0_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s0_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s0_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s0_nuis.png",
+      "facts_base": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 1,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s1_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s1_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s1_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s1_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s1_nuis.png",
+      "facts_base": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 2,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s2_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s2_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s2_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s2_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s2_nuis.png",
+      "facts_base": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 3,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s3_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s3_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s3_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s3_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s3_nuis.png",
+      "facts_base": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 4,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s4_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s4_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s4_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s4_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s4_nuis.png",
+      "facts_base": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 5,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s5_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s5_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s5_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s5_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s5_nuis.png",
+      "facts_base": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 6,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s6_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s6_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s6_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s6_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s6_nuis.png",
+      "facts_base": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 7,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s7_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s7_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s7_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s7_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s7_nuis.png",
+      "facts_base": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 8,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s8_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s8_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s8_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s8_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s8_nuis.png",
+      "facts_base": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 9,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s9_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s9_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s9_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s9_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s9_nuis.png",
+      "facts_base": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 5,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 10,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s10_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s10_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s10_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s10_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s10_nuis.png",
+      "facts_base": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 6,
+        "direct_self_loop": false
+      }
+    },
+    {
+      "edge": "strangeloop_to_selfref",
+      "seed": 11,
+      "src_motif": "strange_loop",
+      "dst_motif": "self_reference",
+      "change": "the multi-level staircase loop collapses into a single layer that directly points to and contains itself",
+      "reversible": false,
+      "base_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s11_base.png",
+      "img_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s11_img.png",
+      "ref_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s11_ref.png",
+      "inv_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s11_inv.png",
+      "nuis_png": "arr2027/catlab_v2/pairs/strangeloop_to_selfref_s11_nuis.png",
+      "facts_base": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      },
+      "facts_img": {
+        "n_levels": 1,
+        "direct_self_loop": true
+      },
+      "facts_twin": {
+        "n_levels": 4,
+        "direct_self_loop": false
+      }
+    }
+  ],
+  "compositions": [
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 0,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s0.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 1,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s1.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 2,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s2.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 3,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s3.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 4,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s4.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 5,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s5.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 6,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s6.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 7,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s7.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 8,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s8.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 9,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s9.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 10,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s10.png"
+    },
+    {
+      "chain_id": "nest_rec_con",
+      "seed": 11,
+      "e1": "nesting_to_recursion",
+      "e2": "recursion_to_contraction",
+      "m0": "nesting",
+      "m1": "recursion",
+      "m2": "contraction_fixed_point",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_nest_rec_con_s11.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 0,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s0.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 1,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s1.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 2,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s2.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 3,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s3.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 4,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s4.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 5,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s5.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 6,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s6.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 7,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s7.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 8,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s8.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 9,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s9.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 10,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s10.png"
+    },
+    {
+      "chain_id": "cyc_sl_sr",
+      "seed": 11,
+      "e1": "cycle_to_strangeloop",
+      "e2": "strangeloop_to_selfref",
+      "m0": "cycle",
+      "m1": "strange_loop",
+      "m2": "self_reference",
+      "comp_png": "arr2027/catlab_v2/pairs/comp_cyc_sl_sr_s11.png"
+    }
+  ]
+}

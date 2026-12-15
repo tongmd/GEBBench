@@ -1,0 +1,946 @@
+[
+  {
+    "blind_id": "B001",
+    "orig_id": "scene:scene_bowl_marble_trace:contraction_fixed_point",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "contraction_fixed_point",
+    "image": "motifs/contraction_fixed_point/scene_bowl_marble_trace.png"
+  },
+  {
+    "blind_id": "B002",
+    "orig_id": "scene:scene_jacquard_loom:diagonalization",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "diagonalization",
+    "image": "motifs/diagonalization/scene_jacquard_loom.png"
+  },
+  {
+    "blind_id": "B003",
+    "orig_id": "skel:mobius:skeleton_band",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "mobius",
+    "image": "motifs/mobius/skeleton_band.png"
+  },
+  {
+    "blind_id": "B004",
+    "orig_id": "scene:scene_silk_band:mobius",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "mobius",
+    "image": "motifs/mobius/scene_silk_band.png"
+  },
+  {
+    "blind_id": "B005",
+    "orig_id": "scene:scene_glass_jewel_window:coprime_orbit",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "coprime_orbit",
+    "image": "motifs/coprime_orbit/scene_glass_jewel_window.png"
+  },
+  {
+    "blind_id": "B006",
+    "orig_id": "scene:scene_snowshoe_pass:bottleneck",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "bottleneck",
+    "image": "motifs/bottleneck/scene_snowshoe_pass.png"
+  },
+  {
+    "blind_id": "B007",
+    "orig_id": "scene:scene_day_night_birds:figure_ground",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "figure_ground",
+    "image": "motifs/figure_ground/scene_day_night_birds.png"
+  },
+  {
+    "blind_id": "B008",
+    "orig_id": "skel:symmetry_breaking:skeleton_field_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "symmetry_breaking",
+    "image": "motifs/symmetry_breaking/skeleton_field_v3.png"
+  },
+  {
+    "blind_id": "B009",
+    "orig_id": "scene:scene_black_teacup:symmetry_breaking",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry_breaking",
+    "image": "motifs/symmetry_breaking/scene_black_teacup.png"
+  },
+  {
+    "blind_id": "B010",
+    "orig_id": "scene:scene_swallow_nests:pigeonhole",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "pigeonhole",
+    "image": "motifs/pigeonhole/scene_swallow_nests.png"
+  },
+  {
+    "blind_id": "B011",
+    "orig_id": "story:alternation_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "alternation",
+    "image": null
+  },
+  {
+    "blind_id": "B012",
+    "orig_id": "scene:scene_salt_ponds:projective_duality",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "projective_duality",
+    "image": "motifs/projective_duality/scene_salt_ponds.png"
+  },
+  {
+    "blind_id": "B013",
+    "orig_id": "scene:scene_pilgrim_temple:convergence",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "convergence",
+    "image": "motifs/convergence/scene_pilgrim_temple.png"
+  },
+  {
+    "blind_id": "B014",
+    "orig_id": "scene:scene_prayer_banners:braiding",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "braiding",
+    "image": "motifs/braiding/scene_prayer_banners.png"
+  },
+  {
+    "blind_id": "B015",
+    "orig_id": "story:symmetry_breaking_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "symmetry_breaking",
+    "image": null
+  },
+  {
+    "blind_id": "B016",
+    "orig_id": "scene:scene_reef_polyps:projective_duality",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "projective_duality",
+    "image": "motifs/projective_duality/scene_reef_polyps.png"
+  },
+  {
+    "blind_id": "B017",
+    "orig_id": "skel:spiral:skeleton_logspiral_v2",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "spiral",
+    "image": "motifs/spiral/skeleton_logspiral_v2.png"
+  },
+  {
+    "blind_id": "B018",
+    "orig_id": "story:bottleneck_en_s2",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "bottleneck",
+    "image": null
+  },
+  {
+    "blind_id": "B019",
+    "orig_id": "scene:scene_night_market_awning:alternation",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "alternation",
+    "image": "motifs/alternation/scene_night_market_awning.png"
+  },
+  {
+    "blind_id": "B020",
+    "orig_id": "scene:scene_tea_cups_woodblock:alternation",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "alternation",
+    "image": "motifs/alternation/scene_tea_cups_woodblock.png"
+  },
+  {
+    "blind_id": "B021",
+    "orig_id": "scene:scene_theater_arches:nesting",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "nesting",
+    "image": "motifs/nesting/scene_theater_arches.png"
+  },
+  {
+    "blind_id": "B022",
+    "orig_id": "story:nesting_en_s1",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "nesting",
+    "image": null
+  },
+  {
+    "blind_id": "B023",
+    "orig_id": "story:cycle_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "cycle",
+    "image": null
+  },
+  {
+    "blind_id": "B024",
+    "orig_id": "story:isomorphism_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "isomorphism",
+    "image": null
+  },
+  {
+    "blind_id": "B025",
+    "orig_id": "scene:scene_fiber_optic_long_exposure:recursion",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "recursion",
+    "image": "motifs/recursion/scene_fiber_optic_long_exposure.png"
+  },
+  {
+    "blind_id": "B026",
+    "orig_id": "story:figure_ground_en_s2",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "figure_ground",
+    "image": null
+  },
+  {
+    "blind_id": "B027",
+    "orig_id": "scene:scene_ouroboros:cycle",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "cycle",
+    "image": "motifs/cycle/scene_ouroboros.png"
+  },
+  {
+    "blind_id": "B028",
+    "orig_id": "skel:hub:skeleton_star_v2",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "hub",
+    "image": "motifs/hub/skeleton_star_v2.png"
+  },
+  {
+    "blind_id": "B029",
+    "orig_id": "story:diagonalization_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "diagonalization",
+    "image": null
+  },
+  {
+    "blind_id": "B030",
+    "orig_id": "scene:scene_leaf_veins_macro:recursion",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "recursion",
+    "image": "motifs/recursion/scene_leaf_veins_macro.png"
+  },
+  {
+    "blind_id": "B031",
+    "orig_id": "skel:cycle:skeleton_ring_v2",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "cycle",
+    "image": "motifs/cycle/skeleton_ring_v2.png"
+  },
+  {
+    "blind_id": "B032",
+    "orig_id": "scene:scene_papercut:figure_ground",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "figure_ground",
+    "image": "motifs/figure_ground/scene_papercut.png"
+  },
+  {
+    "blind_id": "B033",
+    "orig_id": "scene:scene_market_awning:self_reference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "self_reference",
+    "image": "motifs/self_reference/scene_market_awning.png"
+  },
+  {
+    "blind_id": "B034",
+    "orig_id": "scene:scene_droste_study:self_reference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "self_reference",
+    "image": "motifs/self_reference/scene_droste_study.png"
+  },
+  {
+    "blind_id": "B035",
+    "orig_id": "scene:scene_station_puddle:interference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "interference",
+    "image": "motifs/interference/scene_station_puddle.png"
+  },
+  {
+    "blind_id": "B036",
+    "orig_id": "scene:scene_bath_floor_mosaic:coprime_orbit",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "coprime_orbit",
+    "image": "motifs/coprime_orbit/scene_bath_floor_mosaic.png"
+  },
+  {
+    "blind_id": "B037",
+    "orig_id": "story:symmetry_en_s1",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "symmetry",
+    "image": null
+  },
+  {
+    "blind_id": "B038",
+    "orig_id": "scene:scene_promenade_assembly_aisle:isomorphism",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "isomorphism",
+    "image": "motifs/isomorphism/scene_promenade_assembly_aisle.png"
+  },
+  {
+    "blind_id": "B039",
+    "orig_id": "scene:scene_market_arcade:bottleneck",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "bottleneck",
+    "image": "motifs/bottleneck/scene_market_arcade.png"
+  },
+  {
+    "blind_id": "B040",
+    "orig_id": "story:strange_loop_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "strange_loop",
+    "image": null
+  },
+  {
+    "blind_id": "B041",
+    "orig_id": "skel:infinite_descent:skeleton_staircase",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "infinite_descent",
+    "image": "motifs/infinite_descent/skeleton_staircase.png"
+  },
+  {
+    "blind_id": "B042",
+    "orig_id": "story:pigeonhole_en_s1",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "pigeonhole",
+    "image": null
+  },
+  {
+    "blind_id": "B043",
+    "orig_id": "story:contraction_fixed_point_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "contraction_fixed_point",
+    "image": null
+  },
+  {
+    "blind_id": "B044",
+    "orig_id": "scene:scene_typhoon:spiral",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "spiral",
+    "image": "motifs/spiral/scene_typhoon.png"
+  },
+  {
+    "blind_id": "B045",
+    "orig_id": "skel:aperiodic_tiling:skeleton_penrose",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "aperiodic_tiling",
+    "image": "motifs/aperiodic_tiling/skeleton_penrose.png"
+  },
+  {
+    "blind_id": "B046",
+    "orig_id": "scene:scene_interchange:braiding",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "braiding",
+    "image": "motifs/braiding/scene_interchange.png"
+  },
+  {
+    "blind_id": "B047",
+    "orig_id": "story:self_reference_en_s2",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "self_reference",
+    "image": null
+  },
+  {
+    "blind_id": "B048",
+    "orig_id": "scene:scene_firework:hub",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "hub",
+    "image": "motifs/hub/scene_firework.png"
+  },
+  {
+    "blind_id": "B049",
+    "orig_id": "scene:scene_penrose_floor:aperiodic_tiling",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "aperiodic_tiling",
+    "image": "motifs/aperiodic_tiling/scene_penrose_floor.png"
+  },
+  {
+    "blind_id": "B050",
+    "orig_id": "skel:strange_loop:skeleton_ladder_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "strange_loop",
+    "image": "motifs/strange_loop/skeleton_ladder_v3.png"
+  },
+  {
+    "blind_id": "B051",
+    "orig_id": "story:coprime_orbit_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "coprime_orbit",
+    "image": null
+  },
+  {
+    "blind_id": "B052",
+    "orig_id": "scene:scene_open_crates:nesting",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "nesting",
+    "image": "motifs/nesting/scene_open_crates.png"
+  },
+  {
+    "blind_id": "B053",
+    "orig_id": "scene:scene_nesting_dolls:infinite_descent",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "infinite_descent",
+    "image": "motifs/infinite_descent/scene_nesting_dolls.png"
+  },
+  {
+    "blind_id": "B054",
+    "orig_id": "scene:scene_salt_pan_anomaly:symmetry_breaking",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry_breaking",
+    "image": "motifs/symmetry_breaking/scene_salt_pan_anomaly.png"
+  },
+  {
+    "blind_id": "B055",
+    "orig_id": "scene:scene_lightning_rod:convergence",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "convergence",
+    "image": "motifs/convergence/scene_lightning_rod.png"
+  },
+  {
+    "blind_id": "B056",
+    "orig_id": "scene:scene_vineyard_road:spiral",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "spiral",
+    "image": "motifs/spiral/scene_vineyard_road.png"
+  },
+  {
+    "blind_id": "B057",
+    "orig_id": "scene:scene_stained_glass_lead:projective_duality",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "projective_duality",
+    "image": "motifs/projective_duality/scene_stained_glass_lead.png"
+  },
+  {
+    "blind_id": "B058",
+    "orig_id": "scene:scene_ice_fishing_holes:nesting",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "nesting",
+    "image": "motifs/nesting/scene_ice_fishing_holes.png"
+  },
+  {
+    "blind_id": "B059",
+    "orig_id": "skel:pigeonhole:skeleton_boxes",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "pigeonhole",
+    "image": "motifs/pigeonhole/skeleton_boxes.png"
+  },
+  {
+    "blind_id": "B060",
+    "orig_id": "scene:scene_impossible_stairs:strange_loop",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "strange_loop",
+    "image": "motifs/strange_loop/scene_impossible_stairs.png"
+  },
+  {
+    "blind_id": "B061",
+    "orig_id": "scene:scene_vineyard_village:isomorphism",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "isomorphism",
+    "image": "motifs/isomorphism/scene_vineyard_village.png"
+  },
+  {
+    "blind_id": "B062",
+    "orig_id": "story:braiding_en_s2",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "braiding",
+    "image": null
+  },
+  {
+    "blind_id": "B063",
+    "orig_id": "story:mobius_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "mobius",
+    "image": null
+  },
+  {
+    "blind_id": "B064",
+    "orig_id": "scene:scene_reading_cubbies:tiling",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "tiling",
+    "image": "motifs/tiling/scene_reading_cubbies.png"
+  },
+  {
+    "blind_id": "B065",
+    "orig_id": "scene:scene_rice_paddy_pools:infinite_descent",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "infinite_descent",
+    "image": "motifs/infinite_descent/scene_rice_paddy_pools.png"
+  },
+  {
+    "blind_id": "B066",
+    "orig_id": "story:tiling_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "tiling",
+    "image": null
+  },
+  {
+    "blind_id": "B067",
+    "orig_id": "scene:scene_porcelain_teacups:infinite_descent",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "infinite_descent",
+    "image": "motifs/infinite_descent/scene_porcelain_teacups.png"
+  },
+  {
+    "blind_id": "B068",
+    "orig_id": "scene:scene_wool_scarf:mobius",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "mobius",
+    "image": "motifs/mobius/scene_wool_scarf.png"
+  },
+  {
+    "blind_id": "B069",
+    "orig_id": "skel:figure_ground:skeleton_tessellation",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "figure_ground",
+    "image": "motifs/figure_ground/skeleton_tessellation.png"
+  },
+  {
+    "blind_id": "B070",
+    "orig_id": "skel:projective_duality:skeleton_quadrangle",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "projective_duality",
+    "image": "motifs/projective_duality/skeleton_quadrangle.png"
+  },
+  {
+    "blind_id": "B071",
+    "orig_id": "scene:scene_canal_fields:symmetry",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry",
+    "image": "motifs/symmetry/scene_canal_fields.png"
+  },
+  {
+    "blind_id": "B072",
+    "orig_id": "scene:scene_orchard_crate_harvest:pigeonhole",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "pigeonhole",
+    "image": "motifs/pigeonhole/scene_orchard_crate_harvest.png"
+  },
+  {
+    "blind_id": "B073",
+    "orig_id": "scene:scene_mountain_stepping_stones:alternation",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "alternation",
+    "image": "motifs/alternation/scene_mountain_stepping_stones.png"
+  },
+  {
+    "blind_id": "B074",
+    "orig_id": "skel:symmetry:skeleton_mirror",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "symmetry",
+    "image": "motifs/symmetry/skeleton_mirror.png"
+  },
+  {
+    "blind_id": "B075",
+    "orig_id": "scene:scene_ceiling_fan:hub",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "hub",
+    "image": "motifs/hub/scene_ceiling_fan.png"
+  },
+  {
+    "blind_id": "B076",
+    "orig_id": "skel:recursion:skeleton_tree_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "recursion",
+    "image": "motifs/recursion/skeleton_tree_v3.png"
+  },
+  {
+    "blind_id": "B077",
+    "orig_id": "skel:alternation:skeleton_chain_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "alternation",
+    "image": "motifs/alternation/skeleton_chain_v3.png"
+  },
+  {
+    "blind_id": "B078",
+    "orig_id": "scene:scene_fruit_crates:tiling",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "tiling",
+    "image": "motifs/tiling/scene_fruit_crates.png"
+  },
+  {
+    "blind_id": "B079",
+    "orig_id": "scene:scene_fish_racks:figure_ground",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "figure_ground",
+    "image": "motifs/figure_ground/scene_fish_racks.png"
+  },
+  {
+    "blind_id": "B080",
+    "orig_id": "scene:scene_alpine_lake:symmetry",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry",
+    "image": "motifs/symmetry/scene_alpine_lake.png"
+  },
+  {
+    "blind_id": "B081",
+    "orig_id": "story:aperiodic_tiling_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "aperiodic_tiling",
+    "image": null
+  },
+  {
+    "blind_id": "B082",
+    "orig_id": "story:projective_duality_en_s1",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "projective_duality",
+    "image": null
+  },
+  {
+    "blind_id": "B083",
+    "orig_id": "scene:scene_ram_horn:spiral",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "spiral",
+    "image": "motifs/spiral/scene_ram_horn.png"
+  },
+  {
+    "blind_id": "B084",
+    "orig_id": "scene:scene_drawing_hands:strange_loop",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "strange_loop",
+    "image": "motifs/strange_loop/scene_drawing_hands.png"
+  },
+  {
+    "blind_id": "B085",
+    "orig_id": "scene:scene_greenhouse_pane:self_reference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "self_reference",
+    "image": "motifs/self_reference/scene_greenhouse_pane.png"
+  },
+  {
+    "blind_id": "B086",
+    "orig_id": "scene:scene_opera_stage:symmetry",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry",
+    "image": "motifs/symmetry/scene_opera_stage.png"
+  },
+  {
+    "blind_id": "B087",
+    "orig_id": "skel:coprime_orbit:skeleton_star",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "coprime_orbit",
+    "image": "motifs/coprime_orbit/skeleton_star.png"
+  },
+  {
+    "blind_id": "B088",
+    "orig_id": "story:interference_en_s4",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "interference",
+    "image": null
+  },
+  {
+    "blind_id": "B089",
+    "orig_id": "scene:scene_banquet_red_sash:coprime_orbit",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "coprime_orbit",
+    "image": "motifs/coprime_orbit/scene_banquet_red_sash.png"
+  },
+  {
+    "blind_id": "B090",
+    "orig_id": "skel:self_reference:skeleton_frames",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "self_reference",
+    "image": "motifs/self_reference/skeleton_frames.png"
+  },
+  {
+    "blind_id": "B091",
+    "orig_id": "scene:scene_ski_lodge:convergence",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "convergence",
+    "image": "motifs/convergence/scene_ski_lodge.png"
+  },
+  {
+    "blind_id": "B092",
+    "orig_id": "scene:scene_mangrove_culvert:bottleneck",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "bottleneck",
+    "image": "motifs/bottleneck/scene_mangrove_culvert.png"
+  },
+  {
+    "blind_id": "B093",
+    "orig_id": "scene:scene_salt_pans:tiling",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "tiling",
+    "image": "motifs/tiling/scene_salt_pans.png"
+  },
+  {
+    "blind_id": "B094",
+    "orig_id": "story:recursion_en_s1",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "recursion",
+    "image": null
+  },
+  {
+    "blind_id": "B095",
+    "orig_id": "skel:contraction_fixed_point:skeleton_cobweb",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "contraction_fixed_point",
+    "image": "motifs/contraction_fixed_point/skeleton_cobweb.png"
+  },
+  {
+    "blind_id": "B096",
+    "orig_id": "scene:scene_silk_ribbons:braiding",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "braiding",
+    "image": "motifs/braiding/scene_silk_ribbons.png"
+  },
+  {
+    "blind_id": "B097",
+    "orig_id": "story:hub_en_s2",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "hub",
+    "image": null
+  },
+  {
+    "blind_id": "B098",
+    "orig_id": "scene:scene_lightning:recursion",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "recursion",
+    "image": "motifs/recursion/scene_lightning.png"
+  },
+  {
+    "blind_id": "B099",
+    "orig_id": "scene:scene_boardwalk:mobius",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "mobius",
+    "image": "motifs/mobius/scene_boardwalk.png"
+  },
+  {
+    "blind_id": "B100",
+    "orig_id": "scene:scene_glasshouse_bench:strange_loop",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "strange_loop",
+    "image": "motifs/strange_loop/scene_glasshouse_bench.png"
+  },
+  {
+    "blind_id": "B101",
+    "orig_id": "story:spiral_en_s0",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "spiral",
+    "image": null
+  },
+  {
+    "blind_id": "B102",
+    "orig_id": "scene:scene_raked_sand_pebble:contraction_fixed_point",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "contraction_fixed_point",
+    "image": "motifs/contraction_fixed_point/scene_raked_sand_pebble.png"
+  },
+  {
+    "blind_id": "B103",
+    "orig_id": "skel:tiling:skeleton_honeycomb_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "tiling",
+    "image": "motifs/tiling/skeleton_honeycomb_v3.png"
+  },
+  {
+    "blind_id": "B104",
+    "orig_id": "story:convergence_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "convergence",
+    "image": null
+  },
+  {
+    "blind_id": "B105",
+    "orig_id": "scene:scene_pollen_bees:cycle",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "cycle",
+    "image": "motifs/cycle/scene_pollen_bees.png"
+  },
+  {
+    "blind_id": "B106",
+    "orig_id": "scene:scene_rice_paddy:interference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "interference",
+    "image": "motifs/interference/scene_rice_paddy.png"
+  },
+  {
+    "blind_id": "B107",
+    "orig_id": "scene:scene_monastery_candles:diagonalization",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "diagonalization",
+    "image": "motifs/diagonalization/scene_monastery_candles.png"
+  },
+  {
+    "blind_id": "B108",
+    "orig_id": "scene:scene_cave_rail_yard:isomorphism",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "isomorphism",
+    "image": "motifs/isomorphism/scene_cave_rail_yard.png"
+  },
+  {
+    "blind_id": "B109",
+    "orig_id": "scene:scene_parking_bays:diagonalization",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "diagonalization",
+    "image": "motifs/diagonalization/scene_parking_bays.png"
+  },
+  {
+    "blind_id": "B110",
+    "orig_id": "scene:scene_mooring_bollard:hub",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "hub",
+    "image": "motifs/hub/scene_mooring_bollard.png"
+  },
+  {
+    "blind_id": "B111",
+    "orig_id": "skel:bottleneck:skeleton_dumbbell",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "bottleneck",
+    "image": "motifs/bottleneck/skeleton_dumbbell.png"
+  },
+  {
+    "blind_id": "B112",
+    "orig_id": "story:infinite_descent_en_s3",
+    "task": "story2motif",
+    "voice": "story",
+    "intended_motif": "infinite_descent",
+    "image": null
+  },
+  {
+    "blind_id": "B113",
+    "orig_id": "scene:scene_oak_year:cycle",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "cycle",
+    "image": "motifs/cycle/scene_oak_year.png"
+  },
+  {
+    "blind_id": "B114",
+    "orig_id": "scene:scene_tram_depot_bays:pigeonhole",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "pigeonhole",
+    "image": "motifs/pigeonhole/scene_tram_depot_bays.png"
+  },
+  {
+    "blind_id": "B115",
+    "orig_id": "scene:scene_you_are_here:contraction_fixed_point",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "contraction_fixed_point",
+    "image": "motifs/contraction_fixed_point/scene_you_are_here.png"
+  },
+  {
+    "blind_id": "B116",
+    "orig_id": "scene:scene_red_beach_umbrella:symmetry_breaking",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "symmetry_breaking",
+    "image": "motifs/symmetry_breaking/scene_red_beach_umbrella.png"
+  },
+  {
+    "blind_id": "B117",
+    "orig_id": "scene:scene_salt_pan:interference",
+    "task": "scene2motif",
+    "voice": "scene",
+    "intended_motif": "interference",
+    "image": "motifs/interference/scene_salt_pan.png"
+  },
+  {
+    "blind_id": "B118",
+    "orig_id": "skel:braiding:skeleton_weave_v3",
+    "task": "skeleton2motif",
+    "voice": "skeleton",
+    "intended_motif": "braiding",
+    "image": "motifs/braiding/skeleton_weave_v3.png"
+  }
+]
