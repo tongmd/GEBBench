@@ -4,160 +4,165 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GEB-Bench — How do we understand the world?</title>
-<meta name="description" content="GEB-Bench asks whether AI can recognize, transfer and transform abstract structures across scenes, stories, graphs and mathematics. Inspired by Gödel, Escher, Bach.">
+<meta name="description" content="GEB-Bench asks whether AI can recognize, wield as cognitive tools, transport and reconstruct abstract structures across scenes, stories, graphs and mathematics. Inspired by Gödel, Escher, Bach.">
 <meta property="og:title" content="GEB-Bench — How do we understand the world?">
-<meta property="og:description" content="From experience to abstraction, and from abstraction to new worlds. A benchmark of structural understanding across four voices.">
-<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png?v=brain-e320cbfd">
-<link rel="shortcut icon" href="images/favicon.ico?v=brain-e320cbfd">
+<meta property="og:description" content="From experience to abstraction, and from abstraction to new worlds. A benchmark of structural understanding, cognitive tools, and categorical computation across four voices.">
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png?rev=brain-e320cbfd">
+<link rel="shortcut icon" href="images/favicon.ico?rev=brain-e320cbfd">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
-  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
 <style>
-  :root { --ink:#1c1c1c; --paper:#faf8f4; --line:#e3ded4; --accent:#b3402a;
-          --dim:#7a756b; --code-bg:#f1ede4; --card:#fffdf9; }
+  :root { --ink:#18181b; --paper:#ffffff; --line:#e6e4df; --accent:#8c1515;
+          --accent-soft:#fbf4f3; --dim:#57534e; --code-bg:#faf9f6; --card:#faf9f6;
+          --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+          --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+          --mono:"SF Mono",Menlo,Consolas,monospace; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--paper); color:var(--ink);
-         font:16px/1.65 Georgia,"Times New Roman",serif; }
-  .wrap { max-width:940px; margin:0 auto; padding:0 24px 96px; }
-  header { padding:60px 0 30px; border-bottom:1px solid var(--line); }
-  .eyebrow { font:12px/1.5 Menlo,monospace; text-transform:uppercase;
-             letter-spacing:2px; color:var(--accent); margin:0 0 13px; }
-  .hero-title { font-size:clamp(38px,6.5vw,62px); line-height:1.08;
-                max-width:850px; letter-spacing:-1.7px; margin:0 0 15px; }
-  .project-title { font-size:21px; margin:0 0 14px; font-weight:normal; }
-  .project-title b { color:var(--accent); }
-  .hero-lead { font-size:20px; line-height:1.55; max-width:760px; margin:22px 0 14px; }
-  .nav { display:flex; flex-wrap:wrap; gap:8px 20px; padding:17px 0;
-         border-bottom:1px solid var(--line); font:12px/1.5 Menlo,monospace; }
-  .nav a { color:var(--ink); text-decoration:none; }
-  .nav a:hover,.nav a:focus-visible { color:var(--accent); text-decoration:underline; }
-  .hero-visual { margin:30px 0 16px; }
-  .triptych { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.63fr) minmax(0,1fr);
-              align-items:center; gap:13px; }
+         font:17px/1.68 var(--serif); -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 24px 72px; }
+  header { padding:36px 0 24px; border-bottom:1px solid var(--line); text-align:center; }
+  .hero-title { font-size:clamp(1.9rem,3.6vw,2.45rem); line-height:1.2; font-weight:400;
+                max-width:820px; letter-spacing:-.018em; margin:0 auto 10px; }
+  .hero-break { display:none; }
+  .project-title { font-size:1.05rem; margin:0 auto 8px; font-weight:400; color:var(--dim); }
+  .project-title b { color:var(--ink); font-weight:600; }
+  .tagline { font-size:1.02rem; font-style:italic; color:var(--dim); margin:0 auto 12px; }
+  .authors { font-size:1.02rem; margin:0 0 6px; }
+  .authors a { color:var(--accent); text-decoration:none;
+               border-bottom:1px solid rgba(140,21,21,.28); }
+  .authors a:hover { border-bottom-color:var(--accent); }
+  .authors sup { color:var(--dim); font-size:11px; }
+  .affil { font-size:.88rem; color:var(--dim); margin:0 auto 16px; max-width:860px; line-height:1.5; }
+  .affil sup { color:var(--dim); font-size:11px; }
+  .affil span { display:inline-block; margin:0 8px; }
+  .badges { display:flex; flex-wrap:wrap; justify-content:center; gap:9px; margin:0 0 18px; }
+  .badges a { display:inline-flex; align-items:center; gap:6px; text-decoration:none;
+              font:500 13.5px/1 var(--sans); letter-spacing:.01em;
+              color:var(--ink); background:#fafafa; border:1px solid #d9dce1;
+              border-radius:3px; padding:7px 13px; transition:border-color .15s,background-color .15s; }
+  .badges a:hover { border-color:#9ca3af; background:#f2f3f5; color:var(--ink); }
+  .badges a[href="#leaderboard"] { background:#fcf4f2; border-color:#dcb9b6; color:var(--accent); font-weight:600; }
+  .badges a[href="#leaderboard"]:hover { background:#f8e9e6; border-color:var(--accent); }
+  .hero-lead { font-size:1.05rem; line-height:1.6; max-width:740px; margin:18px auto 10px; text-align:left; }
+  .intro { max-width:740px; margin:0 auto 12px; text-align:left; font-size:16px; color:var(--dim); }
+  .hero-visual { margin:20px auto 0; max-width:840px; }
+  .triptych { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.58fr) minmax(0,1fr);
+              align-items:center; gap:12px; }
   .triptych figure { margin:0; min-width:0; }
-  .triptych img { width:100%; aspect-ratio:1; object-fit:cover; }
-  .triptych .latent img { object-fit:contain; background:var(--card); border-style:dashed; }
+  .triptych img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px; }
+  .triptych .latent img { object-fit:contain; background:#fff; border:1px dashed var(--line); }
   .triptych .latent figcaption { color:var(--accent); }
-  .triptych figcaption { font:12px/1.5 Menlo,monospace; }
-  .hero-visual > figcaption { font-size:14px; padding:14px 0 0; }
-  .essay { max-width:790px; }
+  .triptych figcaption { font:12px/1.4 var(--sans); color:var(--dim); margin-top:6px; }
+  .hero-visual > figcaption { font:13.5px/1.5 var(--sans); color:var(--dim); padding:10px 0 0; }
+
+  .essay { max-width:820px; }
   .essay p { margin:13px 0; }
-  .insight { font-size:23px; line-height:1.4; padding:14px 0 14px 20px;
+  .insight { font-size:22px; line-height:1.42; padding:14px 0 14px 20px;
              border-left:3px solid var(--accent); margin:23px 0; }
   .concept-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
                    gap:12px; margin:25px 0; }
   .concept-card { background:var(--card); border:1px solid var(--line);
                   padding:16px; border-radius:8px; min-width:0; }
-  .concept-card .step { color:var(--accent); font:11px/1.4 Menlo,monospace;
+  .concept-card .step { color:var(--accent); font:11px/1.4 var(--mono);
                        text-transform:uppercase; letter-spacing:1px; }
   .concept-card h3 { margin:8px 0 6px; font-size:18px; line-height:1.3; }
   .concept-card p { font-size:14px; margin:5px 0; line-height:1.55; }
   .concept-card .symbol { display:block; font:23px/1.35 Georgia,serif; margin:12px 0; color:var(--accent); }
+  .concept-card .jump { display:inline-block; margin-top:6px; font:12.5px/1.4 var(--sans);
+                        color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(140,21,21,.28); }
+  .concept-card .jump:hover { border-bottom-color:var(--accent); }
+
   .discovery-loop { background:var(--card); border:1px solid var(--line);
                     border-radius:8px; padding:20px; margin:24px 0; }
   .loop-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
   .loop-stage { position:relative; min-width:0; padding:14px 10px;
-                border:1px solid var(--line); border-radius:6px; text-align:center; }
+                border:1px solid var(--line); border-radius:6px; text-align:center; background:#fff; }
   .loop-stage:not(:last-child)::after { content:"→"; position:absolute; right:-13px;
                      top:50%; transform:translateY(-50%); color:var(--accent); font-size:16px; }
   .loop-stage b { display:block; font-size:16px; }
   .loop-stage span { display:block; color:var(--dim); font-size:12px; line-height:1.5; margin-top:4px; }
   .loop-return { margin-top:15px; padding:11px 12px 0; border-top:1px dashed var(--accent);
-                 text-align:center; color:var(--accent); font-size:13px; }
-  .test-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0; }
+                 text-align:center; color:var(--accent); font-size:13.5px; }
+
+  .test-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:22px 0; }
   .test { padding:16px; border:1px solid var(--line); border-radius:8px; background:var(--card); }
-  .test h3 { margin:0 0 8px; font-size:19px; }
-  .test p { margin:6px 0; font-size:14px; }
+  .test h3 { margin:0 0 7px; font-size:18px; }
+  .test p { margin:6px 0; font-size:14px; line-height:1.52; }
   .test .question { font-style:italic; color:var(--accent); }
-  .read-more { margin:20px 0 28px; border:1px solid var(--line); border-radius:8px; padding:12px 15px; }
+
+  .read-more { margin:20px 0 24px; border:1px solid var(--line); border-radius:8px; padding:12px 15px; }
   .read-more summary { cursor:pointer; font-size:15px; font-weight:bold; }
   .read-more[open] summary { margin-bottom:14px; }
   .implication { margin:24px 0; padding:18px 22px; border:1px solid var(--line); background:var(--card); border-radius:8px; }
   .implication p { margin:8px 0; }
-  .vision { margin-top:60px; border-top:1px solid var(--line); padding-top:8px; }
+  .vision { margin-top:56px; border-top:1px solid var(--line); padding-top:8px; }
   .vision .insight { margin-bottom:0; }
-  @media (max-width:680px) {
-    .wrap { padding:0 18px 55px; }
-    header { padding-top:40px; }
-    .hero-title { letter-spacing:-.8px; }
-    .triptych { grid-template-columns:1fr 1fr; gap:10px; }
-    .triptych .latent { grid-column:1 / -1; grid-row:2; max-width:170px; justify-self:center; }
-    .concept-strip,.test-grid { grid-template-columns:1fr; }
-    .loop-grid { grid-template-columns:1fr; gap:14px; }
-    .loop-stage:not(:last-child)::after { content:"↓"; left:50%; right:auto; top:auto;
-                        bottom:-18px; transform:translateX(-50%); }
-    .nav { gap:8px 13px; }
-    .hero-lead { font-size:18px; }
-    .insight { font-size:20px; }
-  }
-  h1 { font-size:44px; margin:0 0 8px; letter-spacing:-0.5px; }
-  h1 .geb { color:var(--accent); }
-  .tagline { font-size:20px; font-style:italic; color:var(--dim); margin:0 0 16px; }
-  .authors { font-size:15.5px; margin:0 0 4px; }
-  .authors a { color:var(--ink); text-decoration:none;
-               border-bottom:1px solid var(--line); }
-  .authors a:hover { color:var(--accent); border-bottom-color:var(--accent); }
-  .authors sup { color:var(--accent); font-size:11px; }
-  .affil { font-size:13.5px; color:var(--dim); margin:0 0 18px; }
-  .affil sup { color:var(--accent); font-size:11px; }
-  .badges { display:flex; flex-wrap:wrap; gap:9px; margin:0 0 22px; }
-  .badges a { display:inline-flex; align-items:center; gap:6px; text-decoration:none;
-              font:13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-              color:var(--ink); background:var(--card); border:1px solid var(--line);
-              border-radius:6px; padding:8px 13px; transition:border-color .15s,color .15s; }
-  .badges a:hover { border-color:var(--accent); color:var(--accent); }
-  .badges a .bk { font-weight:600; color:var(--accent); }
-  .intro { max-width:780px; }
-  .chain { font-family:"SF Mono",Menlo,monospace; font-size:13.5px;
+
+  .chain { font-family:var(--mono); font-size:13.5px;
            background:var(--code-bg); border:1px solid var(--line);
            border-radius:8px; padding:13px 17px; overflow-x:auto; white-space:nowrap;
            margin:16px 0; }
   .chain b { color:var(--accent); }
-  .stat-row { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 4px; }
-  .stat { flex:1 1 150px; border:1px solid var(--line); border-radius:8px;
-          background:var(--card); padding:12px 16px; }
-  .stat .n { font-size:26px; font-weight:bold; color:var(--accent); }
-  .stat .l { font:12px/1.4 Menlo,monospace; color:var(--dim); }
-  h2 { font-size:27px; margin:64px 0 6px; letter-spacing:-0.3px; }
-  h2 .k { color:var(--accent); font:13px/1 Menlo,monospace; text-transform:uppercase;
-          letter-spacing:1.5px; display:block; margin-bottom:8px; }
-  h3 { font-size:19px; margin:34px 0 4px; }
-  p.lead { font-size:17px; color:var(--ink); }
+  h2 { font-size:26px; font-weight:400; margin:48px 0 10px; letter-spacing:-0.018em; scroll-margin-top:20px; }
+  h3 { font-size:19px; margin:30px 0 6px; }
+  p.lead { font-size:17px; color:var(--ink); max-width:860px; }
   .finding { border-left:3px solid var(--accent); background:var(--card);
-             padding:14px 22px; margin:22px 0; border-radius:0 8px 8px 0; }
+             padding:14px 22px; margin:20px 0; border-radius:0 8px 8px 0; }
   .finding .headline { font-weight:bold; font-size:17px; margin:0 0 6px; }
-  .finding p { margin:6px 0; }
-  .num { font-family:Menlo,monospace; color:var(--accent); font-size:0.95em; }
+  .finding p { margin:6px 0; font-size:15.8px; line-height:1.62; }
+  .num { font-family:var(--mono); color:var(--accent); font-size:0.93em; }
+
   figure { margin:26px 0; }
-  figure img { max-width:100%; display:block; border:1px solid var(--line);
-               border-radius:8px; background:#fff; margin:0 auto; }
-  figcaption { font:13px/1.55 Georgia,serif; color:var(--dim); padding-top:8px;
-               text-align:center; font-style:italic; }
+  figure img { max-width:100%; display:block; border:0; border-radius:6px; margin:0 auto; }
+  figcaption { font:13.5px/1.55 Georgia,serif; color:var(--dim); padding-top:10px;
+               text-align:left; font-style:italic; }
+
+  /* Native vector SVG figure grids */
+  .svg-figure { margin:26px 0; }
+  .fig-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+  .fig-grid-3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+  .fig-panel { border:1px solid var(--line); border-radius:8px; background:var(--card);
+               padding:14px 15px 12px; min-width:0; display:flex; flex-direction:column; justify-content:space-between; }
+  .fp-head { display:flex; align-items:baseline; gap:8px; margin:0 0 8px;
+             font:600 13.5px/1.35 var(--sans); color:var(--ink); }
+  .fp-tag { display:inline-block; font:600 11px/1.5 var(--mono); color:var(--accent);
+            background:var(--accent-soft); border:1px solid #e4c7c4; border-radius:4px;
+            padding:0 6px; flex:none; }
+  .fp-sub { font:12px/1.4 var(--sans); color:var(--dim); margin:-4px 0 8px; }
+  .fig-panel svg { display:block; width:100%; height:auto; overflow:visible;
+                   font-family:var(--sans); font-variant-numeric:lining-nums tabular-nums; }
+
   .showcase { display:flex; gap:12px; overflow-x:auto; padding:6px 0 4px; }
   .showcase figure { margin:0; flex:0 0 auto; }
   .showcase img { height:180px; width:auto; border-radius:6px; }
-  .showcase figcaption { font:12px/1.4 Menlo,monospace; }
-  .sk { opacity:.7; }
+  .showcase figcaption { font:12px/1.4 var(--mono); text-align:center; font-style:normal; }
+  .sk { opacity:.75; }
   .sk img { height:110px; }
-  table { border-collapse:collapse; width:100%; font-size:14px; margin:18px 0;
-          font-family:Menlo,monospace; }
-  th,td { border-bottom:1px solid var(--line); padding:7px 9px; text-align:right; }
-  th:first-child,td:first-child { text-align:left; }
-  thead th { color:var(--dim); font-weight:normal; font-size:12px;
-             text-transform:uppercase; letter-spacing:.5px; }
-  tbody tr:hover { background:var(--card); }
-  .hi { color:var(--accent); font-weight:bold; }
+
+  .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:#fff; margin:18px 0; }
+  table.data-table { border-collapse:collapse; width:100%; font:13.5px/1.45 var(--sans);
+                     font-variant-numeric:lining-nums tabular-nums; margin:0; }
+  table.data-table th, table.data-table td { border-bottom:1px solid #efede8; padding:8.5px 13px; text-align:right; white-space:nowrap; }
+  table.data-table th:first-child, table.data-table td:first-child { text-align:left; font-weight:500; }
+  table.data-table thead th { background:var(--card); color:var(--dim); font-weight:600; font-size:12px;
+                              border-bottom:1px solid var(--line); white-space:nowrap; overflow-wrap:normal; word-break:normal; }
+  table.data-table tbody tr:last-child td { border-bottom:0; }
+  table.data-table tbody tr:hover { background:#fbf9f5; }
+  table.data-table tr.group-sep td { border-top:1px solid var(--line); }
+
+  .hi { color:var(--accent); font-weight:600; }
   .dim { color:var(--dim); }
-  footer { margin-top:80px; padding-top:20px; border-top:1px solid var(--line);
-           color:var(--dim); font-size:14px; }
+  footer { margin-top:72px; padding-top:20px; border-top:1px solid var(--line);
+           color:var(--dim); font-size:14px; line-height:1.6; }
   a { color:var(--accent); }
-  code { font-family:Menlo,monospace; font-size:.9em; background:var(--code-bg);
+  code { font-family:var(--mono); font-size:.88em; background:var(--code-bg);
          padding:1px 5px; border-radius:4px; }
   .def { border:1px solid var(--line); border-left:3px solid var(--ink);
          background:var(--card); padding:16px 22px; margin:22px 0;
-         border-radius:0 8px 8px 0; }
+         border-radius:0 8px 8px 0; max-width:100%; overflow-x:auto; }
   .def .dhead { font-weight:bold; font-style:normal; }
   .def p { margin:8px 0; }
   .story-card { border:1px solid var(--line); background:var(--card);
@@ -165,82 +170,129 @@
   .story-card .shead { display:flex; justify-content:space-between; align-items:baseline;
                        gap:12px; flex-wrap:wrap; margin-bottom:8px; }
   .story-card .stitle { font-weight:bold; font-size:17px; }
-  .story-card .smotif { font:12px/1 Menlo,monospace; color:var(--accent);
+  .story-card .smotif { font:12px/1 var(--mono); color:var(--accent);
                         text-transform:uppercase; letter-spacing:1px; }
   .story-card .stext { font-style:italic; margin:8px 0; white-space:pre-line; }
   .story-card .sdevice { font-size:14px; color:var(--dim); margin:8px 0 0;
                          border-top:1px dashed var(--line); padding-top:8px; }
   .story-card .sdevice b { color:var(--ink); }
-  .masked { background:var(--code-bg); border-radius:4px; padding:0 4px; }
+  .masked { background:var(--code-bg); border:1px solid var(--line); border-radius:4px; padding:0 5px; }
   .groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
             gap:10px; margin:18px 0; }
   .group { border:1px solid var(--line); border-radius:8px; background:var(--card);
            padding:11px 15px; font-size:14px; }
-  .group .gname { font:12px/1 Menlo,monospace; color:var(--accent);
+  .group .gname { font:12px/1 var(--mono); color:var(--accent);
                   text-transform:uppercase; letter-spacing:1.2px; }
   .group .gm { color:var(--ink); margin-top:5px; line-height:1.5; }
-  pre.bibtex { font:12.5px/1.5 Menlo,monospace; background:var(--code-bg);
+  pre.bibtex { font:12.5px/1.5 var(--mono); background:var(--code-bg);
                border:1px solid var(--line); border-radius:8px; padding:14px 18px;
                overflow-x:auto; }
+
+  @media (max-width:860px) {
+    .test-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .fig-grid-3 { grid-template-columns:1fr; }
+  }
+  @media (max-width:740px) {
+    .fig-grid-2 { grid-template-columns:1fr; }
+  }
+  @media (max-width:680px) {
+    .wrap { padding:0 18px 55px; }
+    header { padding-top:34px; }
+    .hero-title { letter-spacing:-.6px; }
+    .triptych { grid-template-columns:1fr 1fr; gap:10px; }
+    .triptych .latent { grid-column:1 / -1; grid-row:2; max-width:170px; justify-self:center; }
+    .concept-strip,.test-grid { grid-template-columns:1fr; }
+    .loop-grid { grid-template-columns:1fr; gap:14px; }
+    .loop-stage:not(:last-child)::after { content:"↓"; left:50%; right:auto; top:auto;
+                        bottom:-18px; transform:translateX(-50%); }
+    .hero-lead { font-size:17px; }
+    .insight { font-size:19.5px; }
+    .affil span { display:block; margin:2px 0; }
+    .wrap .katex-display { max-width:100%; overflow-x:auto; overflow-y:hidden; padding:4px 0; }
+    .wrap .katex:not(.katex-display .katex) { display:inline-block; vertical-align:middle; max-width:100%; overflow:auto; }
+    .wrap section { overflow-wrap:anywhere; }
+  }
 </style>
-<link rel="canonical" href="https://geb-benchmark.pages.dev/">
+<link rel="canonical" href="https://gebbench.stonezhang.com/">
+<style>
+#film{scroll-margin-top:20px;max-width:780px;margin:24px auto 28px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+#film figure{margin:0}
+#film .geb-stage{isolation:isolate;background:#111317;position:relative;border-radius:3px;aspect-ratio:16/9;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+#film figcaption{font:400 .96rem/1.55 Georgia,serif;margin:12px auto 0;max-width:100%;color:var(--ink);text-align:left;font-style:normal}
+#film :focus-visible,.badges a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.presentation-embed{display:block;width:100%;height:100%;aspect-ratio:16/9;border:0;background:#111317}
+@media(max-width:600px){
+ #film{margin-top:24px;margin-bottom:28px;padding-bottom:22px}
+ .badges a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:440px){
+ .badges{display:grid;grid-template-columns:repeat(2,1fr)}
+ .badges a{justify-content:center}
+}
+</style>
+<link rel="stylesheet" href="/leaderboard/leaderboard.css?rev=20261215">
+<script data-cfasync="false" src="/leaderboard/leaderboard.js?rev=20261215" defer></script>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <p class="eyebrow">A study of abstraction and intelligence</p>
   <h1 class="hero-title">How do we understand<br class="hero-break"> the world?</h1>
   <p class="project-title"><b>GEB-Bench</b> &mdash; Abstract Structures Told in Many Voices</p>
   <p class="tagline">From experience to abstraction, and from abstraction to new worlds.</p>
   <p class="authors"><a href="https://stonezhang.com">Tong Zhang</a><sup>1</sup>,
-    Zhiyuan Shi, Yun Peng<sup>1</sup>, Tao Xie<sup>2,&#8727;</sup></p>
-  <p class="affil"><sup>1</sup>Fudan University &nbsp;&nbsp;
-    <sup>2</sup>Peking University &nbsp;&nbsp;
-    <sup>&#8727;</sup>Corresponding author</p>
+    Zhiyuan Shi, Junhao Hu<sup>2</sup>, Yun Peng<sup>1</sup>, Tao Xie<sup>2,3</sup></p>
+  <p class="affil"><span><sup>1</sup>Fudan University</span>
+    <span><sup>2</sup>Peking University</span>
+    <span><sup>3</sup>Beijing Tongming Lake Information Technology Application Innovation Center</span></p>
   <div class="badges">
-    <a href="https://arxiv.org/abs/2608.04111"><span class="bk">arXiv</span> 2608.04111</a>
-    <a href="https://github.com/tongmd/GEBBench"><span class="bk">Code</span> GitHub</a>
-    <a href="#citation"><span class="bk">Cite</span> BibTeX</a>
+    <a href="https://arxiv.org/abs/2608.04111">Arxiv</a>
+    <a href="https://github.com/tongmd/GEBBench">GitHub</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#film">Presentation</a>
+    <a href="#citation">BibTeX</a>
   </div>
   <p class="hero-lead">A river delta and a bolt of lightning look nothing alike.
   Yet we can recognize the same branching structure in both, express it as a
   graph, tell it as a story, and reason about it in mathematics.</p>
   <p class="intro">How does an intelligent agent learn to see beyond the particular
   things it has experienced? Can a machine acquire a concept that survives a
-  change of appearance, language, or domain? Inspired by Douglas Hofstadter's
-  <em>G&ouml;del, Escher, Bach</em>, GEB-Bench makes these questions experimentally
-  accessible.</p>
+  change of appearance, language, or domain &mdash; and wield that concept as a
+  cognitive tool to compress reasoning, compose transformations, and construct unseen
+  worlds? Inspired by Douglas Hofstadter's <em>G&ouml;del, Escher, Bach</em>,
+  GEB-Bench makes these questions experimentally accessible.</p>
   <div class="hero-visual">
     <div class="triptych">
       <figure><img src="assets/showcase/recursion__scene_river_delta.png"
-        alt="An aerial river delta with recursively branching channels"><figcaption>Experience A &middot; river delta</figcaption></figure>
+        alt="An aerial river delta with recursively branching channels"><figcaption>Experience A &mdash; river delta</figcaption></figure>
       <figure class="latent"><img src="assets/showcase/recursion__skeleton_tree.png"
-        alt="A tree graph representing the shared branching structure"><figcaption>Shared abstraction &middot; recursion</figcaption></figure>
+        alt="A tree graph representing the shared branching structure"><figcaption>Shared abstraction &mdash; recursion</figcaption></figure>
       <figure><img src="assets/showcase/recursion__scene_lightning.png"
-        alt="Lightning with repeatedly branching paths"><figcaption>Experience B &middot; lightning</figcaption></figure>
+        alt="Lightning with repeatedly branching paths"><figcaption>Experience B &mdash; lightning</figcaption></figure>
     </div>
-    <figcaption>Different physical appearances, one designed structural motif. The question is whether the model can carry the structure from one realization to another.</figcaption>
-  </div>
-  <div class="stat-row">
-    <div class="stat"><div class="n">25&times;4</div>
-      <div class="l">motifs &times; voices</div></div>
-    <div class="stat"><div class="n">1,156</div>
-      <div class="l">items (946 main + 210 adversarial)</div></div>
-    <div class="stat"><div class="n">12</div>
-      <div class="l">models, 6 vendors</div></div>
-    <div class="stat"><div class="n">2</div>
-      <div class="l">languages (EN primary, ZH mirror)</div></div>
+    <figcaption>Different physical appearances, one designed structural motif. The question is whether a model can distill the invariant, carry it across worlds, and compute with it.</figcaption>
   </div>
 </header>
-<nav class="nav" aria-label="On this page">
-  <a href="#motivation">Motivation</a><a href="#benchmark">Benchmark</a>
-  <a href="#framework">Framework</a><a href="#results">Results</a>
-  <a href="#morphisms">Structural changes</a><a href="#vision">Research vision</a>
-  <a href="#resources">Resources</a>
-</nav>
+
+<section id="film" aria-label="GEB-Bench presentation">
+<figure>
+<div class="geb-stage">
+<iframe class="presentation-embed" title="GEB-Bench — Once Upon a Time, There Was a Mountain" loading="lazy" src="https://www.youtube-nocookie.com/embed/-tLjw7J4mr8?playsinline=1&amp;cc_load_policy=1&amp;cc_lang_pref=en&amp;rel=0&amp;hl=en" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+</div>
+<figcaption>Through the mountain monk tale, this presentation asks how an agent carries a structural pattern to a new setting. Alongside our primary study of 40 multimodal and text models, the paper evaluates abstraction as a reusable cognitive tool, three-level categorical isomorphism computation, and counterexample-driven conceptual reconstruction.</figcaption>
+</figure>
+</section>
+
+<section id="leaderboard" aria-labelledby="leaderboard-heading">
+  <header class="lb-heading">
+    <h2 id="leaderboard-heading">Leaderboard</h2>
+  </header>
+  <div class="lb-widget">
+    <noscript>Enable JavaScript to explore the leaderboard tables.</noscript>
+  </div>
+</section>
 
 <section id="motivation">
-<h2><span class="k">01 &middot; The question</span>Beyond the limits of experience</h2>
+<h2>Beyond the limits of experience</h2>
 <div class="essay">
   <p>In <em>Journey to the West</em>, the pilgrims travel through faraway kingdoms, yet
   many of the meals and customs they encounter retain familiar Chinese forms. An
@@ -258,15 +310,18 @@
   its structure can be expressed, manipulated and transferred.</p>
 </div>
 <div class="concept-strip" aria-label="From observation to new concepts">
-  <div class="concept-card"><span class="step">01 &middot; Perception</span>
+  <div class="concept-card"><span class="step">01&ensp;Perception</span>
     <h3>Encounter particulars</h3><span class="symbol" aria-hidden="true">A, B, C</span>
-    <p>Finite experience supplies the examples from which we learn.</p></div>
-  <div class="concept-card"><span class="step">02 &middot; Abstraction</span>
+    <p>Finite experience supplies concrete scenes, narratives, graphs and theorems.</p>
+    <a class="jump" href="#results">40-model perception &amp; mapping tax &rarr;</a></div>
+  <div class="concept-card"><span class="step">02&ensp;Abstraction</span>
     <h3>Find an invariant</h3><span class="symbol" aria-hidden="true">A, B, C &rarr; z</span>
-    <p>Ignore accidental differences; retain the underlying relation or operation.</p></div>
-  <div class="concept-card"><span class="step">03 &middot; Imagination</span>
+    <p>Strip away accidental surface detail; retain a portable relational cognitive tool.</p>
+    <a class="jump" href="#cognitive-tools">Cognitive tools &amp; amortization &rarr;</a></div>
+  <div class="concept-card"><span class="step">03&ensp;Imagination</span>
     <h3>Construct new worlds</h3><span class="symbol" aria-hidden="true">z &rarr; X, Y, Z</span>
-    <p>Recombine and transform abstractions to describe previously unseen possibilities.</p></div>
+    <p>Recombine invariants and transport categorical edits into previously unseen settings.</p>
+    <a class="jump" href="#morphisms">Isomorphism &amp; discovery loop &rarr;</a></div>
 </div>
 <div class="essay">
 <h3>Concepts as cognitive tools</h3>
@@ -278,142 +333,128 @@ limit, but the newer language changes what can be expressed and which questions
 can be asked.</p>
 <p>A good abstraction can make a whole class of subsequent problems easier.
 The work of constructing a powerful encoder &mdash; a representation that
-retains what matters &mdash; may pay for itself through a much simpler
-downstream computation. Different descriptions can be useful at different
-scales; the point is to learn when to use, compose or replace them.</p>
+retains what matters &mdash; pays for itself through simpler downstream
+computation, invariance across changes of scale, and the ability to transmit
+that compact description to another mind.</p>
 <h3>Scientific discovery as conceptual reconstruction</h3>
 <p>We formulate an abstraction, imagine its consequences, test them through
-experiments and encounter cases where it fails. A new regime may require new
-concepts, not just more accurate estimates of existing ones. The question is
-whether we can build an agent that learns to carry out this process for itself.</p>
+experiments and encounter boundary cases where it fails. A new regime often requires
+sharpening or rewriting our concepts, not merely collecting more examples under
+an unchanged vocabulary. In GEB-Bench, every stage of this loop is turned into
+a judge-free, reproducible experiment.</p>
 </div>
 <div class="discovery-loop" role="group" aria-label="Conceptual discovery loop: observe, abstract, reason and test, then reconstruct and repeat">
   <div class="loop-grid">
-    <div class="loop-stage"><b>Observe</b><span>Experience the world</span></div>
-    <div class="loop-stage"><b>Abstract</b><span>Construct concepts and relations</span></div>
-    <div class="loop-stage"><b>Reason &amp; test</b><span>Compose, intervene, change scale</span></div>
-    <div class="loop-stage"><b>Reconstruct</b><span>Revise the language when it fails</span></div>
+    <div class="loop-stage"><b>Observe</b><span>Perceive motifs across four voices</span></div>
+    <div class="loop-stage"><b>Abstract</b><span>Distill voice-agnostic invariants</span></div>
+    <div class="loop-stage"><b>Reason &amp; test</b><span>Scale, recombine, transport edits</span></div>
+    <div class="loop-stage"><b>Reconstruct</b><span>Rewrite rules from counterexamples</span></div>
   </div>
-  <div class="loop-return">&#8634; A better representation opens new questions, experiments and abstractions.</div>
+  <div class="loop-return">&#8634; A sharper conceptual tool cuts boundary confusions across held-out sensory, narrative, formal and real-world domains.</div>
 </div>
 <div class="essay">
 <p>Over generations, language, mathematics and science have accumulated these
 tools. Human biological cognition has not had to be redesigned for every new
-theory. We inherit descriptions with which earlier generations learned to
-think. How such a cumulative capacity emerged, and whether artificial agents
-can develop it autonomously, motivates our broader research.</p>
+theory: we inherit descriptions with which earlier generations learned to
+think. Testing whether multimodal models can wield, transmit, compose and
+revise such descriptions motivates the experiments below.</p>
 </div>
 </section>
 
 <section id="benchmark">
-<h2><span class="k">02 &middot; Operationalizing abstraction</span>One structure, many voices</h2>
-<p class="lead">GEB-Bench isolates a prerequisite for that vision: the ability to
-recognize a structural invariant and preserve it across different ways of
-expressing it. A concept that can be named in one context but cannot be carried
-to another is a limited tool for reasoning.</p>
-<p>We construct 25 motifs, from recursion and self-reference to symmetry,
-M&ouml;bius structure and interference. Each is realized in four voices &mdash;
-a programmatic graph, a visual scene, a story whose form enacts the motif, and
-a real mathematical theorem with identifying terms masked. The unit is the
-motif rather than a particular graph, pixel arrangement or choice of words.</p>
-<div class="chain">motif&nbsp;z &rarr; <b>skeleton</b> &middot; <b>scene</b> &middot; <b>story</b> &middot; <b>theorem</b></div>
-<details class="read-more"><summary>Explore more realizations of the same structural motifs</summary>
+<h2>One structure, many voices</h2>
+<p class="lead">GEB-Bench crosses 25 structural motifs with four representational
+voices &mdash; a programmatic graph skeleton, a visual scene, a story whose form
+enacts the motif, and an attributed mathematical theorem with identifying terms
+masked. The scored unit is always the underlying relational invariant rather
+than pixels, wording or surface counts.</p>
+<div class="chain">motif&nbsp;z &rarr; <b>skeleton</b>, <b>scene</b>, <b>story</b>, <b>theorem</b></div>
+<details class="read-more"><summary>Explore realizations of the same structural motifs across voices</summary>
 <div class="showcase"><figure class="sk"><img loading="lazy" src="assets/showcase/recursion__skeleton_tree.png" alt="recursion skeleton"><figcaption>recursion<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/recursion__scene_river_delta.png" alt="river delta · aerial"><figcaption>river delta · aerial</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/recursion__scene_lightning.png" alt="lightning · long exposure"><figcaption>lightning · long exposure</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/recursion__scene_river_delta.png" alt="river delta, aerial"><figcaption>river delta, aerial</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/recursion__scene_lightning.png" alt="lightning, long exposure"><figcaption>lightning, long exposure</figcaption></figure>
 <figure class="sk"><img loading="lazy" src="assets/showcase/self_reference__skeleton_frames.png" alt="self_reference skeleton"><figcaption>self_reference<br>skeleton</figcaption></figure>
 <figure><img loading="lazy" src="assets/showcase/self_reference__scene_droste_study.png" alt="study within study"><figcaption>study within study</figcaption></figure>
 <figure class="sk"><img loading="lazy" src="assets/showcase/cycle__skeleton_ring.png" alt="cycle skeleton"><figcaption>cycle<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/cycle__scene_ouroboros.png" alt="ouroboros · ink & gold"><figcaption>ouroboros · ink &amp; gold</figcaption></figure>
+<figure><img loading="lazy" src="assets/showcase/cycle__scene_ouroboros.png" alt="ouroboros, ink &amp; gold"><figcaption>ouroboros, ink &amp; gold</figcaption></figure>
 <figure class="sk"><img loading="lazy" src="assets/showcase/mobius__skeleton_band.png" alt="mobius skeleton"><figcaption>mobius<br>skeleton</figcaption></figure>
-<figure><img loading="lazy" src="assets/showcase/mobius__scene_silk_band.png" alt="silk band · one half-twist"><figcaption>silk band · one half-twist</figcaption></figure></div>
+<figure><img loading="lazy" src="assets/showcase/mobius__scene_silk_band.png" alt="silk band, one half-twist"><figcaption>silk band, one half-twist</figcaption></figure></div>
 </details>
 <div class="test-grid">
-  <div class="test"><h3>Recognition</h3><p class="question">Can you see the abstraction?</p>
-  <p>Identify a motif from an artifact in one voice, including distractors that
-  share nearby formal properties.</p></div>
-  <div class="test"><h3>Transfer</h3><p class="question">Can you carry it into another world?</p>
-  <p>Match the same invariant across voices, rather than simply naming its label.</p></div>
-  <div class="test"><h3>Transformation</h3><p class="question">Can you reason with it?</p>
-  <p>In the categorical pilot, carry a structural edit from one voice into another.</p>
-  <p><a href="#morphisms">Explore the morphism layer</a></p></div>
+  <div class="test"><h3>Perception &amp; Transfer</h3><p class="question">Can you carry an invariant across worlds?</p>
+  <p>Recognize motifs within each voice and match shared invariants directly across scenes, stories and theorems.</p></div>
+  <div class="test"><h3>Cognitive Tools</h3><p class="question">Does abstraction make thinking cheaper?</p>
+  <p>Test causal compression, encoding amortization, cross-vendor rule inheritance, scale invariance and new-world synthesis.</p></div>
+  <div class="test"><h3>Isomorphism</h3><p class="question">Given $a \to a'$, can you infer $b \to b?$?</p>
+  <p>Separate symbolic functorial conjugation, cross-voice naturality squares, two-step composition and disjoint-object analogy.</p></div>
+  <div class="test"><h3>Reconstruction</h3><p class="question">Can you revise a broken concept?</p>
+  <p>Observe a minimal boundary counterexample and rewrite an unlabeled conceptual tool so that cross-voice errors drop.</p></div>
 </div>
-<p class="dim">The benchmark supplies a fixed motif library; it does not require
-a model to invent its own concepts. Autonomous concept discovery and reconstruction
-are the broader research questions that these tasks help motivate.</p>
 </section>
 
-<h2 id="framework"><span class="k">03 &middot; Formal framework</span>The cross-modal category</h2>
-<p class="lead">The benchmark is organized by a cross-modal category whose objects
-are abstract structural motifs and whose morphisms are structure-preserving edits.
-The tasks are the natural questions about that category.</p>
+<h2 id="framework">The cross-modal category</h2>
+<p class="lead">The benchmark is organized by a motif category whose objects
+are 25 structural invariants and whose generating arrows are 28 single-step
+structural edits. Every experimental suite probes a well-defined diagram in
+this category.</p>
 
 <div class="def">
-  <p class="dhead">Definition 1 (the cross-modal category).</p>
+  <p class="dhead">Definition 1 (the motif category and realization functors).</p>
   <p>The <em>motif category</em> $\mathcal{M}$ has the 25 motifs
-  $m_1,\ldots,m_{25}$ as objects and structural transformations
-  $f : m \to m'$ (nesting deepened into recursion, a symmetry broken, a loop
-  closed into a cycle) as morphisms. Each voice
-  $v \in \{S,T,H,K\}$ (Scene, Story, Theorem, Skeleton) is a
-  <em>realization functor</em> into its category of artifacts &mdash; photographs
-  whose composition enacts the motif, narratives under a checkable form device,
-  name-masked mathematical statements, labelled graphs:</p>
+  $m_1,\ldots,m_{25}$ as objects (uniquely separated by 12 binary structural
+  invariants with zero signature collisions) and generating transformations
+  $f : m \to m'$ &mdash; deepening finite nesting into recursion, breaking a
+  reflection symmetry, closing a hierarchy into a strange loop &mdash; as
+  morphisms. Each voice $v \in \{S,T,H,K\}$ (Scene, Story, Theorem, Skeleton)
+  acts as a realization functor into its artifact space:</p>
   <p>$$F_v : \mathcal{M} \to \mathcal{A}_v, \qquad
   F_v(\mathrm{id}_m)=\mathrm{id}_{F_v(m)}, \qquad
   F_v(g \circ f)=F_v(g)\circ F_v(f). \tag{1}$$</p>
-  <p>$F_K$, which hands the model the structure literally as a graph, is the most
-  faithful of the four.</p>
 </div>
 
 <div class="def">
-  <p class="dhead">Definition 2 (tasks).</p>
-  <p><em>Identification</em> for voice $v$ presents $F_v(m)$ and asks for $m$:
-  an approximate inverse</p>
-  <p>$$R_v \circ F_v \;\approx\; \mathrm{id}_{\mathcal{M}}. \tag{2}$$</p>
-  <p><em>Cross-voice matching</em> presents $F_u(m)$ and asks for $F_v(m)$ among
-  four candidates: the composite $F_v \circ R_u$. The <em>mapping tax</em> is the
-  empirical gap between the two. At the morphism layer, the model is given
-  $F_u(f)$ and $F_v(m)$ and must produce $F_v(m')$; a structure-preserving correspondence is <em>natural</em> when, for every $f : m \to m'$,</p>
-  <p>$$\eta_{m'} \circ F_u(f) \;=\; F_v(f) \circ \eta_m, \tag{3}$$</p>
-  <p>and the task tests whether a model witnesses this square. $F_K$ being most
-  faithful makes $R_K$ the easiest right inverse, so skeleton identification provides an explicit-structure comparison.</p>
+  <p class="dhead">Definition 2 (from object matching to three-level categorical isomorphism).</p>
+  <p><em>Within-voice identification</em> presents $F_v(m)$ and recovers $m$ via an
+  approximate left inverse $R_v \circ F_v \approx \mathrm{id}_{\mathcal{M}}$, while
+  <em>cross-voice matching</em> presents $F_u(m)$ and selects $F_v(m)$ among
+  confusable distractors. Extending from objects to arrows
+  ($a \to a' \Rightarrow b \to b?$) distinguishes three progressive regimes:</p>
+  <p>$$\begin{aligned}
+  \eta_{m'} \circ F_u(f) &= F_v(f) \circ \eta_m &&\text{(cross-voice naturality)},\\
+  \Delta Y(a,a') &= \Delta Y(b,b') &&\text{(disjoint-object operator)},\\
+  b' &= \Phi\!\bigl(f(\Phi^{-1}(b))\bigr) &&\text{(exact conjugation)}.
+  \end{aligned} \tag{2}$$</p>
+  <p>All tasks are scored strictly by judge-free exact match or deterministic
+  Python structural checkers, with 4% chance on 25-way identification and 25%
+  chance on four-way selection.</p>
 </div>
 
-<p>Every item is a multiple-choice question with a single ground-truth answer, so
-scoring is judge-free exact match and fully reproducible. Chance is
-$1/25 = 4\%$ on the 25-way identification tasks and $1/4 = 25\%$ on the four-way
-matching and adversarial tasks. Node counts, depths and angles are nuisance
-variables &mdash; recorded, never scored.</p>
-
-<h2 id="library"><span class="k">The conceptual vocabulary</span>25 motifs in seven groups</h2>
-<p>The motifs were chosen not to tile a taxonomy but to be exquisite &mdash; each a
-recognizable shape of thought in the spirit of <em>G&ouml;del, Escher, Bach</em>,
-from the self-referential fixed point to the tangled hierarchy of a strange loop.
-Each motif is fixed by a single crisp invariant &mdash; the property a system must
-recognize &mdash; and realized in the four voices. The grouping below is a reading
-aid; the scored unit is always the single motif and its invariant.</p>
+<h2 id="library">25 motifs in seven groups</h2>
+<p>Each motif is a recognizable shape of thought in the spirit of
+<em>G&ouml;del, Escher, Bach</em>, anchored by a single crisp relational invariant
+and realized across all four voices. The seven groups below serve as a reading
+map; scoring always operates at the level of individual motifs and edits.</p>
 <div class="groups">
   <div class="group"><span class="gname">Self</span>
-    <div class="gm">self-reference · strange loop · recursion · infinite descent</div></div>
+    <div class="gm">self-reference, strange loop, recursion, infinite descent</div></div>
   <div class="group"><span class="gname">Fixed</span>
-    <div class="gm">contraction · convergence · cycle · coprime orbit</div></div>
+    <div class="gm">contraction, convergence, cycle, coprime orbit</div></div>
   <div class="group"><span class="gname">Space</span>
-    <div class="gm">M&ouml;bius · spiral · nesting · figure&ndash;ground</div></div>
+    <div class="gm">M&ouml;bius, spiral, nesting, figure&ndash;ground</div></div>
   <div class="group"><span class="gname">Mirror</span>
-    <div class="gm">symmetry · symmetry breaking · alternation · projective duality</div></div>
+    <div class="gm">symmetry, symmetry breaking, alternation, projective duality</div></div>
   <div class="group"><span class="gname">Tiling</span>
-    <div class="gm">tiling · aperiodic tiling · braiding · interference</div></div>
+    <div class="gm">tiling, aperiodic tiling, braiding, interference</div></div>
   <div class="group"><span class="gname">Graph</span>
-    <div class="gm">bottleneck · hub · isomorphism</div></div>
+    <div class="gm">bottleneck, hub, isomorphism</div></div>
   <div class="group"><span class="gname">Count</span>
-    <div class="gm">pigeonhole · diagonalization</div></div>
+    <div class="gm">pigeonhole, diagonalization</div></div>
 </div>
 
-<h2 id="examples"><span class="k">The four voices in practice</span>When the telling itself is the structure</h2>
-<p class="lead">The story voice is the library's most GEB-like component: the
-motif lives not in what the tale says but in <em>how it is told</em>, through a
-form device that a program can verify without judgment calls. Three items from
-the released dataset, verbatim:</p>
+<h2 id="examples">When the telling itself is the structure</h2>
+<p class="lead">In the story voice, the motif lives not in topic words or metaphors
+but in <em>how the story is constructed</em>, verified mechanically by a deterministic
+form-device program. Three items from the released dataset, verbatim:</p>
 
 <div class="story-card">
   <div class="shead"><span class="stitle">Lanterns</span>
@@ -440,8 +481,7 @@ And so Nell set warm buns on a checked cloth. And so Ben tied a blue ribbon roun
 And so Ben tied a blue ribbon round the lantern handle. And so Mara carried a tin lantern to the village green.</div>
   <p class="sdevice"><b>Device.</b> The paragraphs form a closed ring: each
   paragraph's last sentence is, word for word, the next paragraph's first, and the
-  last paragraph closes back onto the first. The checker verifies
-  $R_1{=}E_2$, $R_2{=}E_3$, $R_3{=}E_1$ mechanically.</p>
+  last paragraph closes back onto the first.</p>
 </div>
 
 <div class="story-card">
@@ -450,22 +490,13 @@ And so Ben tied a blue ribbon round the lantern handle. And so Mara carried a ti
   <div class="stext">At dawn, Lina carried the red kite left of the shed and smiled. Her brother Tom waved from above the narrow steps and called her down. Inside the tea room, the baker set a warm bun beside the window. The old dog slept below the bench while the cat waited right by the door. At dawn, Lina carried the red kite right of the shed and smiled. Her brother Tom waved from below the narrow steps and called her down. Outside the tea room, the baker set a warm bun beside the window. The old dog slept above the bench while the cat waited left by the door. At dawn, Lina carried the red kite left of the shed and smiled.</div>
   <p class="sdevice"><b>Device.</b> One lap of four sentences, then the same lap
   with every orientation word swapped &mdash; left/right, above/below,
-  inside/outside &mdash; and only the ninth sentence restores the first exactly:
-  one traversal flips orientation, two restore it, which is precisely the
-  M&ouml;bius invariant.</p>
+  inside/outside &mdash; and only the ninth sentence restores the first verbatim:
+  one traversal flips orientation, two restore it.</p>
 </div>
 
-<p>For self-reference the device is an acrostic fixed point: the title asserts
-&ldquo;the first characters of this piece's sentences, read in order, spell exactly
-this title,&rdquo; and the checker confirms that the title's claim is precisely the
-fact just verified &mdash; a single-layer constructible fixed point, with no climb
-through narrative levels (which would be a strange loop) and no second system
-being described (which would be an isomorphism).</p>
-
 <h3>The theorem voice: real theorems, name-masked</h3>
-<p>Each motif also carries one true, attributed theorem, presented with its
-identifying names masked so the structure must be read, not recalled. The
-self-reference entry, verbatim:</p>
+<p>Each motif also carries an attributed mathematical statement with identifying
+names masked so the relational structure must be read rather than recalled:</p>
 <div class="story-card">
   <div class="shead"><span class="stitle">Kleene's Second &#9633; Theorem (1938)</span>
     <span class="smotif">self-reference</span></div>
@@ -474,160 +505,659 @@ self-reference entry, verbatim:</p>
   Turing-complete programming language with an acceptable numbering, there exists
   a program that <span class="masked">&#9633;</span>
   (a <span class="masked">&#9633;</span>).</div>
-  <p class="sdevice"><b>Masked.</b> <span class="masked">Recursion</span> ·
-  <span class="masked">outputs its own source code</span> ·
-  <span class="masked">quine</span>. The invariant: the object contains a sentence
-  describing itself, and the description checks out verbatim &mdash; it points back
-  to itself in one step, with no climb through levels and no second system.</p>
+  <p class="sdevice"><b>Masked.</b> <span class="masked">Recursion</span>&emsp;
+  <span class="masked">outputs its own source code</span>&emsp;
+  <span class="masked">quine</span>. The invariant: an object constructs a faithful
+  description of itself in one step, without climbing a hierarchy of levels.</p>
 </div>
 
-<h2 id="results"><span class="k">04 &middot; What we found</span>Recognizing a concept is not yet understanding it across worlds</h2>
-<p class="lead">A model can identify a motif in a single voice, yet struggle to match
-the same invariant in another. Across our evaluation of 12 models, recognition
-and cross-voice transfer exhibit a systematic gap. If abstractions are supposed
-to make knowledge reusable, this gap is a central limitation.</p>
-<h3>1 &nbsp;Recognition is not mapping</h3>
+<section id="results">
+<h2>Recognizing a concept is not yet understanding it across worlds</h2>
+<p class="lead">Across 40 evaluated models &mdash; including 28 vision-language models
+tested on all 1,156 primary items and led by the latest compact multimodal frontier
+models Gemini 4 Hydrogen (<span class="num">86.8%</span>), GPT-6 Luna
+(<span class="num">78.1%</span>) and Claude Haiku 5.5 (<span class="num">77.6%</span>)
+&mdash; high recognition within each voice coexists with a steep cross-voice
+mapping tax.</p>
+
+<figure class="svg-figure" aria-label="Cross-voice mapping gap and 40-model motif-category error geometry">
+  <div class="fig-grid-2">
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">A</span> Paired scene recognition vs. direct scene-to-story transfer</div>
+        <div class="fp-sub">Identical 210 scenes and identical four-choice candidate motifs (25% chance)</div>
+      </div>
+      <svg viewBox="0 0 440 232" role="img" aria-label="Dumbbell chart comparing paired scene identification and direct scene-to-story matching across six models">
+        <!-- Legend -->
+        <circle cx="142" cy="14" r="4.8" fill="#8c1515"/>
+        <text x="152" y="18" font-size="11.5" fill="#18181b">Scene &rarr; Story</text>
+        <circle cx="256" cy="14" r="4.8" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="266" y="18" font-size="11.5" fill="#18181b">Paired Scene ID</text>
+        <!-- Gridlines: x = 136 + (pct - 20) * 3.35 -->
+        <line x1="152.8" y1="30" x2="152.8" y2="200" stroke="#c8c2b8" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="236.5" y1="30" x2="236.5" y2="200" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="320.3" y1="30" x2="320.3" y2="200" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="404.0" y1="30" x2="404.0" y2="200" stroke="#ece9e2" stroke-width="1"/>
+        <!-- Row 1: Gemini 4 Hydrogen 70.5 -> 90.0 -->
+        <text x="128" y="49" text-anchor="end" font-size="12" font-weight="600" fill="#18181b">Gemini 4 Hydrogen</text>
+        <line x1="305.2" y1="45" x2="370.5" y2="45" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="305.2" cy="45" r="5" fill="#8c1515"/>
+        <circle cx="370.5" cy="45" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="49" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;19.5 pp</text>
+        <!-- Row 2: GPT-5.5 71.9 -> 88.1 -->
+        <text x="128" y="77" text-anchor="end" font-size="12" fill="#18181b">GPT-5.5</text>
+        <line x1="309.9" y1="73" x2="364.1" y2="73" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="309.9" cy="73" r="5" fill="#8c1515"/>
+        <circle cx="364.1" cy="73" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="77" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;16.2 pp</text>
+        <!-- Row 3: Gemini 3.8 Flash 66.2 -> 87.6 -->
+        <text x="128" y="105" text-anchor="end" font-size="12" fill="#18181b">Gemini 3.8 Flash</text>
+        <line x1="290.8" y1="101" x2="362.5" y2="101" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="290.8" cy="101" r="5" fill="#8c1515"/>
+        <circle cx="362.5" cy="101" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="105" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;21.4 pp</text>
+        <!-- Row 4: GPT-6 Luna 63.8 -> 86.2 -->
+        <text x="128" y="133" text-anchor="end" font-size="12" font-weight="600" fill="#18181b">GPT-6 Luna</text>
+        <line x1="282.7" y1="129" x2="357.8" y2="129" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="282.7" cy="129" r="5" fill="#8c1515"/>
+        <circle cx="357.8" cy="129" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="133" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;22.4 pp</text>
+        <!-- Row 5: Claude Haiku 5.5 58.6 -> 82.9 -->
+        <text x="128" y="161" text-anchor="end" font-size="12" font-weight="600" fill="#18181b">Claude Haiku 5.5</text>
+        <line x1="265.3" y1="157" x2="346.7" y2="157" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="265.3" cy="157" r="5" fill="#8c1515"/>
+        <circle cx="346.7" cy="157" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="161" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;24.3 pp</text>
+        <!-- Row 6: Qwen3-VL-32B 39.5 -> 81.4 -->
+        <text x="128" y="189" text-anchor="end" font-size="12" fill="#18181b">Qwen3-VL-32B</text>
+        <line x1="201.3" y1="185" x2="341.7" y2="185" stroke="#8c1515" stroke-width="2.2" stroke-opacity="0.45"/>
+        <circle cx="201.3" cy="185" r="5" fill="#8c1515"/>
+        <circle cx="341.7" cy="185" r="5" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+        <text x="380" y="189" font-size="11" font-family="Menlo,monospace" fill="#8c1515">&minus;41.9 pp</text>
+        <!-- X axis -->
+        <line x1="136" y1="204" x2="408" y2="204" stroke="#d6d3cd" stroke-width="1"/>
+        <text x="152.8" y="220" text-anchor="middle" font-size="10.5" fill="#57534e">25% chance</text>
+        <text x="236.5" y="220" text-anchor="middle" font-size="10.5" fill="#57534e">50%</text>
+        <text x="320.3" y="220" text-anchor="middle" font-size="10.5" fill="#57534e">75%</text>
+        <text x="404.0" y="220" text-anchor="middle" font-size="10.5" fill="#57534e">100%</text>
+      </svg>
+    </div>
+
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">B</span> Perceptual errors track motif-category generating edits</div>
+        <div class="fp-sub">6,545 off-diagonal identification errors pooled across 40 models</div>
+      </div>
+      <svg viewBox="0 0 440 232" role="img" aria-label="Enrichment of identification confusions along 1-hop generating edits of the motif category across all four voices">
+        <!-- Reference line 1.00x at x = 122 + 86 = 208 -->
+        <line x1="208" y1="18" x2="208" y2="132" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="3,3"/>
+        <text x="208" y="13" text-anchor="middle" font-size="10.5" fill="#57534e">1.00&times; uniform baseline</text>
+        <!-- Bar 1: 1-hop 2.46x -> width 211.6 -->
+        <text x="114" y="42" text-anchor="end" font-size="12" font-weight="600" fill="#18181b">1-hop edit</text>
+        <rect x="122" y="28" width="211.6" height="20" rx="3" fill="#8c1515"/>
+        <text x="340" y="42" font-size="11.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">2.46&times; (23.0%)</text>
+        <!-- Bar 2: 2-hop 1.00x -> width 86 -->
+        <text x="114" y="77" text-anchor="end" font-size="12" fill="#18181b">2-hop path</text>
+        <rect x="122" y="63" width="86.0" height="20" rx="3" fill="#9ca3af"/>
+        <text x="215" y="77" font-size="11.5" font-family="Menlo,monospace" fill="#57534e">1.00&times;</text>
+        <!-- Bar 3: 3+ hops 0.83x -> width 71.4 -->
+        <text x="114" y="112" text-anchor="end" font-size="12" fill="#18181b">3+ hops</text>
+        <rect x="122" y="98" width="71.4" height="20" rx="3" fill="#d4cfc7"/>
+        <text x="200" y="112" font-size="11.5" font-family="Menlo,monospace" fill="#57534e">0.83&times;</text>
+
+        <!-- Divider and 4-voice breakdown -->
+        <line x1="8" y1="146" x2="432" y2="146" stroke="#e6e4df" stroke-width="1"/>
+        <text x="10" y="165" font-size="11.5" font-weight="600" fill="#57534e">1-hop confusion enrichment within each representational voice</text>
+
+        <rect x="8" y="176" width="99" height="46" rx="6" fill="#ffffff" stroke="#e6e4df"/>
+        <text x="57.5" y="194" text-anchor="middle" font-size="11" fill="#57534e">Theorem</text>
+        <text x="57.5" y="213" text-anchor="middle" font-size="14" font-weight="700" font-family="Menlo,monospace" fill="#8c1515">2.73&times;</text>
+
+        <rect x="116" y="176" width="99" height="46" rx="6" fill="#ffffff" stroke="#e6e4df"/>
+        <text x="165.5" y="194" text-anchor="middle" font-size="11" fill="#57534e">Scene</text>
+        <text x="165.5" y="213" text-anchor="middle" font-size="14" font-weight="700" font-family="Menlo,monospace" fill="#8c1515">2.49&times;</text>
+
+        <rect x="224" y="176" width="99" height="46" rx="6" fill="#ffffff" stroke="#e6e4df"/>
+        <text x="273.5" y="194" text-anchor="middle" font-size="11" fill="#57534e">Skeleton</text>
+        <text x="273.5" y="213" text-anchor="middle" font-size="14" font-weight="700" font-family="Menlo,monospace" fill="#8c1515">2.49&times;</text>
+
+        <rect x="332" y="176" width="100" height="46" rx="6" fill="#ffffff" stroke="#e6e4df"/>
+        <text x="382" y="194" text-anchor="middle" font-size="11" fill="#57534e">Story</text>
+        <text x="382" y="213" text-anchor="middle" font-size="14" font-weight="700" font-family="Menlo,monospace" fill="#8c1515">2.40&times;</text>
+      </svg>
+    </div>
+  </div>
+  <figcaption>Left: Even compact frontier models with 83%&ndash;90% paired scene identification drop 19.5&ndash;24.3 percentage points when matching the very same scenes directly to stories. Right: Across 40 evaluated models, identification confusions concentrate along single-step generating edits of the motif category in every voice, more than doubling the correlation of raw skeleton graph-edit distance.</figcaption>
+</figure>
+
 <div class="finding">
-  <p class="headline">On the very same scenes, at the very same 4-way odds,
-  identifying the structure beats carrying it across voices by
-  <span class="num">17&ndash;42 points</span>.</p>
-  <p>Our adversarial split asks a model to pick a scene's motif from its three
-  nearest confusables (4-way). A separate task asks it to match the same scene
-  to the one story (of four) that shares its structure &mdash; same odds, same
-  images. Every model does far better at the first:
-  GPT-5.5 <span class="num">86% &rarr; 69%</span>,
-  Claude Opus 4.8 <span class="num">81% &rarr; 42%</span>
-  (exact McNemar <span class="num">p&le;2.8&times;10<sup>-7</sup></span> for every vision model). The bottleneck is not
-  fine discrimination; it is cross-voice transport.</p>
+  <p class="headline">Component recognition without cross-voice integration.</p>
+  <p>Restricting evaluation strictly to items where a model independently labels the
+  source scene and all four candidate stories correctly still leaves substantial
+  direct matching errors. Within the Qwen3-VL family from 2B to 32B, standalone
+  scene identification climbs from <span class="num">31.0%</span> to
+  <span class="num">60.5%</span> and story identification from
+  <span class="num">24.0%</span> to <span class="num">63.6%</span>, while direct
+  scene-to-story matching plateaus at <span class="num">39.5%</span> from 4B to
+  32B. On 40 naturally occurring cultural and physical artifacts &mdash; the
+  mountain monk folk tale, the Liar paradox, Escher prints, Bach's
+  <em>Crab Canon</em>, Penrose tilings, honeycombs and river watersheds &mdash;
+  models recognize the motif at <span class="num">82.5%&ndash;97.5%</span>
+  accuracy yet still suffer a <span class="num">10.5&ndash;39.4 point</span>
+  cross-voice transfer drop.</p>
 </div>
-<figure><img src="assets/figs/mapping_gap_v2.png" alt="recognition vs mapping gap">
-  <figcaption>Chance-corrected &kappa;: within-family identification (recognition)
-  vs cross-voice matching (mapping), on the same scenes.</figcaption></figure>
-<h3>2 &nbsp;In one model family, scale improves recognition but not mapping</h3>
+</section>
+
+<section id="cognitive-tools">
+<h2>Abstraction as a cognitive tool, tested</h2>
+<p class="lead">Why does explicit abstraction unlock cross-voice transfer where direct
+matching stalls? Evaluating the latest compact multimodal models across OpenAI,
+Google and Anthropic &mdash; GPT-6 Luna, Gemini 4 Hydrogen and Claude Haiku 5.5
+&mdash; establishes four functional properties that distinguish a genuine cognitive
+tool from a surface template lookup.</p>
+
+<figure class="svg-figure" aria-label="Four functional signatures of abstraction as a cognitive tool">
+  <div class="fig-grid-2">
+    <!-- Panel A: Pure invariants & causal specificity -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">1</span> Pure relational invariants &amp; causal specificity</div>
+        <div class="fp-sub">Voice-agnostic rules stripped of all story cues (210 scene-to-story items)</div>
+      </div>
+      <svg viewBox="0 0 440 218" role="img" aria-label="Grouped bar chart comparing misaligned invariants, no menu, and pure relational invariants">
+        <!-- Legend -->
+        <rect x="122" y="4" width="10" height="10" rx="2" fill="#d9b6b0"/>
+        <text x="136" y="13" font-size="11" fill="#57534e">Misaligned</text>
+        <rect x="206" y="4" width="10" height="10" rx="2" fill="#9ca3af"/>
+        <text x="220" y="13" font-size="11" fill="#57534e">No menu</text>
+        <rect x="284" y="4" width="10" height="10" rx="2" fill="#8c1515"/>
+        <text x="298" y="13" font-size="11" font-weight="600" fill="#8c1515">Pure invariants</text>
+        <!-- Scale: x = 122 + pct * 2.25 -->
+        <!-- Gemini 4 Hydrogen: 68.6, 71.9, 88.1 -->
+        <text x="114" y="48" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">Gemini 4 Hydrogen</text>
+        <rect x="122" y="28" width="154.4" height="12" rx="2" fill="#d9b6b0"/>
+        <text x="281" y="38" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">68.6%</text>
+        <rect x="122" y="42" width="161.8" height="12" rx="2" fill="#9ca3af"/>
+        <text x="288" y="52" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">71.9%</text>
+        <rect x="122" y="56" width="198.2" height="12" rx="2" fill="#8c1515"/>
+        <text x="325" y="66" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">88.1% (&minus;69% tok)</text>
+
+        <!-- GPT-6 Luna: 43.3, 58.6, 80.0 -->
+        <text x="114" y="112" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">GPT-6 Luna</text>
+        <rect x="122" y="92" width="97.4" height="12" rx="2" fill="#d9b6b0"/>
+        <text x="224" y="102" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">43.3%</text>
+        <rect x="122" y="106" width="131.9" height="12" rx="2" fill="#9ca3af"/>
+        <text x="259" y="116" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">58.6%</text>
+        <rect x="122" y="120" width="180.0" height="12" rx="2" fill="#8c1515"/>
+        <text x="307" y="130" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">80.0% (&minus;50% tok)</text>
+
+        <!-- Claude Haiku 5.5: 43.8, 30.0, 78.1 (81.9 proj) -->
+        <text x="114" y="176" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">Claude Haiku 5.5</text>
+        <rect x="122" y="156" width="98.6" height="12" rx="2" fill="#d9b6b0"/>
+        <text x="225" y="166" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">43.8%</text>
+        <rect x="122" y="170" width="67.5" height="12" rx="2" fill="#9ca3af"/>
+        <text x="194" y="180" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">30.0%</text>
+        <rect x="122" y="184" width="175.7" height="12" rx="2" fill="#8c1515"/>
+        <text x="303" y="194" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">78.1% (81.9% proj.)</text>
+
+        <line x1="122" y1="205" x2="347" y2="205" stroke="#d6d3cd" stroke-width="1"/>
+        <text x="122" y="216" text-anchor="middle" font-size="10" fill="#57534e">0%</text>
+        <text x="234.5" y="216" text-anchor="middle" font-size="10" fill="#57534e">50%</text>
+        <text x="347" y="216" text-anchor="middle" font-size="10" fill="#57534e">100%</text>
+      </svg>
+    </div>
+
+    <!-- Panel B: Upfront encoding amortization -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">2</span> Upfront encoding amortization &amp; inheritance</div>
+        <div class="fp-sub">Cumulative total tokens per motif across 1 to 5 held-out queries</div>
+      </div>
+      <svg viewBox="0 0 440 218" role="img" aria-label="Cumulative token trajectories showing break-even within 1 to 2 queries">
+        <!-- Legend -->
+        <line x1="56" y1="10" x2="76" y2="10" stroke="#6b7280" stroke-width="2" stroke-dasharray="4,3"/>
+        <text x="82" y="14" font-size="11" fill="#57534e">Raw multimodal exemplars</text>
+        <line x1="238" y1="10" x2="258" y2="10" stroke="#8c1515" stroke-width="2.2"/>
+        <text x="264" y="14" font-size="11" font-weight="600" fill="#8c1515">60-word unlabeled tool</text>
+
+        <!-- Horizontal grid: y = 186 - (tok/24000)*156 -->
+        <line x1="54" y1="186" x2="386" y2="186" stroke="#d6d3cd" stroke-width="1"/>
+        <line x1="54" y1="134" x2="386" y2="134" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="54" y1="82" x2="386" y2="82" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="54" y1="30" x2="386" y2="30" stroke="#ece9e2" stroke-width="1"/>
+        <text x="48" y="189" text-anchor="end" font-size="10" fill="#57534e">0k</text>
+        <text x="48" y="137" text-anchor="end" font-size="10" fill="#57534e">8k</text>
+        <text x="48" y="85" text-anchor="end" font-size="10" fill="#57534e">16k</text>
+        <text x="48" y="33" text-anchor="end" font-size="10" fill="#57534e">24k</text>
+
+        <!-- Raw exemplar curves (dashed) -->
+        <polyline fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="4,3" points="64,153.3 142,122.5 220,89.6 298,56.9 376,37.8"/>
+        <polyline fill="none" stroke="#9ca3af" stroke-width="1.7" stroke-dasharray="4,3" points="64,161.4 142,139.6 220,121.3 298,101.0 376,88.4"/>
+        <polyline fill="none" stroke="#b5b0a8" stroke-width="1.7" stroke-dasharray="4,3" points="64,164.9 142,141.3 220,124.0 298,105.7 376,93.8"/>
+
+        <!-- Induced / inherited tool curves (solid cardinal tones) -->
+        <polyline fill="none" stroke="#8c1515" stroke-width="2.3" points="64,148.0 142,135.6 220,121.8 298,111.2 376,104.6"/>
+        <polyline fill="none" stroke="#b43b3b" stroke-width="2.1" points="64,163.8 142,154.6 220,148.9 298,134.3 376,130.2"/>
+        <polyline fill="none" stroke="#7c2d12" stroke-width="2.3" points="64,165.6 142,157.4 220,152.2 298,143.6 376,140.6"/>
+
+        <!-- Endpoint labels at K=5 -->
+        <text x="381" y="40" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">22.8k</text>
+        <text x="381" y="88" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">15.0k</text>
+        <text x="381" y="107" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">12.5k (&minus;45%)</text>
+        <text x="381" y="132" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#b43b3b">8.6k (&minus;43%)</text>
+        <text x="381" y="145" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#7c2d12">7.0k (&minus;51%)</text>
+
+        <!-- Break-even badge -->
+        <rect x="64" y="34" width="166" height="34" rx="5" fill="#ffffff" stroke="#e4c7c4"/>
+        <text x="72" y="49" font-size="10.2" font-weight="600" fill="#8c1515">Break-even in 1&ndash;2 queries</text>
+        <text x="72" y="62" font-size="9.8" fill="#57534e">Inherited rule: 84.8% &rarr; 88.8%</text>
+
+        <!-- X ticks -->
+        <text x="64" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">1 query</text>
+        <text x="142" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">2</text>
+        <text x="220" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">3</text>
+        <text x="298" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">4</text>
+        <text x="376" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">5 queries</text>
+      </svg>
+    </div>
+
+    <!-- Panel C: Asymptotic scale invariance -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">3</span> Scale invariance across three orders of magnitude</div>
+        <div class="fp-sub">Mean completion tokens from problem size 8 to 2,048 (100 exact items/model)</div>
+      </div>
+      <svg viewBox="0 0 440 218" role="img" aria-label="Completion token scaling from 8 to 2,048 showing polynomial growth under operational trace versus flat scaling under algebraic invariant tools">
+        <line x1="56" y1="10" x2="76" y2="10" stroke="#6b7280" stroke-width="2" stroke-dasharray="4,3"/>
+        <text x="82" y="14" font-size="11" fill="#57534e">Step-by-step trace</text>
+        <line x1="216" y1="10" x2="236" y2="10" stroke="#8c1515" stroke-width="2.3"/>
+        <text x="242" y="14" font-size="11" font-weight="600" fill="#8c1515">Algebraic invariant tool</text>
+
+        <!-- Grid: y = 186 - (tok/3800)*152 -->
+        <line x1="54" y1="186" x2="386" y2="186" stroke="#d6d3cd" stroke-width="1"/>
+        <line x1="54" y1="146" x2="386" y2="146" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="54" y1="106" x2="386" y2="106" stroke="#ece9e2" stroke-width="1"/>
+        <line x1="54" y1="66" x2="386" y2="66" stroke="#ece9e2" stroke-width="1"/>
+        <text x="48" y="189" text-anchor="end" font-size="10" fill="#57534e">0</text>
+        <text x="48" y="149" text-anchor="end" font-size="10" fill="#57534e">1k</text>
+        <text x="48" y="109" text-anchor="end" font-size="10" fill="#57534e">2k</text>
+        <text x="48" y="69" text-anchor="end" font-size="10" fill="#57534e">3k</text>
+
+        <!-- Trace trajectories (dashed rising) -->
+        <polyline fill="none" stroke="#6b7280" stroke-width="1.9" stroke-dasharray="4,3" points="64,145.4 142,92.9 220,62.1 298,54.2 376,42.4"/>
+        <polyline fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-dasharray="4,3" points="64,143.9 142,92.1 220,51.5 298,65.5 376,84.7"/>
+        <polyline fill="none" stroke="#b5b0a8" stroke-width="1.7" stroke-dasharray="4,3" points="64,172.5 142,144.6 220,121.4 298,127.7 376,125.7"/>
+
+        <!-- Invariant tool trajectories (flat solid cardinal) -->
+        <polyline fill="none" stroke="#b43b3b" stroke-width="2.1" points="64,116.4 142,101.9 220,102.8 298,97.8 376,112.2"/>
+        <polyline fill="none" stroke="#8c1515" stroke-width="2.4" points="64,132.8 142,125.2 220,138.6 298,146.8 376,131.2"/>
+        <polyline fill="none" stroke="#7c2d12" stroke-width="2.1" points="64,148.8 142,155.5 220,161.6 298,156.8 376,156.2"/>
+
+        <text x="381" y="45" font-size="9.6" font-family="Menlo,monospace" fill="#57534e">Claude trace</text>
+        <text x="381" y="87" font-size="9.6" font-family="Menlo,monospace" fill="#57534e">Gemini trace</text>
+        <text x="381" y="114" font-size="9.6" font-weight="600" font-family="Menlo,monospace" fill="#b43b3b">Claude 98%</text>
+        <text x="381" y="135" font-size="9.6" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">Gemini 100%</text>
+        <text x="381" y="160" font-size="9.6" font-weight="600" font-family="Menlo,monospace" fill="#7c2d12">Luna flat</text>
+
+        <!-- X ticks -->
+        <text x="64" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">8</text>
+        <text x="142" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">32</text>
+        <text x="220" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">128</text>
+        <text x="298" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">512</text>
+        <text x="376" y="203" text-anchor="middle" font-size="10.5" fill="#57534e">2,048</text>
+      </svg>
+    </div>
+
+    <!-- Panel D: Constructing new worlds -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">4</span> Constructing new worlds via concept recombination</div>
+        <div class="fp-sub">Dual deterministic form-checker satisfaction across unseen worlds</div>
+      </div>
+      <svg viewBox="0 0 440 218" role="img" aria-label="Comparison of raw exemplars versus explicit abstract concept rules on dual-constraint synthesis of unseen worlds">
+        <rect x="134" y="4" width="10" height="10" rx="2" fill="#9ca3af"/>
+        <text x="148" y="13" font-size="11" fill="#57534e">Raw exemplars</text>
+        <rect x="252" y="4" width="10" height="10" rx="2" fill="#8c1515"/>
+        <text x="266" y="13" font-size="11" font-weight="600" fill="#8c1515">Explicit concept rules</text>
+
+        <!-- Scale: x = 134 + pct * 2.45 -->
+        <!-- Gemini 4 Hydrogen: 72.9 -> 100.0 -->
+        <text x="126" y="44" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">Gemini 4 Hydrogen</text>
+        <rect x="134" y="27" width="178.6" height="12" rx="2" fill="#9ca3af"/>
+        <text x="318" y="37" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">72.9%</text>
+        <rect x="134" y="42" width="245.0" height="12" rx="2" fill="#8c1515"/>
+        <text x="384" y="52" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">100.0%</text>
+
+        <!-- Claude Haiku 5.5: 70.8 -> 93.8 -->
+        <text x="126" y="88" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">Claude Haiku 5.5</text>
+        <rect x="134" y="71" width="173.5" height="12" rx="2" fill="#9ca3af"/>
+        <text x="313" y="81" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">70.8%</text>
+        <rect x="134" y="86" width="229.8" height="12" rx="2" fill="#8c1515"/>
+        <text x="369" y="96" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">93.8%</text>
+
+        <!-- GPT-6 Luna: 62.5 -> 62.5 -->
+        <text x="126" y="132" text-anchor="end" font-size="11.8" font-weight="600" fill="#18181b">GPT-6 Luna</text>
+        <rect x="134" y="115" width="153.1" height="12" rx="2" fill="#9ca3af"/>
+        <text x="292" y="125" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">62.5%</text>
+        <rect x="134" y="130" width="153.1" height="12" rx="2" fill="#8c1515"/>
+        <text x="292" y="140" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">62.5%</text>
+
+        <!-- Conflicting surface formats: 0.0 -> 100.0 -->
+        <line x1="12" y1="154" x2="428" y2="154" stroke="#e6e4df" stroke-width="1"/>
+        <text x="126" y="175" text-anchor="end" font-size="11.2" font-weight="600" fill="#8c1515">Conflicting formats</text>
+        <text x="126" y="189" text-anchor="end" font-size="10" fill="#57534e">(Cycle + speakers)</text>
+        <rect x="134" y="164" width="3" height="11" rx="1" fill="#9ca3af"/>
+        <text x="143" y="174" font-size="10.5" font-family="Menlo,monospace" fill="#57534e">0.0% (all 3 models)</text>
+        <rect x="134" y="179" width="245.0" height="12" rx="2" fill="#8c1515"/>
+        <text x="384" y="189" font-size="10.5" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">100.0%</text>
+
+        <line x1="134" y1="204" x2="379" y2="204" stroke="#d6d3cd" stroke-width="1"/>
+        <text x="134" y="216" text-anchor="middle" font-size="10" fill="#57534e">0%</text>
+        <text x="256.5" y="216" text-anchor="middle" font-size="10" fill="#57534e">50%</text>
+        <text x="379" y="216" text-anchor="middle" font-size="10" fill="#57534e">100%</text>
+      </svg>
+    </div>
+  </div>
+  <figcaption>Four signatures of abstraction as a cognitive tool across compact multimodal frontier models. Pure voice-agnostic invariants match or outperform full operational menus at half the prompt budget while cutting output tokens by 50%&ndash;69%; self-induced 60-word rules pay for their upfront encoding within 1&ndash;2 queries and transfer across vendors; algebraic invariants flatten token scaling up to 2,048 elements; and explicit rules unlock compositional synthesis of unseen worlds where raw exemplar imitation collapses.</figcaption>
+</figure>
+
+<div class="table-wrap">
+  <table class="data-table" aria-label="Cognitive tool ablation and amortization summary">
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>No Menu %</th>
+        <th>Names Only %</th>
+        <th>Pure Invariants %</th>
+        <th>Misaligned %</th>
+        <th>Output Token Change</th>
+        <th>5-Query Token Savings</th>
+        <th>New-World Synthesis (Ex. &rarr; Rule)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gemini 4 Hydrogen</td>
+        <td>71.9</td>
+        <td>87.6</td>
+        <td class="hi">88.1</td>
+        <td>68.6</td>
+        <td class="hi">&minus;69.2%</td>
+        <td>&minus;42.8% (inherited)</td>
+        <td class="hi">72.9% &rarr; 100.0%</td>
+      </tr>
+      <tr>
+        <td>GPT-6 Luna</td>
+        <td>58.6</td>
+        <td>75.2</td>
+        <td class="hi">80.0</td>
+        <td>43.3</td>
+        <td class="hi">&minus;50.3%</td>
+        <td class="hi">&minus;50.7% (self)</td>
+        <td>62.5% &rarr; 62.5%</td>
+      </tr>
+      <tr>
+        <td>Claude Haiku 5.5</td>
+        <td>30.0</td>
+        <td>73.8</td>
+        <td class="hi">78.1 (81.9 proj.)</td>
+        <td>43.8</td>
+        <td>Explicit projection</td>
+        <td>&minus;45.1% (inherited)</td>
+        <td class="hi">70.8% &rarr; 93.8%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 <div class="finding">
-  <p class="headline">Growing a model 7B&nbsp;&rarr;&nbsp;14B lifts recognition
-  by <span class="num">+27 points</span> and moves mapping
-  by <span class="num">exactly zero</span>.</p>
-  <p>In the Qwen2.5 family, story&nbsp;&rarr;&nbsp;motif identification climbs
-  <span class="num">16.5% &rarr; 43.8%</span>
-  (p&nbsp;=&nbsp;2&times;10<sup>-9</sup>), while story&nbsp;&rarr;&nbsp;theorem
-  matching stays pinned at
-  <span class="num">34.7% &rarr; 34.7%</span>
-  (14 items flip each way; p&nbsp;=&nbsp;1.0). In this controlled comparison, the larger model reads structure better without improving transfer.</p>
+  <p class="headline">Cross-vendor transmission of unlabeled conceptual tools.</p>
+  <p>When a model reads three multimodal observations once and distills a motif-name-free
+  structural rule of at most 60 words, that compact text tool transfers cleanly across model
+  families: both GPT-6 Luna and Claude Haiku 5.5 improve from
+  <span class="num">84.8%</span> with their own self-induced descriptions to
+  <span class="num">88.8%</span> when inheriting the unlabeled conceptual tools
+  distilled by Gemini 4 Hydrogen, with zero visual or narrative demonstrations at
+  query time.</p>
 </div>
-<h3>3 &nbsp;Errors live in conceptual geometry</h3>
-<div class="finding">
-  <p class="headline">When a model is wrong, it is wrong toward the
-  formally-nearest motif <span class="num">2.2&times;</span> more often than chance.</p>
-  <p>Across <span class="num">1,450</span> identification errors,
-  <span class="num">45%</span> land on a designed
-  nearest-neighbor motif (chance <span class="num">20.6%</span>;
-  permutation p&nbsp;&lt;&nbsp;10<sup>-4</sup>). An <em>independently</em> derived
-  graph-edit distance &mdash; read straight off the released skeleton programs,
-  never used to build the benchmark &mdash; reproduces the same concentration.
-  Three perceptual embeddings (DINOv2, CLIP, SigLIP) do not explain it: errors
-  track the designed <em>formal</em> geometry more than any measured perceptual one.</p>
+</section>
+
+<section id="morphisms">
+<h2>Three levels of categorical isomorphism and closing the discovery loop</h2>
+<p class="lead">Can a model carry not just an isolated concept, but a
+<em>structural transformation</em> ($a \to a' \Rightarrow b \to b?$)? Decomposing
+arrow-level computation across three mathematical regimes &mdash; alongside our
+1,520-item categorical computation suite and counterexample-driven rule
+reconstruction &mdash; reveals both where abstract stepping stones succeed and
+where current models remain sharply object-bound.
+<a href="catlab-demo.html">Explore interactive task items &rarr;</a></p>
+
+<figure class="svg-figure" aria-label="Three-level categorical isomorphism, two-step composition stepping stones, and closed-loop tool reconstruction">
+  <div class="fig-grid-3">
+    <!-- Panel A: Three isomorphism levels -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">A</span> Three regimes of $a \to a' \Rightarrow b \to b?$</div>
+        <div class="fp-sub">Pooled compact-frontier accuracy across levels</div>
+      </div>
+      <svg viewBox="0 0 300 222" role="img" aria-label="Comparison of exact functorial conjugation, cross-voice naturality squares, and disjoint-object operator isomorphism">
+        <rect x="10" y="4" width="9" height="9" rx="2" fill="#9ca3af"/>
+        <text x="23" y="12.5" font-size="10.2" fill="#57534e">Unguided</text>
+        <rect x="88" y="4" width="9" height="9" rx="2" fill="#8c1515"/>
+        <text x="101" y="12.5" font-size="10.2" font-weight="600" fill="#8c1515">With abstract tool / reasoning</text>
+
+        <!-- Scale: x = 12 + pct * 2.25 -->
+        <!-- Regime 1: Exact conjugation 93.3 -> 95.4 -->
+        <text x="12" y="36" font-size="11.2" font-weight="600" fill="#18181b">Exact symbolic conjugation</text>
+        <rect x="12" y="42" width="209.9" height="11" rx="2" fill="#9ca3af"/>
+        <text x="227" y="51.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">93.3%</text>
+        <rect x="12" y="55" width="214.7" height="11" rx="2" fill="#8c1515"/>
+        <text x="232" y="64.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">95.4%</text>
+
+        <!-- Regime 2: Cross-voice naturality squares 65.6 -> 83.3 -->
+        <text x="12" y="92" font-size="11.2" font-weight="600" fill="#18181b">Cross-voice naturality squares</text>
+        <rect x="12" y="98" width="147.6" height="11" rx="2" fill="#9ca3af"/>
+        <text x="165" y="107.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">65.6%</text>
+        <rect x="12" y="111" width="187.4" height="11" rx="2" fill="#8c1515"/>
+        <text x="205" y="120.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">83.3%</text>
+
+        <!-- Regime 3: Disjoint-object operator analogy 10.1 -> 14.9 -->
+        <text x="12" y="148" font-size="11.2" font-weight="600" fill="#18181b">Disjoint-object operator analogy</text>
+        <rect x="12" y="154" width="22.7" height="11" rx="2" fill="#9ca3af"/>
+        <text x="40" y="163.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">10.1%</text>
+        <rect x="12" y="167" width="33.5" height="11" rx="2" fill="#8c1515"/>
+        <text x="51" y="176.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">14.9%</text>
+
+        <rect x="12" y="188" width="276" height="28" rx="5" fill="#ffffff" stroke="#e4c7c4"/>
+        <text x="20" y="206" font-size="10" fill="#8c1515">60%&ndash;93% of disjoint errors copy endpoint a&prime;</text>
+      </svg>
+    </div>
+
+    <!-- Panel B: Resolving the 2-step composition cliff -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">B</span> Two-step narrative composition</div>
+        <div class="fp-sub">Generic CoT gives zero gain; stepping stones unlock &gt;91%</div>
+      </div>
+      <svg viewBox="0 0 300 222" role="img" aria-label="Two-step cross-voice narrative composition comparing direct, generic CoT, and explicit abstract stepping stones">
+        <rect x="10" y="4" width="9" height="9" rx="2" fill="#cbd5e1"/>
+        <text x="22" y="12.5" font-size="10" fill="#57534e">Direct</text>
+        <rect x="64" y="4" width="9" height="9" rx="2" fill="#9ca3af"/>
+        <text x="76" y="12.5" font-size="10" fill="#57534e">Generic CoT</text>
+        <rect x="150" y="4" width="9" height="9" rx="2" fill="#8c1515"/>
+        <text x="162" y="12.5" font-size="10" font-weight="600" fill="#8c1515">Stepping stones</text>
+
+        <!-- Gemini 4 Hydrogen: 83.3, 83.3, 97.2 -->
+        <text x="12" y="34" font-size="11.2" font-weight="600" fill="#18181b">Gemini 4 Hydrogen</text>
+        <rect x="12" y="40" width="187.4" height="10" rx="2" fill="#cbd5e1"/>
+        <text x="205" y="49" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">83.3%</text>
+        <rect x="12" y="52" width="187.4" height="10" rx="2" fill="#9ca3af"/>
+        <text x="205" y="61" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">83.3%</text>
+        <rect x="12" y="64" width="218.7" height="10" rx="2" fill="#8c1515"/>
+        <text x="236" y="73" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">97.2%</text>
+
+        <!-- GPT-6 Luna: 58.3, 54.2, 91.7 -->
+        <text x="12" y="96" font-size="11.2" font-weight="600" fill="#18181b">GPT-6 Luna</text>
+        <rect x="12" y="102" width="131.2" height="10" rx="2" fill="#cbd5e1"/>
+        <text x="149" y="111" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">58.3%</text>
+        <rect x="12" y="114" width="122.0" height="10" rx="2" fill="#9ca3af"/>
+        <text x="140" y="123" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">54.2%</text>
+        <rect x="12" y="126" width="206.3" height="10" rx="2" fill="#8c1515"/>
+        <text x="224" y="135" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">91.7%</text>
+
+        <!-- Claude Haiku 5.5: 48.6, 48.6, 91.7 -->
+        <text x="12" y="158" font-size="11.2" font-weight="600" fill="#18181b">Claude Haiku 5.5</text>
+        <rect x="12" y="164" width="109.4" height="10" rx="2" fill="#cbd5e1"/>
+        <text x="127" y="173" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">48.6%</text>
+        <rect x="12" y="176" width="109.4" height="10" rx="2" fill="#9ca3af"/>
+        <text x="127" y="185" font-size="9.8" font-family="Menlo,monospace" fill="#57534e">48.6%</text>
+        <rect x="12" y="188" width="206.3" height="10" rx="2" fill="#8c1515"/>
+        <text x="224" y="197" font-size="9.8" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">91.7%</text>
+
+        <line x1="12" y1="208" x2="237" y2="208" stroke="#d6d3cd" stroke-width="1"/>
+        <text x="12" y="219" font-size="9.5" fill="#57534e">0%</text>
+        <text x="237" y="219" text-anchor="end" font-size="9.5" fill="#57534e">100%</text>
+      </svg>
+    </div>
+
+    <!-- Panel C: Closed-loop tool reconstruction -->
+    <div class="fig-panel">
+      <div>
+        <div class="fp-head"><span class="fp-tag">C</span> Closed-loop tool reconstruction</div>
+        <div class="fp-sub">1-hop boundary-foil confusion before vs. after 1 counterexample</div>
+      </div>
+      <svg viewBox="0 0 300 222" role="img" aria-label="Reduction in 1-hop boundary-foil confusion across held-out voices after reconstructing a 50-word conceptual tool from one counterexample">
+        <rect x="10" y="4" width="9" height="9" rx="2" fill="#9ca3af"/>
+        <text x="23" y="12.5" font-size="10.2" fill="#57534e">Initial rule</text>
+        <rect x="96" y="4" width="9" height="9" rx="2" fill="#8c1515"/>
+        <text x="109" y="12.5" font-size="10.2" font-weight="600" fill="#8c1515">Reconstructed rule (lower is better)</text>
+
+        <!-- Scale: 0..22% mapped to width 0..210 (9.5px per %) -->
+        <!-- Pooled: 13.2% -> 6.9% -->
+        <text x="12" y="38" font-size="11.2" font-weight="600" fill="#18181b">Pooled across models</text>
+        <rect x="12" y="44" width="125.4" height="11" rx="2" fill="#9ca3af"/>
+        <text x="143" y="53.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">13.2%</text>
+        <rect x="12" y="57" width="65.6" height="11" rx="2" fill="#8c1515"/>
+        <text x="83" y="66.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">6.9% (&minus;47% rel.)</text>
+
+        <!-- Gemini 4 Hydrogen: 14.6% -> 6.2% -->
+        <text x="12" y="94" font-size="11.2" font-weight="600" fill="#18181b">Gemini 4 Hydrogen</text>
+        <rect x="12" y="100" width="138.7" height="11" rx="2" fill="#9ca3af"/>
+        <text x="156" y="109.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">14.6%</text>
+        <rect x="12" y="113" width="58.9" height="11" rx="2" fill="#8c1515"/>
+        <text x="76" y="122.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">6.2% (acc 81.2%)</text>
+
+        <!-- Claude Haiku 5.5: 16.7% -> 6.2% -->
+        <text x="12" y="150" font-size="11.2" font-weight="600" fill="#18181b">Claude Haiku 5.5</text>
+        <rect x="12" y="156" width="158.7" height="11" rx="2" fill="#9ca3af"/>
+        <text x="176" y="165.5" font-size="10" font-family="Menlo,monospace" fill="#57534e">16.7%</text>
+        <rect x="12" y="169" width="58.9" height="11" rx="2" fill="#8c1515"/>
+        <text x="76" y="178.5" font-size="10" font-weight="600" font-family="Menlo,monospace" fill="#8c1515">6.2% (acc 60.4%)</text>
+
+        <rect x="12" y="188" width="276" height="28" rx="5" fill="#ffffff" stroke="#e6e4df"/>
+        <text x="20" y="206" font-size="10" fill="#57534e">Tested zero-shot on Story, Theorem, Scene &amp; Wild</text>
+      </svg>
+    </div>
+  </div>
+  <figcaption>Three-regime categorical computation and conceptual reconstruction. Compact frontier models near-saturate symbolic functorial conjugation across isomorphic categories (Lo Shu and Fifteen game, Catalan trees and Dyck words, Fano polarity, modular cycles), recover cross-voice naturality squares and two-step narrative composition via explicit abstract stepping stones, and halve held-out boundary-foil confusions after rewriting an induced rule from one counterexample &mdash; yet remain dominated by target-endpoint copying on disjoint-object operator analogy.</figcaption>
+</figure>
+
+<div class="table-wrap">
+  <table class="data-table" aria-label="Three-level categorical isomorphism and stepping-stone summary">
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>Symbolic Conjugation (Direct &rarr; CoT)</th>
+        <th>Cross-Voice Squares (Direct &rarr; Tool)</th>
+        <th>Scene &rarr; Theorem (Direct &rarr; Tool)</th>
+        <th>2-Step Story (Direct / CoT / Stepping Stone)</th>
+        <th>Disjoint-Object Operator (Direct &rarr; Tool)</th>
+        <th>Endpoint Copy Share</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gemini 4 Hydrogen</td>
+        <td class="hi">100.0% &rarr; 100.0%</td>
+        <td class="hi">79.2% &rarr; 88.5%</td>
+        <td>83.3% &rarr; 83.3%</td>
+        <td class="hi">83.3% / 83.3% / 97.2%</td>
+        <td class="hi">12.5% &rarr; 21.9%</td>
+        <td>60.0%&ndash;88.1%</td>
+      </tr>
+      <tr>
+        <td>GPT-6 Luna</td>
+        <td>88.8% &rarr; 92.5%</td>
+        <td>67.7% &rarr; 78.1%</td>
+        <td>58.3% &rarr; 70.8%</td>
+        <td class="hi">58.3% / 54.2% / 91.7%</td>
+        <td>6.2% &rarr; 13.5%</td>
+        <td>75.9%&ndash;84.4%</td>
+      </tr>
+      <tr>
+        <td>Claude Haiku 5.5</td>
+        <td>91.2% &rarr; 93.8%</td>
+        <td class="hi">50.0% &rarr; 83.3%</td>
+        <td class="hi">41.7% &rarr; 91.7%</td>
+        <td class="hi">48.6% / 48.6% / 91.7%</td>
+        <td>11.5% &rarr; 9.4%</td>
+        <td>86.2%&ndash;92.8%</td>
+      </tr>
+    </tbody>
+  </table>
 </div>
-<h3>4 &nbsp;A voice gradient</h3>
-<div class="finding">
-  <p class="headline">Structure is easiest stated as a theorem, hardest carried
-  across voices &mdash; a clean ordering once you correct for chance.</p>
-  <p>Because the tasks differ in difficulty floor (25-way vs 4-way), we score
-  every cell as &kappa;&nbsp;=&nbsp;(acc&nbsp;&minus;&nbsp;chance)/(1&nbsp;&minus;&nbsp;chance).
-  Pooled over the four proprietary frontier models, &kappa; falls monotonically:
-  theorem <span class="num">0.86</span> &gt;
-  story <span class="num">0.85</span> &gt;
-  skeleton <span class="num">0.79</span> &gt;
-  scene <span class="num">0.72</span> &gt;
-  cross-voice <span class="num">0.44</span>. Cross-voice is
-  the lowest for every one of the eight vision models in &ge;99.5% of bootstrap resamples.</p>
-</div>
-<figure><img src="assets/figs/gradient_kappa_v2.png" alt="voice gradient by kappa">
-  <figcaption>Chance-corrected accuracy (&kappa;) by voice, eight vision-capable
-  models, with bootstrap 95% intervals. Chance sits at &kappa;&nbsp;=&nbsp;0.</figcaption></figure>
-<h3>5 &nbsp;Different models fall into the same traps</h3>
-<div class="finding">
-  <p class="headline">When two frontier models miss the same item, they pick the
-  <em>same</em> wrong motif up to <span class="num">80%</span> of the time.</p>
-  <p>GPT-5.5 and Gemini 3.1 Pro &mdash; different vendors, different training data &mdash; converge
-  on the same conceptual confusions on the same stimuli. The agreement suggests that some difficult boundaries are shared across models rather than being idiosyncratic to a single system.</p>
-</div>
-<h3>6 &nbsp;Structure survives translation</h3>
-<div class="finding">
-  <p class="headline">The same stories in English and Chinese score
-  <span class="num">identically</span> (81.3% each), and when models err in both
-  languages they err toward the same motif far above chance.</p>
-  <p>What the benchmark probes is structural, not lexical: the shape, not the
-  words that carry it. This is why the dataset is English-primary with a Chinese
-  mirror rather than tied to either language.</p>
-</div>
-<h2><span class="k">error analysis</span>The hardest motifs</h2>
-<p>Pooled recall is lowest on the motifs at the conceptual core of GEB &mdash;
-<span class="num">figure ground</span> (23%), <span class="num">contraction fixed point</span> (32%), <span class="num">self reference</span> (34%), <span class="num">projective duality</span> (35%), <span class="num">nesting</span> (41%). Strikingly, these are also the structures the image generator
-itself could least often render faithfully (rank correlation
-&rho;&nbsp;=&nbsp;&minus;0.45): the strange loops and figure&ndash;grounds that
-are hard to <em>draw</em> are hard to <em>read</em>.</p>
+
 <div class="implication">
-<p><b>What these results mean for the larger question.</b> A learned label or
-successful within-voice classification is not sufficient evidence of a portable
-concept. The cross-voice tasks test whether a model can recover and reuse a
-structure despite a change in the representational language. The results do not
-establish the model's internal mechanism, but they give us a behavioral target
-for more general concept learning.</p>
+<p><b>What this three-regime law tells us.</b> Formal algebraic conjugation
+$b' = \Phi(f(\Phi^{-1}(b)))$ is already near ceiling once coordinates are
+explicit, and multi-step cross-voice composition succeeds whenever models
+checkpoint intermediate abstract motifs as explicit stepping stones (where extra
+unstructured chain-of-thought tokens alone yield zero improvement). The crisp
+unsolved frontier is <em>detaching a relational operator from the objects that
+demonstrated it</em>: when $\{a,a'\}$ and $\{b,b'\}$ share no motifs, models
+overwhelmingly copy the demonstration destination $a'$ into the target voice
+rather than transporting the abstract edit $\Delta Y$.</p>
 </div>
-<h2 id="morphisms"><span class="k">05 &middot; From objects to operations</span>Can a model transfer a structural change?</h2>
-<p>A categorical pilot, now a section of the paper: can a model apply a
-<em>structural change</em> (BEFORE&rarr;AFTER) to the same structure told in
-another voice? Models that reliably detect the change transport it far better in the
-theorem voice than in the story voice, where four of six models fall to
-chance &mdash; the mapping tax, lifted from objects to morphisms. All arms run
-through a single unified inference API at a pinned model version.
-<a href="catlab-demo.html">See the five task types &amp; live examples &rarr;</a></p>
+</section>
 
 <section class="vision" id="vision">
-<h2><span class="k">06 &middot; Research vision</span>Learning how to invent new ways of thinking</h2>
+<h2>Learning how to invent new ways of thinking</h2>
 <div class="essay">
-<p>Our long-term goal is not a model that memorizes more motifs. It is an
+<p>Our long-term goal is not a model that memorizes a larger list of motifs. It is an
 intelligent agent that starts with limited experience, explores its environment
-out of curiosity, discovers representations, composes them, and tests their
-consequences in new situations.</p>
-<p>When an abstraction fails at another scale or under a counterfactual
-intervention, the agent should learn to reconstruct its representation. An
-important open problem is how to make that learning work in practice:
-a collection of hard examples need not be more informative than broad ordinary
-experience, and reducing prediction error alone does not guarantee useful
-conceptual change.</p>
-<p>We would like to measure not only how accurately an agent reasons with the
-concepts it has acquired, but whether its new concepts reduce the computational
-cost of subsequent reasoning and improve its capacity for further discovery.
-Language is part of this story: a medium for accumulating, transmitting and
-revising cognitive tools.</p>
-<p>GEB-Bench provides a concrete starting point. Recognition, transfer and
-structural transformation are experimentally accessible steps toward the
-larger ambition of autonomous abstraction. They are not themselves tests of
-open-ended conceptual discovery.</p>
+out of curiosity, distills compact invariants, composes them into new worlds, and
+revises its conceptual language whenever an abstraction breaks at a boundary.</p>
+<p>GEB-Bench shows that explicit relational abstractions already behave as genuine
+cognitive tools for multimodal models &mdash; compressing reasoning tokens,
+amortizing across queries, transferring across model vendors, holding steady across
+three orders of scale, unlocking multi-step composition, and sharpening from minimal
+counterexamples &mdash; while pinpointing object-free relational operator transport
+as a concrete next target for representation learning.</p>
 <p class="insight">Can we build a machine that learns not only what is known,
 but how to construct increasingly powerful languages for understanding reality?</p>
 </div>
 </section>
-<h2 id="resources"><span class="k">Resources</span>Dataset &amp; code</h2>
-<p>All 1,156 items, the 25-motif library (real theorems + form devices), the
-generation and evaluation harness, and the analysis scripts are open. Code is
-MIT; the dataset is CC-BY-4.0.</p>
+
+<h2 id="resources">Dataset &amp; code</h2>
+<p>All 1,156 primary items, the 25-motif library (attributed theorems and
+deterministic form-device checkers), the controlled cognitive-tool and three-level
+categorical isomorphism suites, the 1,520-item categorical computation benchmark,
+and all evaluation and analysis scripts are open. Code is MIT; the dataset is
+CC-BY-4.0.</p>
 <p><a href="https://github.com/tongmd/GEBBench">github.com/tongmd/GEBBench</a></p>
-<h2 id="citation"><span class="k">citation</span>BibTeX</h2>
+
+<h2 id="citation">BibTeX</h2>
 <pre class="bibtex">@misc{zhang2026gebbench,
   title         = {GEB-Bench: Abstract Structures Told in Many Voices},
-  author        = {Zhang, Tong and Shi, Zhiyuan and Peng, Yun and Xie, Tao},
+  author        = {Zhang, Tong and Shi, Zhiyuan and Hu, Junhao and Peng, Yun and Xie, Tao},
   year          = {2026},
   eprint        = {2608.04111},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
   url           = {https://arxiv.org/abs/2608.04111}
 }</pre>
-<footer>GEB-Bench · abstract structures told in many voices ·
-  25 motifs &times; 4 voices, 1,156 items · scenes: gpt-image with programmatic
-  skeleton references · stories: form-device constrained, dual-screened ·
+<footer>GEB-Bench &mdash; abstract structures told in many voices<br>
+  25 motifs &times; 4 voices, 40 evaluated models, cognitive-tool &amp; categorical-isomorphism suites,
   code MIT, data CC-BY-4.0</footer>
 </div>
 </body>

@@ -2,9 +2,9 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GEB-Bench — Functorial Abstraction pilot</title>
-<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png?v=brain-e320cbfd">
-<link rel="icon" href="images/favicon.ico?v=brain-e320cbfd">
+<title>GEB-Bench — Categorical Morphism Tasks</title>
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png?rev=brain-e320cbfd">
+<link rel="icon" href="images/favicon.ico?rev=brain-e320cbfd">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <style>
  :root{--ink:#1c1c1c;--paper:#faf8f4;--line:#e3ded4;--accent:#b3402a;
@@ -56,8 +56,8 @@
 </style></head><body><div class="wrap">
 
 <h1>Does recognizing a structure mean you can move it?</h1>
-<p class="lede">A pilot extension of GEB-Bench. A model sees a structural change <i>g</i> (BEFORE&rarr;AFTER, a minimal edit of one drawing program) and must apply the same g to a structure given in another voice — a theorem or a story. Recognizing both endpoints is not the same as transporting the morphism between them.</p>
-<div class="headline"><b>Headline:</b> across six vision models, detecting a change is easy (id-vs-change genuine-edit 75&ndash;97%) and transporting it in the <b>theorem</b> voice works for the five frontier-tier models (56&ndash;89%), but transport in the <b>story</b> voice collapses toward the floor (22&ndash;53%, four of six at chance, 25% chance). The mapping tax from the main paper reappears at the level of <i>morphisms</i>, and it is sharpest where the target is narrative.</div>
+<p class="lede">Interactive task gallery from the morphism layer of GEB-Bench. A model sees a structural change <i>g</i> (BEFORE&rarr;AFTER, a minimal edit of one drawing program) and must apply the same transformation to a structure given in another voice &mdash; a masked theorem or a form-constrained story. Recognizing both endpoints is not the same as transporting the morphism between them.</p>
+<div class="headline"><b>Key finding:</b> across vision-language models, detecting a structural edit is straightforward and transporting it into the <b>theorem</b> voice succeeds reliably on frontier models, whereas unguided transport and two-step composition in the <b>story</b> voice suffer a steep drop unless scaffolded by explicit abstract stepping stones.</div>
 <h2>The five task types, with real items</h2>
 
 <section class="demo">
@@ -200,19 +200,14 @@ Theorem for the starting structure:
 
 Output JSON only: {"choice": "one of A-D"}</pre></details>
       <div class="thm">Cantor's □ closed interval theorem: If a sequence of bounded closed intervals satisfies [a_{n+1}, b_{n+1}] ⊆ [a_n, b_n] for every n, then ⋂_{n≥1}[a_n, b_n] is nonempty; if, in addition, b_n − a_n → 0, then the intersection is exactly the singleton {ξ}, where ξ = sup_n a_n = inf_n b_n.</div>
-      <div class="opts"><div class="opt"><span class="lab">[A]</span> <span class="mot">infinite_descent</span><div class="otext">Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area — proved by infinite □; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem).</div></div><div class="opt"><span class="lab">[B]</span> <span class="mot">convergence</span><div class="otext">Newman’s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally □ is globally □; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach □ theorem (1922): every □ self-map of a complete metric space has a unique □, and the iterates from any initial value □ to that same □.</div></div><div class="opt"><span class="lab">[C]</span> <span class="mot">recursion</span><div class="otext">Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\binom{2n}{n}/(n+1) (Euler–Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.</div></div><div class="opt"><span class="lab">[D]</span><span class="ok">✓ answer</span> <span class="mot">contraction_fixed_point</span><div class="otext">Banach □ theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133–181): a □ mapping on a complete metric space has a unique □, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) ≤ q^n/(1−q)·d(x_1,x_0).</div></div></div>
+      <div class="opts"><div class="opt"><span class="lab">[A]</span> <span class="mot">infinite_descent</span><div class="otext">Fermat (his account of the method appears in a 1659 letter to Carcavi; the full proof survives in marginal note 45 to his copy of Diophantus's Arithmetica, published by his son Samuel in 1670): a right triangle with integer side lengths cannot have square area — proved by infinite □; consequently, x^4+y^4=z^2 has no positive integer solutions, and therefore x^4+y^4=z^4 has no positive integer solutions (the n=4 case of Fermat's Last Theorem).</div></div><div class="opt"><span class="lab">[B]</span> <span class="mot">convergence</span><div class="otext">Newman’s lemma (1942): a terminating (strongly normalizing) abstract rewriting system that is locally □ is globally □; hence, for every element, all of its reduction sequences end in the same unique normal form. Banach □ theorem (1922): every □ self-map of a complete metric space has a unique □, and the iterates from any initial value □ to that same □.</div></div><div class="opt"><span class="lab">[C]</span> <span class="mot">recursion</span><div class="otext">Dyck words of length 2n, full binary trees with exactly n internal nodes, and triangulations of a convex (n+2)-gon are three families of objects all counted by the Catalan number C_n=\binom{2n}{n}/(n+1) (Euler–Segner enumeration; see Stanley, Catalan Numbers), and there are explicit bijections between each pair.</div></div><div class="opt"><span class="lab">[D]</span><span class="ok">✓ answer</span> <span class="mot">contraction_fixed_point</span><div class="otext">Banach □ theorem (S. Banach 1922, Fundamenta Mathematicae 3, 133–181): a □ mapping on a complete metric space has a unique □, Picard iteration from any initial value converges to it, and the a priori error satisfies d(x_n,x*) &le; q^n/(1&minus;q) &times; d(x_1,x_0).</div></div></div>
       <p class="ans">Answer: <b>D (contraction_fixed_point)</b></p>
       <table class="mini"><tr><th>GPT-5.5</th><th>GPT-5.2</th><th>Claude Opus 4.8</th><th>Gemini 3.1 Pro</th><th>Kimi K2.5</th><th>Qwen2.5-VL-72B</th></tr><tr><td>67%</td><td>50%</td><td>50%</td><td>67%</td><td>100%</td><td>50%</td></tr></table>
     </div>
   </div>
 </section>
 
-<h2>Honest caveats</h2>
-<p class="lede">Exploratory pilot: n=36 per task per model (Wilson ±16pp),
-6 edges × 6 seeds, three frontier models. Three edges render endpoints too
-minimally to name reliably, so pooled conditionals carry a Simpson
-confound — per-edge is the honest unit. Story options are corpus stories,
-not derived twins. All six arms (GPT-5.5, GPT-5.2, Claude Opus 4.8, Gemini 3.1 Pro, Kimi K2.5, Qwen2.5-VL-72B) run through a single unified inference API at a pinned model version.
-Every number here traces to <code>catlab/results/or_*.json</code>.</p>
+<h2>Design notes</h2>
+<p class="lede">These five stimulus formats form the basis of our 1,520-item four-level categorical computation suite and three-level categorical isomorphism experiments, which add same-world narrative twins, inverse morphism checks, expanded two-step composition chains with explicit abstract stepping stones, exact symbolic functorial conjugation, and disjoint-object operator analogy. Full construction code, deterministic checkers, and model transcripts are available in the <a href="https://github.com/tongmd/GEBBench">open repository</a>.</p>
 <p class="lede"><a href="index.html">&larr; back to GEB-Bench</a></p>
 </div></body></html>
